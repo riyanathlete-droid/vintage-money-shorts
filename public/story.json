@@ -1,96 +1,95 @@
 {
-  "topic": "1930s US Bank Runs",
-  "title": "When Everyone Panic-Withdrew Their Money",
-  "description": "Watch what happens when thousands of panicked citizens rush to empty their local banks all at the exact same time during the Great Depression. #1930s #History #Money #Shorts",
+  "topic": "The 1933 Emergency Banking Act",
+  "title": "When FDR Closed Every Bank in America",
+  "description": "Imagine waking up and discovering every single bank in the entire country is locked tight! Here is how FDR temporarily closed every bank in America in 1933 to stop the panic. #1930s #History #Money #Shorts",
   "tags": [
     "1930s",
     "history",
     "money",
     "great depression",
-    "shorts",
-    "bank run"
+    "shorts"
   ],
   "beats": [
     {
       "start": 0.0,
       "end": 4.0,
-      "narration": "Imagine waking up and realizing your life savings completely vanished overnight.",
-      "expression": "panicking",
+      "narration": "Imagine waking up and discovering every single bank in the country is locked tight!",
+      "expression": "shocked",
       "prop": "bank",
-      "on_screen": "GONE!",
-      "stamp": "PANIC MODE"
+      "on_screen": "ALL BANKS CLOSED",
+      "stamp": "TRUE STORY"
     },
     {
       "start": 4.0,
       "end": 8.0,
-      "narration": "In 1930, thousands of frantic people sprinted down Main Street just to beat the crowd.",
-      "expression": "shocked",
+      "narration": "In March 1933, the US banking system was literally bleeding out from massive panics.",
+      "expression": "panicking",
       "prop": "cash",
-      "on_screen": "BANK RUN"
+      "on_screen": "ZERO CASH LEFT"
     },
     {
       "start": 8.0,
       "end": 12.0,
-      "narration": "They formed massive block-long lines outside locked doors, screaming at tellers.",
-      "expression": "broke",
-      "prop": "jar",
-      "on_screen": "EMPTY VAULT"
+      "narration": "Freshly inaugurated FDR slammed his fist down and declared a nationwide banking holiday.",
+      "expression": "smug",
+      "prop": "law",
+      "on_screen": "FOUR DAY HOLIDAY"
     },
     {
       "start": 12.0,
       "end": 16.0,
-      "narration": "The brutal truth? Banks only kept a tiny fraction of your actual cash on hand.",
-      "expression": "smug",
-      "prop": "law",
-      "on_screen": "FRACTIONAL RESERVE"
+      "narration": "Not a single coin could move. Vaults slammed shut while terrified citizens stared.",
+      "expression": "broke",
+      "prop": "gold",
+      "on_screen": "LOCKED VAULTS"
     },
     {
       "start": 16.0,
       "end": 20.0,
-      "narration": "So once the first fifty guys grabbed their dollars, the vault went completely dry.",
-      "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "ZERO CASH"
+      "narration": "Behind closed doors, frantic politicians drafted emergency laws in absolute record time.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "FAST LEGISLATION"
     },
     {
       "start": 20.0,
       "end": 24.0,
-      "narration": "Nine thousand banks collapsed like cheap lawn chairs in less than four years.",
-      "expression": "shocked",
+      "narration": "Government auditors rushed to inspect every institution to separate the strong from the doomed.",
+      "expression": "smug",
       "prop": "bank",
-      "on_screen": "9,000 DEAD"
+      "on_screen": "AUDIT MADNESS"
     },
     {
       "start": 24.0,
       "end": 28.0,
-      "narration": "Smart folks started stuffing every single penny inside empty glass mason jars.",
-      "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "MATTRESS MONEY"
+      "narration": "FDR hopped on the radio for his very first soothing Fireside Chat to calm the masses.",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "FIRESIDE CHAT"
     },
     {
       "start": 28.0,
       "end": 32.0,
-      "narration": "FDR finally slammed the brakes in thirty-three by shutting every bank down nationwide.",
+      "narration": "He famously told everyone it was safer to keep money in a reopened bank than under a mattress.",
       "expression": "smug",
-      "prop": "law",
-      "on_screen": "HOLIDAY!"
+      "prop": "jar",
+      "on_screen": "MATTRESS MONEY"
     },
     {
       "start": 32.0,
       "end": 36.0,
-      "narration": "He promised your money was safe now, which somehow actually convinced everybody to chill.",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "TRUST RESTORED"
+      "narration": "Miraculously, people believed him! Billions flooded right back into the system by Monday.",
+      "expression": "broke",
+      "prop": "gold",
+      "on_screen": "BILLIONS RETURNED"
     },
     {
       "start": 36.0,
       "end": 40.0,
-      "narration": "And that is why you should imagine waking up and realizing your savings vanished...",
+      "narration": "And that is how a massive financial panic got solved just by imagining waking up...",
       "expression": "panicking",
       "prop": "bank",
-      "on_screen": "AGAIN?!"
+      "on_screen": "DO IT AGAIN?"
     }
   ],
   "durationInFrames": 1200
