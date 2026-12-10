@@ -1,7 +1,7 @@
 {
-  "topic": "The 1933 Emergency Banking Act",
-  "title": "When FDR Closed Every Bank in America",
-  "description": "Imagine waking up and discovering every single bank in the entire country is locked tight! Here is how FDR temporarily closed every bank in America in 1933 to stop the panic. #1930s #History #Money #Shorts",
+  "topic": "The 1930s Scrip and Alternative Currency Madness",
+  "title": "When Towns Printed Their Own Money!",
+  "description": "When the US ran out of cash in the Great Depression, towns started printing their very own wacky currencies! From shoe leather to wooden nickels, desperation sparked absolute chaos. #1930s #History #Money #Shorts",
   "tags": [
     "1930s",
     "history",
@@ -13,83 +13,83 @@
     {
       "start": 0.0,
       "end": 4.0,
-      "narration": "Imagine waking up and discovering every single bank in the country is locked tight!",
+      "narration": "What happens when a country literally runs out of actual money?",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "ALL BANKS CLOSED",
-      "stamp": "TRUE STORY"
+      "on_screen": "ZERO CASH",
+      "stamp": "WILD ERA"
     },
     {
       "start": 4.0,
       "end": 8.0,
-      "narration": "In March 1933, the US banking system was literally bleeding out from massive panics.",
+      "narration": "In nineteen thirty-three, banks closed and panic went through the roof.",
       "expression": "panicking",
       "prop": "cash",
-      "on_screen": "ZERO CASH LEFT"
+      "on_screen": "BANK PANIC"
     },
     {
       "start": 8.0,
       "end": 12.0,
-      "narration": "Freshly inaugurated FDR slammed his fist down and declared a nationwide banking holiday.",
-      "expression": "smug",
+      "narration": "So towns said, fine! We will just print our own local currency.",
+      "expression": "scheming",
       "prop": "law",
-      "on_screen": "FOUR DAY HOLIDAY"
+      "on_screen": "DIY MONEY"
     },
     {
       "start": 12.0,
       "end": 16.0,
-      "narration": "Not a single coin could move. Vaults slammed shut while terrified citizens stared.",
-      "expression": "broke",
+      "narration": "Suddenly, you could buy groceries with wooden nickels and cardboard tokens.",
+      "expression": "smug",
       "prop": "gold",
-      "on_screen": "LOCKED VAULTS"
+      "on_screen": "WOODEN NICKELS"
     },
     {
       "start": 16.0,
       "end": 20.0,
-      "narration": "Behind closed doors, frantic politicians drafted emergency laws in absolute record time.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "FAST LEGISLATION"
+      "narration": "One town even printed money on actual blocks of hard cheese.",
+      "expression": "shocked",
+      "prop": "jar",
+      "on_screen": "CHEESE COINS"
     },
     {
       "start": 20.0,
       "end": 24.0,
-      "narration": "Government auditors rushed to inspect every institution to separate the strong from the doomed.",
-      "expression": "smug",
-      "prop": "bank",
-      "on_screen": "AUDIT MADNESS"
+      "narration": "People used postage stamps stuck to playing cards as pocket change.",
+      "expression": "broke",
+      "prop": "stock",
+      "on_screen": "STAMP MONEY"
     },
     {
       "start": 24.0,
       "end": 28.0,
-      "narration": "FDR hopped on the radio for his very first soothing Fireside Chat to calm the masses.",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "FIRESIDE CHAT"
+      "narration": "Some weird local scrip lost value if you didn't spend it fast enough.",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "USE IT FAST"
     },
     {
       "start": 28.0,
       "end": 32.0,
-      "narration": "He famously told everyone it was safer to keep money in a reopened bank than under a mattress.",
-      "expression": "smug",
-      "prop": "jar",
-      "on_screen": "MATTRESS MONEY"
+      "narration": "The government eventually stepped in and banned the homemade cash party.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "ILLEGAL SCENE"
     },
     {
       "start": 32.0,
       "end": 36.0,
-      "narration": "Miraculously, people believed him! Billions flooded right back into the system by Monday.",
+      "narration": "Leaving millions to wonder how the economy even functions at all.",
       "expression": "broke",
-      "prop": "gold",
-      "on_screen": "BILLIONS RETURNED"
+      "prop": "cash",
+      "on_screen": "BROKE TOWN"
     },
     {
       "start": 36.0,
       "end": 40.0,
-      "narration": "And that is how a massive financial panic got solved just by imagining waking up...",
-      "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "DO IT AGAIN?"
+      "narration": "Which brings us right back to... what happens when a country runs out of money?",
+      "expression": "shocked",
+      "prop": "gold",
+      "on_screen": "WAIT A SEC"
     }
   ],
   "durationInFrames": 1200
