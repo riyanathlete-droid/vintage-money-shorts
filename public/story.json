@@ -1,0 +1,72 @@
+{
+  "topic": "Franklin Roosevelt's 1933 Gold Confiscation",
+  "title": "When Owning Gold Was Illegal! #Shorts",
+  "description": "In 1933, President Roosevelt made it illegal for American citizens to own gold coins and bullion. Discover how the government seized private wealth during the Great Depression. #1930s #History #Money #Shorts",
+  "tags": [
+    "1930s",
+    "history",
+    "money",
+    "great depression",
+    "shorts"
+  ],
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "narration": "In nineteen thirty-three, the US government made owning gold totally illegal.",
+      "expression": "shocked",
+      "prop": "gold",
+      "on_screen": "ILLEGAL GOLD",
+      "stamp": "1933 BAN"
+    },
+    {
+      "start": 5.0,
+      "end": 11.0,
+      "narration": "President Franklin Roosevelt signed Executive Order sixty-one zero two to fix the failing economy.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "ORDER 6102"
+    },
+    {
+      "start": 11.0,
+      "end": 17.0,
+      "narration": "Citizens were forced to hand over their gold coins and certificates to the Federal Reserve.",
+      "expression": "panicking",
+      "prop": "cash",
+      "on_screen": "SURRENDER GOLD"
+    },
+    {
+      "start": 17.0,
+      "end": 23.0,
+      "narration": "In return, they got twenty dollars and sixty-seven cents per ounce in paper money.",
+      "expression": "broke",
+      "prop": "bank",
+      "on_screen": "$20.67"
+    },
+    {
+      "start": 23.0,
+      "end": 29.0,
+      "narration": "Hiding your precious metal could land you a ten thousand dollar fine or ten years in prison.",
+      "expression": "scheming",
+      "prop": "illegal",
+      "on_screen": "10 YEARS JAIL"
+    },
+    {
+      "start": 29.0,
+      "end": 35.0,
+      "narration": "Right after collecting all that private gold, the price instantly jumped to thirty-five dollars.",
+      "expression": "smug",
+      "prop": "gold",
+      "on_screen": "PRICE JUMP"
+    },
+    {
+      "start": 35.0,
+      "end": 40.0,
+      "narration": "This crazy ban on holding gold actually lasted for over forty years until nineteen seventy-four.",
+      "expression": "shocked",
+      "prop": "law",
+      "on_screen": "40 YEARS"
+    }
+  ],
+  "durationInFrames": 1200
+}
