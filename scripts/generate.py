@@ -17,7 +17,7 @@ from google import genai
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
 HISTORY = ROOT / "history.json"
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-3.5-flash-lite"
 VOICE = "en-US-ChristopherNeural"
 RATE = "+6%"
 FPS = 30
