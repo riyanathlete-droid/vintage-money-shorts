@@ -50,13 +50,6 @@ jobs:
           name: short-mp4
           path: output/short.mp4
 
-      - name: Post story to Zapier webhook
-        env:
-          ZAPIER_WEBHOOK_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
-        run: |
-          curl -fsS -X POST -H 'Content-Type: application/json' \
-            --data @public/story.json "$ZAPIER_WEBHOOK_URL"
-
       - name: Commit updated history and story
         run: |
           git config user.name "github-actions[bot]"
