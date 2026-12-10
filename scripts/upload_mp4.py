@@ -6,43 +6,8 @@ import urllib.error
 
 VIDEO_PATH = "output/short.mp4"
 STORY_PATH = "public/story.json"
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-
-
-def upload_video() -> str:
-    # 1. Try Litterbox (24h direct MP4 link, works from GitHub Actions IPs)
-    try:
-        out = subprocess.check_output(
-            [
-                "curl", "-fsS",
-                "-A", UA,
-                "-F", "reqtype=fileupload",
-                "-F", "time=24h",
-                "-F", f"fileToUpload=@{VIDEO_PATH}",
-                "https://litterbox.catbox.moe/resources/internals/api.php",
-            ],
-            text=True,
-        ).strip()
-        if out.startswith("https://"):
-            return out
-    except Exception as e:
-        print(f"Litterbox upload failed ({e}), trying uguu.se fallback...")
-
-    # 2. Fallback: uguu.se (direct binary MP4 URL)
-    raw = subprocess.check_output(
-        [
-            "curl", "-fsS",
-            "-A", UA,
-            "-F", f"files[]=@{VIDEO_PATH}",
-            "https://uguu.se/upload",
-        ],
-        text=True,
-    ).strip()
-    data = json.loads(raw)
-    url = data["files"][0]["url"]
-    if not url.startswith("https://"):
-        raise RuntimeError(f"Unexpected uguu.se response: {raw}")
-    return url
+REPO = os.environ.get("GITHUB_REPOSITORY", "riyanathlete-droid/vintage-money-shorts")
+TAG = "latest"
 
 
 def main():
@@ -57,8 +22,17 @@ def main():
     with open(STORY_PATH, "r", encoding="utf-8") as f:
         story = json.load(f)
 
-    direct_url = upload_video()
-    print(f"Uploaded direct MP4: {direct_url}")
+    # Create 'latest' release if it doesn't exist yet, then overwrite short.mp4
+    subprocess.run(
+        ["gh", "release", "create", TAG, "--title", "Latest Short", "--notes", "Automated Short"],
+        check=False,
+    )
+    subprocess.check_call(
+        ["gh", "release", "upload", TAG, VIDEO_PATH, "--clobber"]
+    )
+
+    direct_url = f"https://github.com/{REPO}/releases/download/{TAG}/short.mp4"
+    print(f"Published direct MP4 URL: {direct_url}")
 
     payload = json.dumps({
         "video_url": direct_url,
@@ -73,7 +47,7 @@ def main():
         data=payload,
         headers={
             "Content-Type": "application/json",
-            "User-Agent": UA,
+            "User-Agent": "Mozilla/5.0",
         },
         method="POST",
     )
@@ -81,7 +55,7 @@ def main():
         with urllib.request.urlopen(req, timeout=60) as r:
             print(f"Make webhook response ({r.status}): {r.read().decode('utf-8', errors='ignore')}")
     except urllib.error.HTTPError as e:
-        body = e.read().decode("utf-8", errors='ignore')
+        body = e.read().decode("utf-8", errors="ignore")
         raise RuntimeError(f"Make webhook HTTP {e.code}: {body}")
 
 
