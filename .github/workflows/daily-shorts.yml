@@ -41,13 +41,15 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/generate.py
 
-      - name: Render MP4 with Remotion
+      - name: Render and compress MP4 under 5MB
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p output
-          npx remotion render remotion/index.ts VintageShort output/short.mp4
+          npx remotion render remotion/index.ts VintageShort output/raw.mp4
+          ffmpeg -y -i output/raw.mp4 -vf "scale=720:1280" -r 24 -c:v libx264 -crf 30 -preset fast -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart output/short.mp4
+          ls -lh output/short.mp4
           python scripts/upload_mp4.py
 
       - name: Upload MP4 artifact
