@@ -52,7 +52,6 @@ jobs:
           path: output/short.mp4
 
       - name: Post story to Zapier webhook
-        if: ${{ secrets.ZAPIER_WEBHOOK_URL != '' }}
         env:
           ZAPIER_WEBHOOK_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
         run: |
