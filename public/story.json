@@ -1,7 +1,7 @@
 {
-  "topic": "The 1930s Scrip and Alternative Currency Madness",
-  "title": "When Towns Printed Their Own Money!",
-  "description": "When the US ran out of cash in the Great Depression, towns started printing their very own wacky currencies! From shoe leather to wooden nickels, desperation sparked absolute chaos. #1930s #History #Money #Shorts",
+  "topic": "The Dust Bowl Barter Economy",
+  "title": "When Farmers Traded Eggs for Gasoline",
+  "description": "During the 1930s Dust Bowl, cash completely vanished from the Great Plains. Watch how desperate farmers had to trade livestock and groceries just to survive! #1930s #History #Money #Shorts",
   "tags": [
     "1930s",
     "history",
@@ -13,83 +13,83 @@
     {
       "start": 0.0,
       "end": 4.0,
-      "narration": "What happens when a country literally runs out of actual money?",
+      "narration": "Imagine waking up with zero dollars and zero banks.",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "ZERO CASH",
-      "stamp": "WILD ERA"
+      "prop": "cash",
+      "on_screen": "$0 LEFT",
+      "stamp": "DUST BOWL"
     },
     {
       "start": 4.0,
       "end": 8.0,
-      "narration": "In nineteen thirty-three, banks closed and panic went through the roof.",
+      "narration": "The Dust Bowl hit, and paper money literally blew away.",
       "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "BANK PANIC"
+      "prop": "bank",
+      "on_screen": "GONE"
     },
     {
       "start": 8.0,
       "end": 12.0,
-      "narration": "So towns said, fine! We will just print our own local currency.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "DIY MONEY"
+      "narration": "So what do you do when your wallet is totally empty?",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "EMPTY JAR"
     },
     {
       "start": 12.0,
       "end": 16.0,
-      "narration": "Suddenly, you could buy groceries with wooden nickels and cardboard tokens.",
+      "narration": "You trade chickens for tractor fuel, obviously.",
       "expression": "smug",
       "prop": "gold",
-      "on_screen": "WOODEN NICKELS"
+      "on_screen": "CHICKENS"
     },
     {
       "start": 16.0,
       "end": 20.0,
-      "narration": "One town even printed money on actual blocks of hard cheese.",
-      "expression": "shocked",
-      "prop": "jar",
-      "on_screen": "CHEESE COINS"
+      "narration": "Rural towns abandoned the US dollar entirely overnight.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "NEW RULES"
     },
     {
       "start": 20.0,
       "end": 24.0,
-      "narration": "People used postage stamps stuck to playing cards as pocket change.",
-      "expression": "broke",
-      "prop": "stock",
-      "on_screen": "STAMP MONEY"
+      "narration": "Doctors took payment in fresh eggs and milk.",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "EGGS FOR MEDS"
     },
     {
       "start": 24.0,
       "end": 28.0,
-      "narration": "Some weird local scrip lost value if you didn't spend it fast enough.",
-      "expression": "panicking",
+      "narration": "Barbers cut hair in exchange for a sack of flour.",
+      "expression": "broke",
       "prop": "bank",
-      "on_screen": "USE IT FAST"
+      "on_screen": "FLOUR"
     },
     {
       "start": 28.0,
       "end": 32.0,
-      "narration": "The government eventually stepped in and banned the homemade cash party.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "ILLEGAL SCENE"
+      "narration": "It was pure medieval chaos in the American plains.",
+      "expression": "panicking",
+      "prop": "gold",
+      "on_screen": "CHAOS"
     },
     {
       "start": 32.0,
       "end": 36.0,
-      "narration": "Leaving millions to wonder how the economy even functions at all.",
-      "expression": "broke",
-      "prop": "cash",
-      "on_screen": "BROKE TOWN"
+      "narration": "The economy survived on pure stubbornness and barter.",
+      "expression": "smug",
+      "prop": "law",
+      "on_screen": "SURVIVE"
     },
     {
       "start": 36.0,
       "end": 40.0,
-      "narration": "Which brings us right back to... what happens when a country runs out of money?",
+      "narration": "Which begs the question...",
       "expression": "shocked",
-      "prop": "gold",
-      "on_screen": "WAIT A SEC"
+      "prop": "cash",
+      "on_screen": "WAIT..."
     }
   ],
   "durationInFrames": 1200
