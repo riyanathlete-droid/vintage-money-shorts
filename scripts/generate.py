@@ -26,7 +26,7 @@ TOTAL_SECONDS = 40
 ATTEMPTS = 3
 EXPRESSIONS = {"panicking", "scheming", "shocked", "smug", "broke"}
 
-PROMPT = """You write 40-second YouTube Shorts about 1930s money history (Great Depression, bank runs, gold confiscation, dust bowl finance, quirky currency laws).
+PROMPT = """You write 40-second, fast-paced animated YouTube Shorts about 1930s money history (Great Depression, bank runs, gold confiscation, dust bowl finance, quirky currency laws). Think Oversimplified / Sam O'Nella: punchy, funny, visual, and the scene changes every few seconds.
 
 Topics already used (do NOT repeat or closely resemble any of these):
 {used}
@@ -34,14 +34,14 @@ Topics already used (do NOT repeat or closely resemble any of these):
 Return ONLY valid JSON with this exact shape:
 {{
   "topic": "short topic name",
-  "title": "SEO title under 70 characters that ends with #Shorts",
+  "title": "SEO title under 60 characters (do NOT include #Shorts, it is added automatically)",
   "description": "2-3 sentence description that ends with #1930s #History #Money #Shorts",
   "tags": ["1930s", "history", "money", "great depression", "shorts"],
   "beats": [
     {{
       "start": 0,
-      "end": 5,
-      "narration": "Hook sentence spoken in ~5 seconds.",
+      "end": 4,
+      "narration": "Hook line spoken in about 4 seconds.",
       "expression": "shocked",
       "prop": "bank",
       "on_screen": "9,000 BANKS",
@@ -51,10 +51,12 @@ Return ONLY valid JSON with this exact shape:
 }}
 
 Rules:
-- Create 6 to 8 beats covering seconds 0 to {total_seconds} continuously (beat[0].start == 0, each beat.start == previous beat.end, last beat.end == {total_seconds}).
+- Create 8 to 10 beats covering seconds 0 to {total_seconds} continuously (beat[0].start == 0, each beat.start == previous beat.end, last beat.end == {total_seconds}).
+- Each beat is 3 to 4 seconds long (about 8 to 12 spoken words). Short, punchy sentences. The visual scene must change every few seconds.
 - Keep total narration around 95 to 115 words so it fits cleanly inside {total_seconds} seconds at a brisk pace.
-- expression MUST be one of: panicking, scheming, shocked, smug, broke.
-- prop should include a clear visual keyword such as: bank, gold, jar, dirt, stock, crash, law, illegal, or cash.
+- Beat 0 must be a scroll-stopping hook (a shocking fact or question). The final beat must loop back to the hook so the Short feels like it restarts.
+- expression MUST be one of: panicking, scheming, shocked, smug, broke. Use at least 4 different expressions, and never the same expression on two consecutive beats.
+- prop MUST be exactly one of these keywords: bank, gold, jar, stock, law, cash. Use at least 4 different props, and never the same prop on two consecutive beats.
 - on_screen must be 1 to 3 punchy uppercase words or numbers (e.g. "$20.67", "0% INTEREST", "ILLEGAL GOLD").
 - Include "stamp" ONLY on beat 0 (e.g. "TRUE STORY", "1933 BAN", "MYTH BUSTED"); omit "stamp" on all other beats.
 """
@@ -97,7 +99,7 @@ def normalize_story(story: dict) -> dict:
     cursor = 0.0
     fixed_beats = []
     for idx, b in enumerate(beats):
-        dur = max(2.0, (float(b.get("end", cursor + 5)) - float(b.get("start", cursor))) * scale)
+        dur = max(2.0, (float(b.get("end", cursor + 4)) - float(b.get("start", cursor))) * scale)
         end_t = total if idx == len(beats) - 1 else round(cursor + dur, 2)
         expr = str(b.get("expression", "shocked")).lower().strip()
         if expr not in EXPRESSIONS:
