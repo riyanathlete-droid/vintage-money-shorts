@@ -1,71 +1,96 @@
 {
-  "topic": "Franklin Roosevelt's 1933 Gold Confiscation",
-  "title": "When Owning Gold Was Illegal! #Shorts",
-  "description": "In 1933, President Roosevelt made it illegal for American citizens to own gold coins and bullion. Discover how the government seized private wealth during the Great Depression. #1930s #History #Money #Shorts",
+  "topic": "1930s US Bank Runs",
+  "title": "When Everyone Panic-Withdrew Their Money",
+  "description": "Watch what happens when thousands of panicked citizens rush to empty their local banks all at the exact same time during the Great Depression. #1930s #History #Money #Shorts",
   "tags": [
     "1930s",
     "history",
     "money",
     "great depression",
-    "shorts"
+    "shorts",
+    "bank run"
   ],
   "beats": [
     {
       "start": 0.0,
-      "end": 5.0,
-      "narration": "In nineteen thirty-three, the US government made owning gold totally illegal.",
-      "expression": "shocked",
-      "prop": "gold",
-      "on_screen": "ILLEGAL GOLD",
-      "stamp": "1933 BAN"
-    },
-    {
-      "start": 5.0,
-      "end": 11.0,
-      "narration": "President Franklin Roosevelt signed Executive Order sixty-one zero two to fix the failing economy.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "ORDER 6102"
-    },
-    {
-      "start": 11.0,
-      "end": 17.0,
-      "narration": "Citizens were forced to hand over their gold coins and certificates to the Federal Reserve.",
+      "end": 4.0,
+      "narration": "Imagine waking up and realizing your life savings completely vanished overnight.",
       "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "SURRENDER GOLD"
-    },
-    {
-      "start": 17.0,
-      "end": 23.0,
-      "narration": "In return, they got twenty dollars and sixty-seven cents per ounce in paper money.",
-      "expression": "broke",
       "prop": "bank",
-      "on_screen": "$20.67"
+      "on_screen": "GONE!",
+      "stamp": "PANIC MODE"
     },
     {
-      "start": 23.0,
-      "end": 29.0,
-      "narration": "Hiding your precious metal could land you a ten thousand dollar fine or ten years in prison.",
-      "expression": "scheming",
-      "prop": "illegal",
-      "on_screen": "10 YEARS JAIL"
-    },
-    {
-      "start": 29.0,
-      "end": 35.0,
-      "narration": "Right after collecting all that private gold, the price instantly jumped to thirty-five dollars.",
-      "expression": "smug",
-      "prop": "gold",
-      "on_screen": "PRICE JUMP"
-    },
-    {
-      "start": 35.0,
-      "end": 40.0,
-      "narration": "This crazy ban on holding gold actually lasted for over forty years until nineteen seventy-four.",
+      "start": 4.0,
+      "end": 8.0,
+      "narration": "In 1930, thousands of frantic people sprinted down Main Street just to beat the crowd.",
       "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "BANK RUN"
+    },
+    {
+      "start": 8.0,
+      "end": 12.0,
+      "narration": "They formed massive block-long lines outside locked doors, screaming at tellers.",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "EMPTY VAULT"
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "narration": "The brutal truth? Banks only kept a tiny fraction of your actual cash on hand.",
+      "expression": "smug",
       "prop": "law",
-      "on_screen": "40 YEARS"
+      "on_screen": "FRACTIONAL RESERVE"
+    },
+    {
+      "start": 16.0,
+      "end": 20.0,
+      "narration": "So once the first fifty guys grabbed their dollars, the vault went completely dry.",
+      "expression": "panicking",
+      "prop": "gold",
+      "on_screen": "ZERO CASH"
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "narration": "Nine thousand banks collapsed like cheap lawn chairs in less than four years.",
+      "expression": "shocked",
+      "prop": "bank",
+      "on_screen": "9,000 DEAD"
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "narration": "Smart folks started stuffing every single penny inside empty glass mason jars.",
+      "expression": "scheming",
+      "prop": "jar",
+      "on_screen": "MATTRESS MONEY"
+    },
+    {
+      "start": 28.0,
+      "end": 32.0,
+      "narration": "FDR finally slammed the brakes in thirty-three by shutting every bank down nationwide.",
+      "expression": "smug",
+      "prop": "law",
+      "on_screen": "HOLIDAY!"
+    },
+    {
+      "start": 32.0,
+      "end": 36.0,
+      "narration": "He promised your money was safe now, which somehow actually convinced everybody to chill.",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "TRUST RESTORED"
+    },
+    {
+      "start": 36.0,
+      "end": 40.0,
+      "narration": "And that is why you should imagine waking up and realizing your savings vanished...",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "AGAIN?!"
     }
   ],
   "durationInFrames": 1200
