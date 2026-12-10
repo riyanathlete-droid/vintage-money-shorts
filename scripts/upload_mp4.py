@@ -1,42 +1,44 @@
-#!/usr/bin/env python3
-"""Upload output/short.mp4 to tmpfiles.org and record its link in public/story.json.
+"""Upload output/short.mp4 to tmpfiles.org and send the link + metadata to Make.
 
-This step is optional. Any failure is printed and the script still exits 0,
-so a bad upload can never break the daily render.
+Never raises: any failure is printed and the script exits 0 so renders are never broken.
 """
 import json
-import pathlib
+import os
+import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-VIDEO = ROOT / "output" / "short.mp4"
-STORY = ROOT / "public" / "story.json"
-UPLOAD_URL = "https://tmpfiles.org/api/v1/upload"
+import requests
+
+MP4_PATH = "output/short.mp4"
+STORY_PATH = "public/story.json"
+TMPFILES_API = "https://tmpfiles.org/api/v1/upload"
 
 
-def main() -> None:
+def main() -> int:
     try:
-        import requests
+        with open(STORY_PATH, encoding="utf-8") as f:
+            data = json.load(f)
 
-        if not VIDEO.exists():
-            raise FileNotFoundError(f"{VIDEO} not found")
+        with open(MP4_PATH, "rb") as f:
+            resp = requests.post(TMPFILES_API, files={"file": ("short.mp4", f, "video/mp4")}, timeout=120)
+        resp.raise_for_status()
+        raw_url = resp.json()["data"]["url"]  # e.g. https://tmpfiles.org/12345/short.mp4
+        mp4_url = raw_url.replace("https://tmpfiles.org/", "https://tmpfiles.org/dl/", 1)
 
-        with VIDEO.open("rb") as fh:
-            res = requests.post(UPLOAD_URL, files={"file": (VIDEO.name, fh, "video/mp4")}, timeout=300)
-        res.raise_for_status()
-        payload = res.json()
-        page_url = payload["data"]["url"]
-        video_url = page_url.replace("tmpfiles.org/", "tmpfiles.org/dl/", 1)
+        payload = {
+            "video_url": mp4_url,
+            "title": f"{data['title']} #Shorts",
+            "description": data.get("description", ""),
+            "tags": data.get("tags", []),
+        }
 
-        data = json.loads(STORY.read_text(encoding="utf-8"))
-        data["video_url"] = video_url
-        data["title"] = f"{data['title']} #Shorts"
-        data.setdefault("description", "")
-        data.setdefault("tags", [])
-        STORY.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
-        print(f"video uploaded: {video_url}")
-    except Exception as e:  # noqa: BLE001 - never fail the render
-        print("Upload skipped:", e)
+        webhook = os.environ["MAKE_WEBHOOK_URL"]
+        hook = requests.post(webhook, json=payload, timeout=60)
+        hook.raise_for_status()
+        print(f"Sent to Make: {mp4_url}")
+    except Exception as exc:  # noqa: BLE001 - must never crash the render
+        print(f"upload_mp4 skipped: {exc}", file=sys.stderr)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
