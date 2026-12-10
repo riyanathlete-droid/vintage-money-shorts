@@ -1,7 +1,7 @@
 {
-  "topic": "The Dust Bowl Barter Economy",
-  "title": "When Farmers Traded Eggs for Gasoline",
-  "description": "During the 1930s Dust Bowl, cash completely vanished from the Great Plains. Watch how desperate farmers had to trade livestock and groceries just to survive! #1930s #History #Money #Shorts",
+  "topic": "The 1930s Federal Reserve Piggy Bank Heist",
+  "title": "When America Ran Out of Piggy Banks",
+  "description": "Discover how the US Postal Service literally sold penny savings banks to desperate citizens during the Great Depression. A bizarre historical money craze you won't believe! #1930s #History #Money #Shorts",
   "tags": [
     "1930s",
     "history",
@@ -13,83 +13,83 @@
     {
       "start": 0.0,
       "end": 4.0,
-      "narration": "Imagine waking up with zero dollars and zero banks.",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "$0 LEFT",
-      "stamp": "DUST BOWL"
+      "narration": "In 1930, Uncle Sam became a literal piggy bank dealer!",
+      "expression": "smug",
+      "prop": "bank",
+      "on_screen": "PIGGY BANK HEIST",
+      "stamp": "WILD 1930S"
     },
     {
       "start": 4.0,
       "end": 8.0,
-      "narration": "The Dust Bowl hit, and paper money literally blew away.",
+      "narration": "With real banks exploding everywhere, people stuffed cash in mattresses.",
       "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "GONE"
+      "prop": "cash",
+      "on_screen": "BANK PANIC"
     },
     {
       "start": 8.0,
       "end": 12.0,
-      "narration": "So what do you do when your wallet is totally empty?",
-      "expression": "broke",
-      "prop": "jar",
-      "on_screen": "EMPTY JAR"
+      "narration": "So the Postal Service swooped in with official locked savings tins.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "POST OFFICE"
     },
     {
       "start": 12.0,
       "end": 16.0,
-      "narration": "You trade chickens for tractor fuel, obviously.",
-      "expression": "smug",
-      "prop": "gold",
-      "on_screen": "CHICKENS"
+      "narration": "You dropped your loose change in, but you couldn't open it yourself!",
+      "expression": "shocked",
+      "prop": "jar",
+      "on_screen": "LOCKED TIGHT"
     },
     {
       "start": 16.0,
       "end": 20.0,
-      "narration": "Rural towns abandoned the US dollar entirely overnight.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "NEW RULES"
+      "narration": "You had to lug the heavy metal brick back to the post office.",
+      "expression": "broke",
+      "prop": "gold",
+      "on_screen": "HEAVY METAL"
     },
     {
       "start": 20.0,
       "end": 24.0,
-      "narration": "Doctors took payment in fresh eggs and milk.",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "EGGS FOR MEDS"
+      "narration": "Only the postal worker had the key to unlock your meager savings.",
+      "expression": "smug",
+      "prop": "bank",
+      "on_screen": "SECRET KEY"
     },
     {
       "start": 24.0,
       "end": 28.0,
-      "narration": "Barbers cut hair in exchange for a sack of flour.",
-      "expression": "broke",
-      "prop": "bank",
-      "on_screen": "FLOUR"
+      "narration": "Millions of Americans trusted postal workers more than Wall Street bankers.",
+      "expression": "shocked",
+      "prop": "stock",
+      "on_screen": "TRUST ISSUES"
     },
     {
       "start": 28.0,
       "end": 32.0,
-      "narration": "It was pure medieval chaos in the American plains.",
-      "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "CHAOS"
+      "narration": "It funded government debt while keeping pennies safe from greedy thieves.",
+      "expression": "scheming",
+      "prop": "cash",
+      "on_screen": "SMART HACK"
     },
     {
       "start": 32.0,
       "end": 36.0,
-      "narration": "The economy survived on pure stubbornness and barter.",
-      "expression": "smug",
+      "narration": "Eventually, digital banking killed the tiny tin mail-order vault craze.",
+      "expression": "broke",
       "prop": "law",
-      "on_screen": "SURVIVE"
+      "on_screen": "R.I.P. TINS"
     },
     {
       "start": 36.0,
       "end": 40.0,
-      "narration": "Which begs the question...",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "WAIT..."
+      "narration": "Which proves that in 1930, Uncle Sam became a literal piggy bank dealer!",
+      "expression": "smug",
+      "prop": "bank",
+      "on_screen": "LOOP AGAIN"
     }
   ],
   "durationInFrames": 1200
