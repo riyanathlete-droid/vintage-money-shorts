@@ -3,7 +3,8 @@
   "private": true,
   "version": "1.0.0",
   "scripts": {
-    "render": "remotion render remotion/index.ts VintageShort output/short.mp4 && python scripts/upload_mp4.py"
+    "render": "remotion render remotion/index.ts VintageShort output/short.mp4 && python scripts/upload_mp4.py",
+
   },
   "dependencies": {
     "@remotion/cli": "^4.0.549",
