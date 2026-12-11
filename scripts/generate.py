@@ -4,8 +4,10 @@ import os
 import random
 import re
 import subprocess
+import time
 import urllib.parse
 import urllib.request
+
 import edge_tts
 from google import genai
 from google.genai import types
@@ -15,6 +17,8 @@ STORY_PATH = "public/story.json"
 VOICE = "en-US-ChristopherNeural"
 RATE = "+18%"
 FPS = 30
+NUM_BEATS = 8
+MODELS = ["gemini-3.5-flash-lite", "gemini-3-flash"]
 
 STYLE_PREFIX = (
     "1930s vintage rubber hose cartoon animation frame, Fleischer Studios Cuphead style, "
@@ -65,23 +69,48 @@ def load_history() -> list[str]:
 
 def save_history(used: list[str]) -> None:
     with open(HISTORY_PATH, "w", encoding="utf-8") as f:
-        json.dump(used[-100:], f, indent=2)
+        json.dump(used[-200:], f, indent=2)
 
 
-def pick_fresh_topic(used: list[str]) -> str:
-    used_lower = {u.lower() for u in used}
-    unused = [t for t in TOPIC_POOL if t.lower() not in used_lower]
-    if not unused:
-        unused = TOPIC_POOL[:]
-    return random.choice(unused)
-
-
-def generate_story_json(topic: str, used: list[str]) -> dict:
+def get_client() -> genai.Client:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY is missing!")
+    return genai.Client(api_key=api_key)
 
-    client = genai.Client(api_key=api_key)
+
+def invent_new_topic(client: genai.Client, used: list[str]) -> str:
+    """Pool exhausted: ask Gemini for a brand-new 1930s money topic."""
+    avoid = "\n".join(f"- {t}" for t in used[-60:]) or "None"
+    prompt = (
+        "Suggest ONE specific, surprising 1930s money / Great Depression history topic for a "
+        "40-second YouTube Short. It must NOT resemble any of these:\n"
+        f"{avoid}\n\nReturn only the topic as one plain sentence, no quotes."
+    )
+    for model_name in MODELS:
+        try:
+            resp = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(temperature=1.0),
+            )
+            topic = (resp.text or "").strip().strip('"').splitlines()[0].strip()
+            if topic and topic.lower() not in {u.lower() for u in used}:
+                return topic
+        except Exception as e:
+            print(f"Topic model {model_name} failed: {e}")
+    raise RuntimeError("Could not invent a fresh topic and the topic pool is exhausted")
+
+
+def pick_fresh_topic(client: genai.Client, used: list[str]) -> str:
+    used_lower = {u.lower() for u in used}
+    unused = [t for t in TOPIC_POOL if t.lower() not in used_lower]
+    if unused:
+        return random.choice(unused)
+    return invent_new_topic(client, used)
+
+
+def generate_story_json(client: genai.Client, topic: str, used: list[str]) -> dict:
     avoid_list = "\n".join(f"- {t}" for t in used[-15:]) or "None"
 
     prompt = f"""Write a viral, fast-paced 40-second YouTube Short script about this EXACT 1930s money history topic:
@@ -106,15 +135,14 @@ Return ONLY valid JSON (no markdown fences) matching this exact schema:
 }}
 
 Rules:
-- Create exactly 8 beats. Each beat narration MUST be 10 to 14 words so it reads briskly in ~4.5 seconds.
+- Create exactly {NUM_BEATS} beats. Each beat narration MUST be 10 to 14 words so it reads briskly in ~4.5 seconds.
 - Beat 1 must be a shocking 3-second hook with specific numbers or dates from 1930-1939.
-- Beat 8 must end with a sharp twist or takeaway.
+- Beat {NUM_BEATS} must end with a sharp twist or takeaway.
 - "imagePrompt" must describe a vivid 1930s rubber-hose cartoon action scene with bowler-hat characters, coins, banks, scrolls, or vaults. Do NOT include any text or words inside imagePrompt.
 """
 
-        models = ["gemini-3.5-flash-lite", "gemini-3-flash"]
     last_err = None
-    for model_name in models:
+    for model_name in MODELS:
         try:
             resp = client.models.generate_content(
                 model=model_name,
@@ -124,16 +152,37 @@ Rules:
                     response_mime_type="application/json",
                 ),
             )
-            text = resp.text.strip()
+            text = (resp.text or "").strip()
             text = re.sub(r"^```json\s*|\s*```$", "", text)
             data = json.loads(text)
-            if data.get("beats") and len(data["beats"]) >= 5:
+            beats = data.get("beats") or []
+            if len(beats) >= 6 and all(str(b.get("narration", "")).strip() for b in beats):
+                data["beats"] = beats[:NUM_BEATS]
                 return data
+            print(f"Model {model_name} returned {len(beats)} usable beats; trying next model")
         except Exception as e:
             last_err = e
             print(f"Model {model_name} failed: {e}")
+            time.sleep(3)
 
     raise RuntimeError(f"All Gemini models failed: {last_err}")
+
+
+def make_placeholder_scene(out_path: str) -> bool:
+    """Last-resort cream placeholder so one dead image never breaks the build."""
+    try:
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-f", "lavfi", "-i", "color=c=0xF3E8D2:s=768x1344",
+                "-frames:v", "1", out_path,
+            ],
+            check=True,
+            capture_output=True,
+        )
+        return os.path.exists(out_path)
+    except Exception as e:
+        print(f"Placeholder generation failed: {e}")
+        return False
 
 
 def download_rubber_hose_scene(image_prompt: str, out_path: str, seed: int) -> None:
@@ -147,24 +196,31 @@ def download_rubber_hose_scene(image_prompt: str, out_path: str, seed: int) -> N
                 url,
                 headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"},
             )
-            with urllib.request.urlopen(req, timeout=60) as resp:
+            with urllib.request.urlopen(req, timeout=90) as resp:
                 img_bytes = resp.read()
                 if len(img_bytes) > 10_000:
                     with open(out_path, "wb") as f:
                         f.write(img_bytes)
-                    print(f"Downloaded {out_path} ({len(img_bytes)//1024} KB)")
+                    print(f"Downloaded {out_path} ({len(img_bytes) // 1024} KB)")
                     return
+                print(f"Scene image attempt {attempt + 1}: response too small")
         except Exception as e:
-            print(f"Scene image attempt {attempt+1} failed for {out_path}: {e}")
+            print(f"Scene image attempt {attempt + 1} failed for {out_path}: {e}")
+        time.sleep(4 * (attempt + 1))
 
-    # Fallback: copy an earlier downloaded scene if network blips on one frame
-    for prev in range(8):
+    # Fallback 1: copy any scene that already downloaded
+    for prev in range(NUM_BEATS):
         candidate = f"public/scene_{prev}.png"
-        if os.path.exists(candidate) and candidate != out_path:
+        if candidate != out_path and os.path.exists(candidate):
             with open(candidate, "rb") as src, open(out_path, "wb") as dst:
                 dst.write(src.read())
             print(f"Used fallback copy {candidate} -> {out_path}")
             return
+
+    # Fallback 2: plain vintage-paper placeholder
+    if make_placeholder_scene(out_path):
+        print(f"Used paper placeholder for {out_path}")
+        return
     raise RuntimeError(f"Could not generate image for {out_path}")
 
 
@@ -217,10 +273,12 @@ async def build_assets(beats: list[dict]) -> int:
 
 def main():
     used = load_history()
-    topic = pick_fresh_topic(used)
+    client = get_client()
+    topic = pick_fresh_topic(client, used)
     print(f"Selected fresh topic: {topic}")
 
-    story = generate_story_json(topic, used)
+    story = generate_story_json(client, topic, used)
+    story["topic"] = topic
     total_frames = asyncio.run(build_assets(story["beats"]))
     story["fps"] = FPS
     story["totalFrames"] = total_frames
