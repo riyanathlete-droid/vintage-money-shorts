@@ -1,254 +1,193 @@
-import React from 'react';
+import React from "react";
 import {
   AbsoluteFill,
   Audio,
+  Img,
   Sequence,
   interpolate,
   spring,
   staticFile,
   useCurrentFrame,
   useVideoConfig,
-} from 'remotion';
+} from "remotion";
+import storyData from "../public/story.json";
 
-export type Expression = 'panicking' | 'scheming' | 'shocked' | 'smug' | 'broke';
-
-export type Beat = {
-  start: number;
-  end: number;
+interface Beat {
   narration: string;
-  expression: Expression;
-  prop: string;
-  on_screen: string;
   stamp?: string;
-};
+  imageFile: string;
+  audioFile: string;
+  startFrame: number;
+  durationFrames: number;
+}
 
-export type Story = {
-  title: string;
-  durationInFrames?: number;
-  beats: Beat[];
-};
-
-export const PAPER = '#F3E8D2';
-export const INK = '#1A1612';
-export const CRIMSON = '#B81D13';
-export const GOLD = '#D4A017';
-const CREAM = '#FFFDF7';
-const MARBLE = '#EFE6D2';
-const SOIL = '#8C6D46';
-const SOIL_DARK = '#6B5232';
-
-/* ------------------------------------------------------------------ */
-/* Frame: animated film grain, scratches, vignette, double border      */
-/* ------------------------------------------------------------------ */
-const VintageFrame: React.FC = () => {
+const BeatScene: React.FC<{ beat: Beat; index: number }> = ({ beat, index }) => {
   const frame = useCurrentFrame();
-  const flicker = 0.08 + Math.sin(frame * 0.7) * 0.02 + Math.cos(frame * 1.9) * 0.015;
-  const scratchX = (frame * 137) % 1000;
-  return (
-    <>
-      <svg
-        style={{position: 'absolute', inset: 0, opacity: 0.17, pointerEvents: 'none', mixBlendMode: 'multiply'}}
-        width="100%"
-        height="100%"
-      >
-        <filter id="paperGrain">
-          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={3} seed={frame % 7} stitchTiles="stitch" />
-        </filter>
-        <rect width="100%" height="100%" filter="url(#paperGrain)" />
-      </svg>
-      {/* Film scratch */}
-      <div
-        style={{
-          position: 'absolute',
-          top: 0,
-          bottom: 0,
-          left: scratchX,
-          width: 2,
-          background: 'rgba(26,22,18,0.10)',
-          opacity: frame % 9 < 3 ? 1 : 0,
-          pointerEvents: 'none',
-        }}
-      />
-      {/* Vignette */}
-      <div
-        style={{
-          position: 'absolute',
-          inset: 0,
-          background: `radial-gradient(ellipse at center, rgba(0,0,0,0) 52%, rgba(26,22,18,${0.42 + flicker}) 100%)`,
-          pointerEvents: 'none',
-          zIndex: 30,
-        }}
-      />
-      <div
-        style={{
-          position: 'absolute',
-          inset: 28,
-          border: `6px solid ${INK}`,
-          pointerEvents: 'none',
-          zIndex: 31,
-        }}
-      >
-        <div style={{position: 'absolute', inset: 10, border: `2px solid ${INK}`, opacity: 0.55}} />
-      </div>
-    </>
-  );
-};
+  const { fps } = useVideoConfig();
+  const dur = Math.max(1, beat.durationFrames);
 
-/* ------------------------------------------------------------------ */
-/* Props: multi-part, animated SVG illustrations                       */
-/* ------------------------------------------------------------------ */
-const Termite: React.FC<{x: number; y: number; phase: number; frame: number}> = ({x, y, phase, frame}) => {
-  const w = Math.sin(frame * 0.9 + phase) * 3;
-  return (
-    <g transform={`translate(${x} ${y})`} stroke={INK} strokeWidth={1.8} strokeLinecap="round">
-      <path d={`M -4 2 L ${-7 + w} 7 M 0 3 L ${w} 8 M 4 2 L ${7 - w} 7`} fill="none" />
-      <ellipse cx={0} cy={0} rx={7} ry={4} fill="#E8C98A" />
-      <circle cx={8} cy={-1} r={3.2} fill="#C98A3E" />
-      <path d="M 10 -3 L 14 -6 M 10 0 L 14 1" fill="none" />
-      <circle cx={9} cy={-2} r={0.9} fill={INK} stroke="none" />
-    </g>
+  // Alternate camera motion per beat (push-in vs pull-out + slight pan)
+  const zoomIn = index % 2 === 0;
+  const baseScale = interpolate(
+    frame,
+    [0, dur],
+    zoomIn ? [1.03, 1.15] : [1.15, 1.03],
+    { extrapolateRight: "clamp" }
   );
-};
 
-const BankProp: React.FC<{frame: number}> = ({frame}) => {
-  const shake = frame < 40 ? Math.sin(frame * 2.1) * 1.5 : Math.sin(frame * 0.5) * 0.6;
-  const bricks = [0, 1, 2, 3, 4].map((i) => {
-    const t = (frame * 3.2 + i * 52) % 250;
-    return {x: 48 + i * 30 + Math.sin(i * 3) * 8, y: 100 + t, r: t * 1.4 + i * 40, o: t > 220 ? (250 - t) / 30 : 1};
+  // Subtle 1930s rubber-hose rhythmic bounce
+  const bounceY = Math.sin((frame / fps) * Math.PI * 3.2) * 5;
+  const panX = interpolate(
+    frame,
+    [0, dur],
+    index % 2 === 0 ? [-14, 14] : [14, -14],
+    { extrapolateRight: "clamp" }
+  );
+
+  // Spring stamp slam + screen shake on first 8 frames
+  const stampScale = spring({
+    frame,
+    fps,
+    config: { damping: 11, stiffness: 180, mass: 0.8 },
   });
-  return (
-    <svg viewBox="0 0 220 260" width={340} height={400} style={{overflow: 'visible'}}>
-      <g transform={`translate(${shake} 0)`} stroke={INK} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round">
-        {/* Steps */}
-        <rect x={10} y={205} width={200} height={14} fill="#D5C09E" />
-        <rect x={22} y={191} width={176} height={14} fill="#E0CDA8" />
-        {/* Pediment */}
-        <polygon points="110,22 18,76 202,76" fill="#E6D5B8" />
-        <polygon points="110,40 50,72 170,72" fill="none" strokeWidth={2.5} />
-        <circle cx={110} cy={58} r={8} fill={GOLD} strokeWidth={3} />
-        <rect x={22} y={76} width={176} height={14} fill="#D5C09E" />
-        {/* Marble pillars with flutes + cracks */}
-        {[42, 92, 142].map((px, i) => (
-          <g key={px}>
-            <rect x={px} y={90} width={26} height={101} fill={MARBLE} />
-            <line x1={px + 9} y1={96} x2={px + 9} y2={186} strokeWidth={1.8} opacity={0.5} />
-            <line x1={px + 17} y1={96} x2={px + 17} y2={186} strokeWidth={1.8} opacity={0.5} />
-            <rect x={px - 4} y={86} width={34} height={8} fill="#D5C09E" strokeWidth={3} />
-            <rect x={px - 4} y={187} width={34} height={8} fill="#D5C09E" strokeWidth={3} />
-            <path
-              d={`M ${px + 13} 90 L ${px + 5} 118 L ${px + 20} 140 L ${px + 8} 172`}
-              fill="none"
-              stroke={CRIMSON}
-              strokeWidth={interpolate(frame, [0, 25 + i * 8], [0, 4], {extrapolateRight: 'clamp'})}
-            />
-          </g>
-        ))}
-        <text x="110" y="214" textAnchor="middle" fontSize="15" fontWeight={900} fill={INK} stroke="none" fontFamily="Georgia, serif">
-          FIRST NATIONAL BANK
-        </text>
-        {/* Padlocked door */}
-        <rect x={98} y={150} width={24} height={41} fill="#8C6D46" strokeWidth={3} />
-        {/* Closed sign */}
-        <g transform={`rotate(${Math.sin(frame / 6) * 6} 110 130)`}>
-          <rect x={86} y={112} width={48} height={24} fill={CREAM} strokeWidth={3} />
-          <text x="110" y="129" textAnchor="middle" fontSize="11" fontWeight={900} fill={CRIMSON} stroke="none">
-            CLOSED
-          </text>
-        </g>
-      </g>
-      {/* Falling bricks */}
-      {bricks.map((b, i) => (
-        <g key={i} transform={`translate(${b.x} ${b.y}) rotate(${b.r})`} opacity={b.o}>
-          <rect x={-9} y={-5} width={18} height={10} fill="#B5532E" stroke={INK} strokeWidth={3} />
-        </g>
-      ))}
-    </svg>
-  );
-};
+  const shakeX =
+    frame < 8 ? Math.sin(frame * 2.5) * (8 - frame) * 1.6 : 0;
 
-const GoldProp: React.FC<{frame: number}> = ({frame}) => {
-  const glint = (offset: number) => 0.6 + Math.abs(Math.sin((frame + offset) / 7)) * 0.9;
-  const bar = (x: number, y: number, key: string) => (
-    <g key={key}>
-      <polygon points={`${x},${y} ${x + 80},${y} ${x + 64},${y - 28} ${x + 16},${y - 28}`} fill="#F2C94C" />
-      <rect x={x} y={y} width={80} height={22} fill={GOLD} />
-      <text x={x + 40} y={y + 16} textAnchor="middle" fontSize="11" fontWeight={900} fill={INK} stroke="none" fontFamily="Georgia, serif">
-        999 FINE
-      </text>
-    </g>
-  );
+  // Synced 3-word karaoke chunks across exact beat duration
+  const words = beat.narration.trim().split(/\s+/);
+  const progress = Math.min(0.999, frame / dur);
+  const activeWordIdx = Math.floor(progress * words.length);
+  const chunkIndex = Math.floor(activeWordIdx / 3);
+  const chunkWords = words.slice(chunkIndex * 3, chunkIndex * 3 + 3);
+  const localActive = activeWordIdx % 3;
+
+  // Subtle 1930s film gate flicker
+  const flickerOpacity = 0.04 + ((frame * 7) % 5) * 0.012;
+
   return (
-    <svg viewBox="0 0 220 220" width={340} height={340} style={{overflow: 'visible'}}>
-      <g stroke={INK} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round">
-        {bar(20, 185, 'b1')}
-        {bar(112, 185, 'b2')}
-        {bar(66, 157, 'b3')}
-        {/* Loose coins */}
-        {[0, 1, 2].map((i) => {
-          const bob = Math.sin(frame / 6 + i * 2) * 4;
+    <AbsoluteFill
+      style={{
+        backgroundColor: "#F3E8D2",
+        overflow: "hidden",
+        transform: `translateX(${shakeX}px)`,
+      }}
+    >
+      <Audio src={staticFile(beat.audioFile)} />
+
+      {/* 1930s Rubber-Hose Cartoon Scene */}
+      <Img
+        src={staticFile(beat.imageFile)}
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          transform: `scale(${baseScale}) translate(${panX}px, ${bounceY}px)`,
+        }}
+      />
+
+      {/* Vintage vignette + double ink frame */}
+      <AbsoluteFill
+        style={{
+          boxShadow: "inset 0 0 130px rgba(24, 17, 10, 0.72)",
+          border: "14px solid #1A1410",
+          pointerEvents: "none",
+        }}
+      />
+
+      {/* Film grain & projector flicker */}
+      <AbsoluteFill
+        style={{
+          backgroundColor: `rgba(255, 244, 214, ${flickerOpacity})`,
+          mixBlendMode: "multiply",
+          pointerEvents: "none",
+        }}
+      />
+
+      {/* Crimson 1930s Ink Stamp */}
+      {beat.stamp && (
+        <div
+          style={{
+            position: "absolute",
+            top: 90,
+            right: index % 2 === 0 ? 54 : undefined,
+            left: index % 2 === 1 ? 54 : undefined,
+            transform: `scale(${stampScale}) rotate(${index % 2 === 0 ? -6 : 6}deg)`,
+            border: "6px solid #B81D13",
+            backgroundColor: "rgba(243, 232, 210, 0.92)",
+            color: "#B81D13",
+            padding: "10px 24px",
+            fontFamily: "Georgia, 'Times New Roman', serif",
+            fontWeight: 900,
+            fontSize: 40,
+            letterSpacing: 3,
+            textTransform: "uppercase",
+            boxShadow: "6px 6px 0px #1A1410",
+          }}
+        >
+          {beat.stamp}
+        </div>
+      )}
+
+      {/* Synced 3-Word Karaoke Captions */}
+      <div
+        style={{
+          position: "absolute",
+          bottom: 150,
+          left: 44,
+          right: 44,
+          display: "flex",
+          justifyContent: "center",
+          flexWrap: "wrap",
+          gap: 14,
+          backgroundColor: "rgba(26, 20, 16, 0.88)",
+          border: "4px solid #F3E8D2",
+          borderRadius: 18,
+          padding: "18px 24px",
+          boxShadow: "0 10px 28px rgba(0,0,0,0.55)",
+        }}
+      >
+        {chunkWords.map((word, i) => {
+          const isCurrent = i === localActive;
           return (
-            <g key={i} transform={`translate(${52 + i * 56} ${70 + bob + (i === 1 ? -18 : 0)})`}>
-              <circle r={24} fill={GOLD} />
-              <circle r={17} fill="#F2C94C" strokeWidth={2.5} />
-              <text y={9} textAnchor="middle" fontSize="26" fontWeight={900} fill={INK} stroke="none" fontFamily="Georgia, serif">
-                $
-              </text>
-            </g>
+            <span
+              key={`${chunkIndex}-${i}`}
+              style={{
+                fontFamily: "'Arial Black', Impact, sans-serif",
+                fontSize: 54,
+                fontWeight: 900,
+                textTransform: "uppercase",
+                color: isCurrent ? "#FF3B30" : "#F3E8D2",
+                transform: isCurrent ? "scale(1.1)" : "scale(1.0)",
+                textShadow: "3px 3px 0px #000000",
+                transition: "transform 60ms ease-out",
+              }}
+            >
+              {word}
+            </span>
           );
         })}
-        {/* Glints */}
-        {[[40, 40, 0], [182, 52, 9], [150, 120, 17]].map(([gx, gy, o], i) => (
-          <g key={i} transform={`translate(${gx} ${gy}) scale(${glint(o)})`}>
-            <path d="M 0 -14 L 3 -3 L 14 0 L 3 3 L 0 14 L -3 3 L -14 0 L -3 -3 Z" fill={CREAM} strokeWidth={2.5} />
-          </g>
-        ))}
-      </g>
-    </svg>
+      </div>
+    </AbsoluteFill>
   );
 };
 
-const JarProp: React.FC<{frame: number}> = ({frame}) => (
-  <svg viewBox="0 0 220 240" width={340} height={370} style={{overflow: 'visible'}}>
-    <g stroke={INK} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round">
-      {/* Grass line */}
-      <path d="M 5 62 L 215 62" stroke="#5E7B3A" strokeWidth={9} />
-      {/* Cross-section soil */}
-      <rect x={5} y={66} width={210} height={168} fill={SOIL} />
-      {[[30, 90], [70, 215], [150, 100], [190, 200], [20, 170], [200, 140], [120, 220], [60, 130]].map(([dx, dy], i) => (
-        <circle key={i} cx={dx} cy={dy} r={3 + (i % 3)} fill={SOIL_DARK} stroke="none" />
-      ))}
-      {/* Jar */}
-      <rect x={78} y={90} width={64} height={16} rx={5} fill="#C4B08B" />
-      <rect x={66} y={106} width={88} height={108} rx={20} fill={CREAM} fillOpacity={0.92} />
-      <rect x={80} y={130} width={60} height={34} rx={3} fill="#C7D8B6" transform="rotate(-8 110 147)" />
-      <text x="110" y="153" textAnchor="middle" fontSize="22" fontWeight={900} fill={INK} stroke="none">
-        $$$
-      </text>
-      {/* Gnaw holes in the jar */}
-      <circle cx={148} cy={170} r={6} fill={SOIL_DARK} strokeWidth={3} />
-      {/* Termites crawling toward the jar */}
-      {[0, 1, 2, 3].map((i) => {
-        const x = ((frame * 1.6 + i * 55) % 230) - 10;
-        const y = 188 + (i % 2) * 22;
-        return <Termite key={i} x={x} y={y} phase={i * 1.7} frame={frame} />;
-      })}
-    </g>
-  </svg>
-);
-
-const StockProp: React.FC<{frame: number}> = ({frame}) => {
-  const tapeShift = (frame * 4) % 160;
-  const arrowPulse = 1 + Math.sin(frame / 4) * 0.08;
+export const VintageShort: React.FC = () => {
+  const beats = (storyData as { beats: Beat[] }).beats || [];
   return (
-    <svg viewBox="0 0 220 240" width={340} height={370} style={{overflow: 'visible'}}>
-      <defs>
-        <clipPath id="tapeClip">
-          <rect x={14} y={188} width={192} height={28} />
-        </clipPath>
-      </defs>
-      <g stroke={INK} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round">
-        <rect x={20} y={20} width={180} height={150} rx={10} fill={CREAM} />
-        {/* Grid */}
+    <AbsoluteFill style={{ backgroundColor: "#1A1410" }}>
+      {beats.map((beat, idx) => (
+        <Sequence
+          key={idx}
+          from={beat.startFrame}
+          durationInFrames={beat.durationFrames}
+        >
+          <BeatScene beat={beat} index={idx} />
+        </Sequence>
+      ))}
+    </AbsoluteFill>
+  );
+};
+*/}
         {[55, 90, 125].map((gy) => (
           <line key={gy} x1={30} y1={gy} x2={190} y2={gy} strokeWidth={1.5} opacity={0.3} />
         ))}
