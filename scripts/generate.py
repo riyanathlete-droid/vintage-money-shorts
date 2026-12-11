@@ -112,7 +112,7 @@ Rules:
 - "imagePrompt" must describe a vivid 1930s rubber-hose cartoon action scene with bowler-hat characters, coins, banks, scrolls, or vaults. Do NOT include any text or words inside imagePrompt.
 """
 
-    models = ["gemini-2.5-flash-lite", "gemini-2.5-flash"]
+        models = ["gemini-3.5-flash-lite", "gemini-3-flash"]
     last_err = None
     for model_name in models:
         try:
