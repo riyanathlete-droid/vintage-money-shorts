@@ -1,96 +1,88 @@
 {
-  "topic": "The 1930s Federal Reserve Piggy Bank Heist",
-  "title": "When America Ran Out of Piggy Banks",
-  "description": "Discover how the US Postal Service literally sold penny savings banks to desperate citizens during the Great Depression. A bizarre historical money craze you won't believe! #1930s #History #Money #Shorts",
+  "topic": "How Al Capone's soup kitchens fed Chicago while banks collapsed in 1931",
+  "title": "When A Mobster Fed Starving Bankers #Shorts",
+  "description": "Discover how Chicago's most infamous gangster ran the best soup kitchens while the financial system crashed in 1931. #Shorts #1930sHistory #HistoryOfMoney",
   "tags": [
-    "1930s",
-    "history",
-    "money",
+    "1930s history",
+    "history of money",
     "great depression",
+    "financial history",
     "shorts"
   ],
   "beats": [
     {
-      "start": 0.0,
-      "end": 4.0,
-      "narration": "In 1930, Uncle Sam became a literal piggy bank dealer!",
-      "expression": "smug",
-      "prop": "bank",
-      "on_screen": "PIGGY BANK HEIST",
-      "stamp": "WILD 1930S"
+      "narration": "In terrifying October 1931, thousands of desperate Chicagoans starved as banks collapsed completely.",
+      "stamp": "OCTOBER 1931",
+      "imagePrompt": "rubber-hose cartoon bowler-hatted bankers running away in panic from a massive collapsing bank building with flying dollar bills",
+      "audioFile": "beat_0.mp3",
+      "imageFile": "scene_0.png",
+      "durationFrames": 189,
+      "startFrame": 0
     },
     {
-      "start": 4.0,
-      "end": 8.0,
-      "narration": "With real banks exploding everywhere, people stuffed cash in mattresses.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "BANK PANIC"
+      "narration": "The federal government offered zero help, leaving millions of hungry citizens completely stranded.",
+      "stamp": "ZERO HELP",
+      "imagePrompt": "sad rubber-hose cartoon characters with empty soup bowls sitting under a giant cobweb-covered government building sign",
+      "audioFile": "beat_1.mp3",
+      "imageFile": "scene_1.png",
+      "durationFrames": 162,
+      "startFrame": 189
     },
     {
-      "start": 8.0,
-      "end": 12.0,
-      "narration": "So the Postal Service swooped in with official locked savings tins.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "POST OFFICE"
+      "narration": "Enter the most notorious gangster in America, Al Capone, with a shocking master plan.",
+      "stamp": "ENTER CAPONE",
+      "imagePrompt": "sneaky rubber-hose cartoon mobster in a pinstripe suit and fedora holding a massive money bag with a dollar sign",
+      "audioFile": "beat_2.mp3",
+      "imageFile": "scene_2.png",
+      "durationFrames": 159,
+      "startFrame": 351
     },
     {
-      "start": 12.0,
-      "end": 16.0,
-      "narration": "You dropped your loose change in, but you couldn't open it yourself!",
-      "expression": "shocked",
-      "prop": "jar",
-      "on_screen": "LOCKED TIGHT"
+      "narration": "He proudly opened a soup kitchen serving three massive meals every single day.",
+      "stamp": "SOUP KITCHEN",
+      "imagePrompt": "giant rubber-hose cartoon soup pot steaming furiously with happy cartoon tramps lining up with oversized spoons",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 140,
+      "startFrame": 510
     },
     {
-      "start": 16.0,
-      "end": 20.0,
-      "narration": "You had to lug the heavy metal brick back to the post office.",
-      "expression": "broke",
-      "prop": "gold",
-      "on_screen": "HEAVY METAL"
+      "narration": "Capone spent thousands of daily dollars on fresh bread, coffee, and hearty beef stew.",
+      "stamp": "DAILY CASH",
+      "imagePrompt": "rubber-hose cartoon chef pouring endless golden coins and giant sausages into a boiling cauldron of soup",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 161,
+      "startFrame": 650
     },
     {
-      "start": 20.0,
-      "end": 24.0,
-      "narration": "Only the postal worker had the key to unlock your meager savings.",
-      "expression": "smug",
-      "prop": "bank",
-      "on_screen": "SECRET KEY"
+      "narration": "His kitchen famously fed more hungry people than any official charity organization in town.",
+      "stamp": "BEATING CHARITY",
+      "imagePrompt": "rubber-hose cartoon mobster flexing huge muscles while a tiny charity official cries next to an empty plate",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 156,
+      "startFrame": 811
     },
     {
-      "start": 24.0,
-      "end": 28.0,
-      "narration": "Millions of Americans trusted postal workers more than Wall Street bankers.",
-      "expression": "shocked",
-      "prop": "stock",
-      "on_screen": "TRUST ISSUES"
+      "narration": "While Wall Street barons went broke, the mob boss became Chicago's greatest financial savior.",
+      "stamp": "FINANCIAL SAVIOR",
+      "imagePrompt": "rubber-hose cartoon gangster wearing a shiny crown made of coins while sitting proudly on a throne of stacked gold bullion",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 164,
+      "startFrame": 967
     },
     {
-      "start": 28.0,
-      "end": 32.0,
-      "narration": "It funded government debt while keeping pennies safe from greedy thieves.",
-      "expression": "scheming",
-      "prop": "cash",
-      "on_screen": "SMART HACK"
-    },
-    {
-      "start": 32.0,
-      "end": 36.0,
-      "narration": "Eventually, digital banking killed the tiny tin mail-order vault craze.",
-      "expression": "broke",
-      "prop": "law",
-      "on_screen": "R.I.P. TINS"
-    },
-    {
-      "start": 36.0,
-      "end": 40.0,
-      "narration": "Which proves that in 1930, Uncle Sam became a literal piggy bank dealer!",
-      "expression": "smug",
-      "prop": "bank",
-      "on_screen": "LOOP AGAIN"
+      "narration": "Proof that sometimes the worst criminals managed the money crisis better than bankers.",
+      "stamp": "WILD TWIST",
+      "imagePrompt": "rubber-hose cartoon banker wearing a barrel while the mobster drives away laughing in a vintage getaway car",
+      "audioFile": "beat_7.mp3",
+      "imageFile": "scene_7.png",
+      "durationFrames": 138,
+      "startFrame": 1131
     }
   ],
-  "durationInFrames": 1200
+  "fps": 30,
+  "totalFrames": 1269
 }
