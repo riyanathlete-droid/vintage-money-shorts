@@ -1,7 +1,8 @@
 {
-  "topic": "How FDR's first Fireside Chat stopped a nationwide bank panic in 60 seconds",
-  "title": "How One Radio Chat Saved America's Banks! #Shorts",
-  "description": "Discover how Franklin D. Roosevelt used a single radio broadcast to halt a devastating national financial panic in 1933. #Shorts #1930sHistory #HistoryOfMoney",
+  "topic": "The Bonus Army of 1932: 43,000 veterans marching on Washington for promised cash",
+  "title": "43,000 Veterans Marched For This Cash #Shorts",
+  "title_best": "43,000 Veterans Marched For This Cash #Shorts",
+  "description": "Forty-three thousand desperate World War I veterans marched on Washington in 1932 demanding their promised cash bonuses early. What started as a peaceful protest turned into a shocking government showdown. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -11,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "In March 1933, terrified citizens rushed to empty every single American bank.",
-      "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "BANK PANIC",
-      "stamp": "TOTAL CHAOS",
-      "imagePrompt": "empty 1930s city street with closed bank doors and scattered debris",
+      "narration": "Forty-three thousand angry veterans marched straight into Washington in 1932.",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "43,000 VETS",
+      "stamp": "CASH PROMISED",
+      "imagePrompt": "empty 1930s washington dc boulevard with capitol dome in the background and blowing dust",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 168,
+      "durationFrames": 151,
       "startFrame": 0
     },
     {
-      "narration": "President Roosevelt desperately needed a radical plan to stop the total financial collapse.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "THE PLAN",
-      "imagePrompt": "empty 1930s wood paneled presidential office desk with a vintage microphone",
+      "narration": "Congress promised them a giant cash bonus for World War one.",
+      "expression": "smug",
+      "prop": "gold",
+      "on_screen": "BIG BONUS",
+      "imagePrompt": "empty 1930s treasury department exterior with stone columns and closed wooden doors",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 150,
-      "startFrame": 168
+      "durationFrames": 115,
+      "startFrame": 151
     },
     {
-      "narration": "He bypassed newspapers entirely and spoke directly through home radios to millions nationwide.",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "RADIO CHAT",
-      "imagePrompt": "empty 1930s suburban living room interior with a vintage wooden radio cabinet",
-      "audioFile": "beat_2.mp3",
-      "imageFile": "scene_2.png",
-      "durationFrames": 166,
-      "startFrame": 318
-    },
-    {
-      "narration": "FDR explained complex banking rules in simple terms that every worried family understood.",
-      "expression": "smug",
-      "prop": "jar",
-      "on_screen": "SIMPLE TRUTH",
-      "imagePrompt": "empty 1930s rural farmhouse interior with a rustic wooden table and chair",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 160,
-      "startFrame": 484
-    },
-    {
-      "narration": "He assured them keeping money in insured banks was safer than under mattresses.",
-      "expression": "broke",
-      "prop": "gold",
-      "on_screen": "SAFE VAULTS",
-      "imagePrompt": "empty 1930s bank vault interior with heavy steel open doors and empty shelves",
-      "audioFile": "beat_4.mp3",
-      "imageFile": "scene_4.png",
-      "durationFrames": 135,
-      "startFrame": 644
-    },
-    {
-      "narration": "Millions of anxious listeners suddenly paused their withdrawals and trusted the calm presidential voice.",
-      "expression": "shocked",
-      "prop": "stock",
-      "on_screen": "TRUST RESTORED",
-      "imagePrompt": "empty 1930s sidewalk outside a large stone municipal building at dusk",
-      "audioFile": "beat_5.mp3",
-      "imageFile": "scene_5.png",
-      "durationFrames": 162,
-      "startFrame": 779
-    },
-    {
-      "narration": "When banks reopened the next morning, lines reversed with people depositing cash instead.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "CASH FLOW",
-      "imagePrompt": "empty 1930s neoclassical bank lobby with marble pillars and polished tiled floors",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 153,
-      "startFrame": 941
-    },
-    {
-      "narration": "A simple microphone chat proved communication is often stronger than physical currency.",
+      "narration": "There was just one giant problem during the Great Depression.",
       "expression": "panicking",
       "prop": "bank",
-      "on_screen": "THE POWER",
-      "stamp": "GREAT LESSON",
-      "imagePrompt": "empty 1930s radio broadcasting studio with a vintage microphone on a stand",
+      "on_screen": "ZERO MONEY",
+      "imagePrompt": "empty 1930s bank interior with empty coin trays and scattered ledgers on the floor",
+      "audioFile": "beat_2.mp3",
+      "imageFile": "scene_2.png",
+      "durationFrames": 102,
+      "startFrame": 266
+    },
+    {
+      "narration": "The government completely ran out of money to pay them.",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "EMPTY VAULTS",
+      "imagePrompt": "empty 1930s federal reserve vault with open heavy steel doors and dark shadows",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 97,
+      "startFrame": 368
+    },
+    {
+      "narration": "But the worst part was still coming for the marchers.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "BAD LAW",
+      "imagePrompt": "empty 1930s senate chamber with rows of empty wooden desks under dim chandeliers",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 93,
+      "startFrame": 465
+    },
+    {
+      "narration": "Lawmakers voted down the cash bill and told everyone leave.",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "DENIED",
+      "imagePrompt": "empty 1930s washington street with abandoned tents and smoldering campfire ash on the curb",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 115,
+      "startFrame": 558
+    },
+    {
+      "narration": "Instead of leaving, thousands camped out right near the capital.",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "TENT CITY",
+      "imagePrompt": "empty 1930s open field near a river with makeshift shacks and wooden crates",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 114,
+      "startFrame": 673
+    },
+    {
+      "narration": "Forty-three thousand angry veterans marched straight into Washington in 1932.",
+      "expression": "broke",
+      "prop": "gold",
+      "on_screen": "THE MARCH",
+      "stamp": "LOOP START",
+      "imagePrompt": "empty 1930s washington dc avenue at sunrise with long shadows and no people",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 148,
-      "startFrame": 1094
+      "durationFrames": 151,
+      "startFrame": 787
     }
   ],
   "fps": 30,
-  "totalFrames": 1242
+  "totalFrames": 938
 }
