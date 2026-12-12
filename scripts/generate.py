@@ -22,7 +22,6 @@ MODELS = ["gemini-3.5-flash-lite", "gemini-3-flash"]
 EXPRESSIONS = ["panicking", "scheming", "shocked", "smug", "broke"]
 PROPS = ["bank", "gold", "jar", "stock", "law", "cash"]
 
-# Backgrounds only: the animated character and props are drawn by Remotion on top.
 STYLE_PREFIX = (
     "1930s vintage rubber hose cartoon background scene, Fleischer Studios style, "
     "hand-drawn black ink outlines on warm aged cream paper (#F3E8D2), "
@@ -84,7 +83,6 @@ def get_client() -> genai.Client:
 
 
 def invent_new_topic(client: genai.Client, used: list[str]) -> str:
-    """Pool exhausted: ask Gemini for a brand-new 1930s money topic."""
     avoid = "\n".join(f"- {t}" for t in used[-60:]) or "None"
     prompt = (
         "Suggest ONE specific, surprising 1930s money / Great Depression history topic for a "
@@ -115,7 +113,6 @@ def pick_fresh_topic(client: genai.Client, used: list[str]) -> str:
 
 
 def clean_beats(beats: list[dict]) -> list[dict]:
-    """Make sure every beat has a valid expression/prop and never repeats back to back."""
     prev_expr, prev_prop = None, None
     for i, b in enumerate(beats):
         expr = str(b.get("expression", "")).lower().strip()
@@ -129,8 +126,8 @@ def clean_beats(beats: list[dict]) -> list[dict]:
         b["expression"] = expr
         b["prop"] = prop
         b["on_screen"] = str(b.get("on_screen", "")).strip().upper()[:18]
-        if i != 0:
-            b.pop("stamp", None) if not b.get("stamp") else None
+        if i != 0 and not b.get("stamp"):
+            b.pop("stamp", None)
         prev_expr, prev_prop = expr, prop
     return beats
 
@@ -138,7 +135,7 @@ def clean_beats(beats: list[dict]) -> list[dict]:
 def generate_story_json(client: genai.Client, topic: str, used: list[str]) -> dict:
     avoid_list = "\n".join(f"- {t}" for t in used[-15:]) or "None"
 
-    prompt = f"""Write a viral, fast-paced 40-second animated YouTube Short with a real STORY (hook, rising trouble, twist, takeaway) about this EXACT 1930s money history topic:
+    prompt = f"""Write a viral, fast-paced 40-second animated YouTube Short with a real STORY about this EXACT 1930s money history topic:
 TOPIC: {topic}
 
 A funny 1930s rubber-hose character in a bowler hat acts out every beat. Do NOT write about any of these previously covered topics:
@@ -147,12 +144,13 @@ A funny 1930s rubber-hose character in a bowler hat acts out every beat. Do NOT 
 Return ONLY valid JSON (no markdown fences) matching this exact schema:
 {{
   "topic": "{topic}",
-  "title": "Punchy curiosity title under 55 chars #Shorts",
-  "description": "2-sentence curiosity hook about this specific 1930s money event. #Shorts #1930sHistory #HistoryOfMoney",
+  "title": "Three title options separated by | , each under 55 chars, each with a number or a 'banned/secret/illegal' angle, ending with #Shorts",
+  "title_best": "The single best of those three titles",
+  "description": "First sentence is the hook. Then 1-2 sentences of context. End with #1930sHistory #HistoryOfMoney #Shorts",
   "tags": ["1930s history", "history of money", "great depression", "financial history", "shorts"],
   "beats": [
     {{
-      "narration": "Short punchy spoken sentence (10-14 words max).",
+      "narration": "Short punchy spoken sentence (8-12 words max).",
       "expression": "shocked",
       "prop": "bank",
       "on_screen": "9,000 BANKS",
@@ -163,14 +161,15 @@ Return ONLY valid JSON (no markdown fences) matching this exact schema:
 }}
 
 Rules:
-- Create exactly {NUM_BEATS} beats. Each beat narration MUST be 10 to 14 words so it reads briskly in ~4.5 seconds.
-- Beat 1 must be a shocking 3-second hook with specific numbers or dates from 1930-1939.
-- Beat {NUM_BEATS} must end with a sharp twist or takeaway.
-- "expression" is the character's emotion this beat and MUST be one of: panicking, scheming, shocked, smug, broke. Match it to the narration and never repeat the same value on two beats in a row.
-- "prop" is the object shown beside the character and MUST be one of: bank, gold, jar, stock, law, cash. Pick the one that fits the narration and never repeat it on two beats in a row.
+- Create exactly {NUM_BEATS} beats, each narration 8 to 12 words so it reads briskly.
+- HOOK (beat 1): the first 3 words must be a question or a shocking number from 1930-1939. Make the viewer ask "wait, what?" before the 2nd beat.
+- CURIOSITY GAP (beat 4 or 5): include a line like "But the worst part was still coming." so viewers stay to see the payoff.
+- LOOP (beat {NUM_BEATS}): the last line must connect back to the hook's idea, so the Short feels like it restarts when it loops. Do not end on a summary.
+- "expression" MUST be one of: panicking, scheming, shocked, smug, broke. Match it to the narration and never repeat the same value on two beats in a row.
+- "prop" MUST be one of: bank, gold, jar, stock, law, cash. Pick the one that fits the narration and never repeat it on two beats in a row.
 - "on_screen" is a punchy 1-3 word UPPERCASE stat or number (e.g. "$20.67", "ILLEGAL GOLD", "9,000 BANKS").
 - "stamp" is optional; include it only on beats 1 and {NUM_BEATS}.
-- "imagePrompt" describes ONLY an empty 1930s background location (street, bank interior, farm field, vault, courthouse). NO people, NO characters, NO faces, NO text or words inside imagePrompt.
+- "imagePrompt" describes ONLY an empty 1930s background location. NO people, NO characters, NO faces, NO text or words inside imagePrompt.
 """
 
     last_err = None
@@ -190,6 +189,10 @@ Rules:
             beats = data.get("beats") or []
             if len(beats) >= 6 and all(str(b.get("narration", "")).strip() for b in beats):
                 data["beats"] = clean_beats(beats[:NUM_BEATS])
+                best = str(data.get("title_best") or "").strip()
+                if not best:
+                    best = str(data.get("title", "")).split("|")[0].strip()
+                data["title"] = best
                 return data
             print(f"Model {model_name} returned {len(beats)} usable beats; trying next model")
         except Exception as e:
@@ -201,7 +204,6 @@ Rules:
 
 
 def make_placeholder_scene(out_path: str) -> bool:
-    """Last-resort cream placeholder so one dead image never breaks the build."""
     try:
         subprocess.run(
             [
