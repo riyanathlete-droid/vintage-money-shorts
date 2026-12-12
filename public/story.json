@@ -1,7 +1,7 @@
 {
-  "topic": "Why the US Government confiscated all private silver in 1934",
-  "title": "When Uncle Sam Stole Every Silver Coin #Shorts",
-  "description": "Discover how the US government forced citizens to hand over their silver in 1934. Uncover the shocking monetary history behind this forgotten mandate. #Shorts #1930sHistory #HistoryOfMoney",
+  "topic": "How FDR's first Fireside Chat stopped a nationwide bank panic in 60 seconds",
+  "title": "How One Radio Chat Saved America's Banks! #Shorts",
+  "description": "Discover how Franklin D. Roosevelt used a single radio broadcast to halt a devastating national financial panic in 1933. #Shorts #1930sHistory #HistoryOfMoney",
   "tags": [
     "1930s history",
     "history of money",
@@ -11,78 +11,96 @@
   ],
   "beats": [
     {
-      "narration": "In June 1934, the US government forced citizens to surrender their silver.",
-      "stamp": "JUNE 1934",
-      "imagePrompt": "shocked bowler-hatted 1930s citizen staring at a government seizure notice in a dusty town square",
+      "narration": "In March 1933, terrified citizens rushed to empty every single American bank.",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "BANK PANIC",
+      "stamp": "TOTAL CHAOS",
+      "imagePrompt": "empty 1930s city street with closed bank doors and scattered debris",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 156,
+      "durationFrames": 168,
       "startFrame": 0
     },
     {
-      "narration": "Washington wanted massive silver reserves to back up a collapsing national economy.",
-      "stamp": "MASSIVE RESERVES",
-      "imagePrompt": "sweating 1930s politicians frantically dumping shiny silver coins into a massive metal vault",
+      "narration": "President Roosevelt desperately needed a radical plan to stop the total financial collapse.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "THE PLAN",
+      "imagePrompt": "empty 1930s wood paneled presidential office desk with a vintage microphone",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 141,
-      "startFrame": 156
+      "durationFrames": 150,
+      "startFrame": 168
     },
     {
-      "narration": "The Silver Purchase Act ordered every private stash shipped to federal mints.",
-      "stamp": "PURCHASE ACT",
-      "imagePrompt": "long line of bowler-hatted citizens carrying heavy burlap sacks toward a looming federal mint",
+      "narration": "He bypassed newspapers entirely and spoke directly through home radios to millions nationwide.",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "RADIO CHAT",
+      "imagePrompt": "empty 1930s suburban living room interior with a vintage wooden radio cabinet",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 130,
-      "startFrame": 297
+      "durationFrames": 166,
+      "startFrame": 318
     },
     {
-      "narration": "Armed treasury agents tracked down hoarders hiding silver coins under floorboards.",
-      "stamp": "TREASURY AGENTS",
-      "imagePrompt": "sneaky 1930s inspector using a magnifying glass to hunt for hidden silver coins inside a floorboard",
+      "narration": "FDR explained complex banking rules in simple terms that every worried family understood.",
+      "expression": "smug",
+      "prop": "jar",
+      "on_screen": "SIMPLE TRUTH",
+      "imagePrompt": "empty 1930s rural farmhouse interior with a rustic wooden table and chair",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 143,
-      "startFrame": 427
+      "durationFrames": 160,
+      "startFrame": 484
     },
     {
-      "narration": "Citizens received below-market paper rates instead of the true value of their metal.",
-      "stamp": "PAPER RATES",
-      "imagePrompt": "frustrated bowler-hatted merchant angrily tossing worthless paper bills into the air while holding a single coin",
+      "narration": "He assured them keeping money in insured banks was safer than under mattresses.",
+      "expression": "broke",
+      "prop": "gold",
+      "on_screen": "SAFE VAULTS",
+      "imagePrompt": "empty 1930s bank vault interior with heavy steel open doors and empty shelves",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 138,
-      "startFrame": 570
+      "durationFrames": 135,
+      "startFrame": 644
     },
     {
-      "narration": "Millions of ounces of private silver vanished into deep vaults at West Point.",
-      "stamp": "WEST POINT",
-      "imagePrompt": "huge mechanical crane lifting giant piles of glistening silver bars into a heavily fortified underground bunker",
+      "narration": "Millions of anxious listeners suddenly paused their withdrawals and trusted the calm presidential voice.",
+      "expression": "shocked",
+      "prop": "stock",
+      "on_screen": "TRUST RESTORED",
+      "imagePrompt": "empty 1930s sidewalk outside a large stone municipal building at dusk",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 132,
-      "startFrame": 708
+      "durationFrames": 162,
+      "startFrame": 779
     },
     {
-      "narration": "This extreme measure permanently altered American monetary policy and private property rights.",
-      "stamp": "POLICY SHIFT",
-      "imagePrompt": "stern bowler-hatted official slamming a giant official government decree stamp onto a glowing silver coin",
+      "narration": "When banks reopened the next morning, lines reversed with people depositing cash instead.",
+      "expression": "smug",
+      "prop": "cash",
+      "on_screen": "CASH FLOW",
+      "imagePrompt": "empty 1930s neoclassical bank lobby with marble pillars and polished tiled floors",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 158,
-      "startFrame": 840
+      "durationFrames": 153,
+      "startFrame": 941
     },
     {
-      "narration": "The government made hoarding silver illegal overnight to rescue the crashing banking system.",
-      "stamp": "OVERNIGHT BAN",
-      "imagePrompt": "surprised bowler-hatted citizen staring at a locked iron bank door with a giant padlock",
+      "narration": "A simple microphone chat proved communication is often stronger than physical currency.",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "THE POWER",
+      "stamp": "GREAT LESSON",
+      "imagePrompt": "empty 1930s radio broadcasting studio with a vintage microphone on a stand",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 146,
-      "startFrame": 998
+      "durationFrames": 148,
+      "startFrame": 1094
     }
   ],
   "fps": 30,
-  "totalFrames": 1144
+  "totalFrames": 1242
 }
