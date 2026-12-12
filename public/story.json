@@ -1,7 +1,7 @@
 {
-  "topic": "Executive Order 6102: How FDR made owning gold illegal in 1933",
-  "title": "When Owning Gold Was A Crime #Shorts",
-  "description": "Discover how the US government outlawed private gold ownership overnight in 1933. Find out why citizens had to surrender their wealth.",
+  "topic": "Why the US Government confiscated all private silver in 1934",
+  "title": "When Uncle Sam Stole Every Silver Coin #Shorts",
+  "description": "Discover how the US government forced citizens to hand over their silver in 1934. Uncover the shocking monetary history behind this forgotten mandate. #Shorts #1930sHistory #HistoryOfMoney",
   "tags": [
     "1930s history",
     "history of money",
@@ -11,78 +11,78 @@
   ],
   "beats": [
     {
-      "narration": "In April 1933, Uncle Sam made owning private gold completely illegal.",
-      "stamp": "ILLEGAL GOLD",
-      "imagePrompt": "sweating 1930s banker running away from massive falling gold coins in a rubber hose cartoon style",
+      "narration": "In June 1934, the US government forced citizens to surrender their silver.",
+      "stamp": "JUNE 1934",
+      "imagePrompt": "shocked bowler-hatted 1930s citizen staring at a government seizure notice in a dusty town square",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 159,
+      "durationFrames": 156,
       "startFrame": 0
     },
     {
-      "narration": "President Roosevelt signed Executive Order 6102 to fix the broken economy.",
-      "stamp": "SECRET ORDER",
-      "imagePrompt": "sneaky 1930s politician in a bowler hat hiding a giant legal scroll behind his back",
+      "narration": "Washington wanted massive silver reserves to back up a collapsing national economy.",
+      "stamp": "MASSIVE RESERVES",
+      "imagePrompt": "sweating 1930s politicians frantically dumping shiny silver coins into a massive metal vault",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 151,
-      "startFrame": 159
+      "durationFrames": 141,
+      "startFrame": 156
     },
     {
-      "narration": "Ordinary citizens faced ten years in prison for keeping shiny yellow coins.",
-      "stamp": "PRISON THREAT",
-      "imagePrompt": "scared cartoon character behind iron prison bars holding a single shiny gold coin",
+      "narration": "The Silver Purchase Act ordered every private stash shipped to federal mints.",
+      "stamp": "PURCHASE ACT",
+      "imagePrompt": "long line of bowler-hatted citizens carrying heavy burlap sacks toward a looming federal mint",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 141,
-      "startFrame": 310
+      "durationFrames": 130,
+      "startFrame": 297
     },
     {
-      "narration": "Families rushed to banks to hand over their precious family heirlooms.",
-      "stamp": "PANIC RUSH",
-      "imagePrompt": "frantic line of cartoon townspeople holding bags of money rushing toward a bank teller",
+      "narration": "Armed treasury agents tracked down hoarders hiding silver coins under floorboards.",
+      "stamp": "TREASURY AGENTS",
+      "imagePrompt": "sneaky 1930s inspector using a magnifying glass to hunt for hidden silver coins inside a floorboard",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 121,
-      "startFrame": 451
+      "durationFrames": 143,
+      "startFrame": 427
     },
     {
-      "narration": "Armed guards stacked endless piles of seized gold inside heavily locked vaults.",
-      "stamp": "VAULT PILES",
-      "imagePrompt": "stern cartoon guards stacking mountains of shiny gold bars inside a cavernous steel vault",
+      "narration": "Citizens received below-market paper rates instead of the true value of their metal.",
+      "stamp": "PAPER RATES",
+      "imagePrompt": "frustrated bowler-hatted merchant angrily tossing worthless paper bills into the air while holding a single coin",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 146,
-      "startFrame": 572
+      "durationFrames": 138,
+      "startFrame": 570
     },
     {
-      "narration": "The government immediately hiked the official gold price by nearly sixty percent.",
-      "stamp": "PRICE HIKE",
-      "imagePrompt": "cartoon stock market chart shooting straight up into the clouds with dollar signs",
+      "narration": "Millions of ounces of private silver vanished into deep vaults at West Point.",
+      "stamp": "WEST POINT",
+      "imagePrompt": "huge mechanical crane lifting giant piles of glistening silver bars into a heavily fortified underground bunker",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 138,
-      "startFrame": 718
+      "durationFrames": 132,
+      "startFrame": 708
     },
     {
-      "narration": "Most of that stolen treasure went straight to a remote Kentucky fortress.",
-      "stamp": "FORT KNOX",
-      "imagePrompt": "massive concrete fortress in the middle of nowhere surrounded by armed cartoon guards",
+      "narration": "This extreme measure permanently altered American monetary policy and private property rights.",
+      "stamp": "POLICY SHIFT",
+      "imagePrompt": "stern bowler-hatted official slamming a giant official government decree stamp onto a glowing silver coin",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 126,
-      "startFrame": 856
+      "durationFrames": 158,
+      "startFrame": 840
     },
     {
-      "narration": "Your own government can legally take your money when panic strikes hardest.",
-      "stamp": "THE TWIST",
-      "imagePrompt": "shocked bowler-hatted citizen staring at an empty wallet while coins float away into the sky",
+      "narration": "The government made hoarding silver illegal overnight to rescue the crashing banking system.",
+      "stamp": "OVERNIGHT BAN",
+      "imagePrompt": "surprised bowler-hatted citizen staring at a locked iron bank door with a giant padlock",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 124,
-      "startFrame": 982
+      "durationFrames": 146,
+      "startFrame": 998
     }
   ],
   "fps": 30,
-  "totalFrames": 1106
+  "totalFrames": 1144
 }
