@@ -19,12 +19,16 @@ RATE = "+18%"
 FPS = 30
 NUM_BEATS = 8
 MODELS = ["gemini-3.5-flash-lite", "gemini-3-flash"]
+EXPRESSIONS = ["panicking", "scheming", "shocked", "smug", "broke"]
+PROPS = ["bank", "gold", "jar", "stock", "law", "cash"]
 
+# Backgrounds only: the animated character and props are drawn by Remotion on top.
 STYLE_PREFIX = (
-    "1930s vintage rubber hose cartoon animation frame, Fleischer Studios Cuphead style, "
-    "hand-drawn black ink outlines on warm aged cream paper (#F3E8D2), pie-cut eyes, "
-    "expressive rubbery limbs, subtle crimson red (#B81D13) accents, vintage halftone shading, "
-    "no text, no words, no letters, no watermarks, vertical 9:16 composition, "
+    "1930s vintage rubber hose cartoon background scene, Fleischer Studios style, "
+    "hand-drawn black ink outlines on warm aged cream paper (#F3E8D2), "
+    "subtle crimson red (#B81D13) accents, vintage halftone shading, "
+    "EMPTY SCENE with no people, no characters, no faces, no text, no words, no letters, "
+    "no watermarks, vertical 9:16 composition, "
 )
 
 TOPIC_POOL = [
@@ -110,13 +114,34 @@ def pick_fresh_topic(client: genai.Client, used: list[str]) -> str:
     return invent_new_topic(client, used)
 
 
+def clean_beats(beats: list[dict]) -> list[dict]:
+    """Make sure every beat has a valid expression/prop and never repeats back to back."""
+    prev_expr, prev_prop = None, None
+    for i, b in enumerate(beats):
+        expr = str(b.get("expression", "")).lower().strip()
+        if expr not in EXPRESSIONS or expr == prev_expr:
+            choices = [e for e in EXPRESSIONS if e != prev_expr]
+            expr = choices[i % len(choices)]
+        prop = str(b.get("prop", "")).lower().strip()
+        if prop not in PROPS or prop == prev_prop:
+            choices = [p for p in PROPS if p != prev_prop]
+            prop = choices[i % len(choices)]
+        b["expression"] = expr
+        b["prop"] = prop
+        b["on_screen"] = str(b.get("on_screen", "")).strip().upper()[:18]
+        if i != 0:
+            b.pop("stamp", None) if not b.get("stamp") else None
+        prev_expr, prev_prop = expr, prop
+    return beats
+
+
 def generate_story_json(client: genai.Client, topic: str, used: list[str]) -> dict:
     avoid_list = "\n".join(f"- {t}" for t in used[-15:]) or "None"
 
-    prompt = f"""Write a viral, fast-paced 40-second YouTube Short script about this EXACT 1930s money history topic:
+    prompt = f"""Write a viral, fast-paced 40-second animated YouTube Short with a real STORY (hook, rising trouble, twist, takeaway) about this EXACT 1930s money history topic:
 TOPIC: {topic}
 
-Do NOT write about any of these previously covered topics:
+A funny 1930s rubber-hose character in a bowler hat acts out every beat. Do NOT write about any of these previously covered topics:
 {avoid_list}
 
 Return ONLY valid JSON (no markdown fences) matching this exact schema:
@@ -128,8 +153,11 @@ Return ONLY valid JSON (no markdown fences) matching this exact schema:
   "beats": [
     {{
       "narration": "Short punchy spoken sentence (10-14 words max).",
+      "expression": "shocked",
+      "prop": "bank",
+      "on_screen": "9,000 BANKS",
       "stamp": "2-3 WORD STAMP",
-      "imagePrompt": "bowler-hatted 1930s banker sweating nervously beside giant gold bars and a locked bank vault"
+      "imagePrompt": "empty 1930s city street at dusk with a closed bank building and falling newspapers"
     }}
   ]
 }}
@@ -138,7 +166,11 @@ Rules:
 - Create exactly {NUM_BEATS} beats. Each beat narration MUST be 10 to 14 words so it reads briskly in ~4.5 seconds.
 - Beat 1 must be a shocking 3-second hook with specific numbers or dates from 1930-1939.
 - Beat {NUM_BEATS} must end with a sharp twist or takeaway.
-- "imagePrompt" must describe a vivid 1930s rubber-hose cartoon action scene with bowler-hat characters, coins, banks, scrolls, or vaults. Do NOT include any text or words inside imagePrompt.
+- "expression" is the character's emotion this beat and MUST be one of: panicking, scheming, shocked, smug, broke. Match it to the narration and never repeat the same value on two beats in a row.
+- "prop" is the object shown beside the character and MUST be one of: bank, gold, jar, stock, law, cash. Pick the one that fits the narration and never repeat it on two beats in a row.
+- "on_screen" is a punchy 1-3 word UPPERCASE stat or number (e.g. "$20.67", "ILLEGAL GOLD", "9,000 BANKS").
+- "stamp" is optional; include it only on beats 1 and {NUM_BEATS}.
+- "imagePrompt" describes ONLY an empty 1930s background location (street, bank interior, farm field, vault, courthouse). NO people, NO characters, NO faces, NO text or words inside imagePrompt.
 """
 
     last_err = None
@@ -157,7 +189,7 @@ Rules:
             data = json.loads(text)
             beats = data.get("beats") or []
             if len(beats) >= 6 and all(str(b.get("narration", "")).strip() for b in beats):
-                data["beats"] = beats[:NUM_BEATS]
+                data["beats"] = clean_beats(beats[:NUM_BEATS])
                 return data
             print(f"Model {model_name} returned {len(beats)} usable beats; trying next model")
         except Exception as e:
@@ -208,7 +240,6 @@ def download_rubber_hose_scene(image_prompt: str, out_path: str, seed: int) -> N
             print(f"Scene image attempt {attempt + 1} failed for {out_path}: {e}")
         time.sleep(4 * (attempt + 1))
 
-    # Fallback 1: copy any scene that already downloaded
     for prev in range(NUM_BEATS):
         candidate = f"public/scene_{prev}.png"
         if candidate != out_path and os.path.exists(candidate):
@@ -217,7 +248,6 @@ def download_rubber_hose_scene(image_prompt: str, out_path: str, seed: int) -> N
             print(f"Used fallback copy {candidate} -> {out_path}")
             return
 
-    # Fallback 2: plain vintage-paper placeholder
     if make_placeholder_scene(out_path):
         print(f"Used paper placeholder for {out_path}")
         return
@@ -288,7 +318,7 @@ def main():
 
     used.append(topic)
     save_history(used)
-    print(f"Saved {len(story['beats'])} rubber-hose scenes ({total_frames} frames) to {STORY_PATH}")
+    print(f"Saved {len(story['beats'])} animated beats ({total_frames} frames) to {STORY_PATH}")
 
 
 if __name__ == "__main__":
