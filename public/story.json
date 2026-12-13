@@ -1,8 +1,8 @@
 {
-  "topic": "The 1933 FDIC creation: How a $2,500 guarantee saved the American banking system",
-  "title": "How a $2,500 Rule Saved America #Shorts",
-  "title_best": "How a $2,500 Rule Saved America #Shorts",
-  "description": "Ever wonder how a tiny government guarantee stopped citizens from burning down the entire financial system? In 1933, the creation of the FDIC promised to give your cash back, changing American banking forever. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "Why Britain abandoned the Gold Standard in 1931 and shocked the world",
+  "title": "September 1931: How Britain Broke World Money! #Shorts",
+  "title_best": "September 1931: How Britain Broke World Money! #Shorts",
+  "description": "In September 1931, the British Empire did the unthinkable and ditched the gold standard overnight. This desperate financial move sent massive shockwaves across global markets and changed modern monetary history forever. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "What happened when nine thousand banks suddenly vanished overnight?",
+      "narration": "September 1931 saw the mighty British pound completely shatter overnight.",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "9,000 BANKS",
-      "stamp": "GONE FOREVER",
+      "prop": "gold",
+      "on_screen": "SEPTEMBER 1931",
+      "stamp": "WORLD SHOCK",
       "imagePrompt": "empty 1930s city street at dusk with a closed bank building and falling newspapers",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 110,
+      "durationFrames": 146,
       "startFrame": 0
     },
     {
-      "narration": "People buried their life savings inside dusty glass pickle jars.",
+      "narration": "London vaults were running dry as global panic gripped merchants.",
       "expression": "panicking",
-      "prop": "jar",
-      "on_screen": "PICKLE JARS",
-      "imagePrompt": "empty 1930s dirt cellar floor with a shovel leaning against a rough wooden wall",
+      "prop": "bank",
+      "on_screen": "EMPTY VAULTS",
+      "imagePrompt": "dimly lit interior of an abandoned 1930s financial exchange floor with scattered ledgers",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 125,
-      "startFrame": 110
+      "durationFrames": 120,
+      "startFrame": 146
     },
     {
-      "narration": "Uncle Sam needed a magic trick to stop the panic.",
+      "narration": "Foreign investors rushed to exchange their paper pounds for real gold.",
       "expression": "scheming",
-      "prop": "law",
-      "on_screen": "MAGIC TRICK",
-      "imagePrompt": "empty 1930s wood paneled government office with an ornate desk and an ink blotter",
+      "prop": "cash",
+      "on_screen": "RUN ON BANK",
+      "imagePrompt": "empty marble lobby of an old 1930s London bank with closed teller windows",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 102,
-      "startFrame": 235
+      "durationFrames": 126,
+      "startFrame": 266
     },
     {
-      "narration": "So they drew up a brand new federal deposit rule.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "NEW RULE",
-      "imagePrompt": "empty 1930s telegraph office interior with wooden counters and a vintage wall clock",
+      "narration": "Parliament held emergency midnight meetings while financial chaos raged outside.",
+      "expression": "broke",
+      "prop": "law",
+      "on_screen": "MIDNIGHT LAW",
+      "imagePrompt": "gloom exterior facade of an old 1930s government building with glowing lamplight",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 97,
-      "startFrame": 337
+      "durationFrames": 142,
+      "startFrame": 392
     },
     {
-      "narration": "But the worst part was still coming for frightened depositors.",
-      "expression": "broke",
-      "prop": "stock",
-      "on_screen": "WORST YET",
-      "imagePrompt": "empty 1930s factory floor with idle machinery and long shafts of afternoon sunlight",
+      "narration": "Britain broke centuries of tradition and officially abandoned the gold standard.",
+      "expression": "smug",
+      "prop": "gold",
+      "on_screen": "GOLD DROPPED",
+      "imagePrompt": "empty 1930s cobblestone alleyway in London with heavy fog rolling past brick walls",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 105,
-      "startFrame": 434
+      "durationFrames": 130,
+      "startFrame": 534
     },
     {
-      "narration": "They guaranteed every single account up to twenty five hundred dollars.",
+      "narration": "Governments across the globe watched in absolute horror at the move.",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "$2,500",
-      "imagePrompt": "empty 1930s bank vault interior with heavy steel doors and empty safety deposit boxes",
+      "on_screen": "GLOBAL HORROR",
+      "imagePrompt": "vacant 1930s stock exchange trading pit with papers blowing across empty wooden desks",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 120,
-      "startFrame": 539
+      "durationFrames": 119,
+      "startFrame": 664
     },
     {
-      "narration": "Citizens finally stopped running and calmly walked back inside.",
-      "expression": "smug",
+      "narration": "The illusion of unbreakable currency vanished instantly for every single nation.",
+      "expression": "panicking",
       "prop": "cash",
-      "on_screen": "SAFE CASH",
-      "imagePrompt": "empty 1930s marble hotel lobby with polished floors and a deserted front desk",
+      "on_screen": "BROKEN MYTH",
+      "imagePrompt": "abandoned 1930s telegraph office interior with silent machines and dusty hardwood floors",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 121,
-      "startFrame": 659
+      "durationFrames": 138,
+      "startFrame": 783
     },
     {
-      "narration": "That is how those vanished banks came right back again.",
-      "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "BACK AGAIN",
-      "stamp": "SAVED SYSTEM",
-      "imagePrompt": "empty 1930s urban street corner with classic streetlamps and fog rolling across pavement",
+      "narration": "That exact moment in 1931 proved how fragile money really is.",
+      "expression": "scheming",
+      "prop": "gold",
+      "on_screen": "FRAGILE CASH",
+      "stamp": "PURE CHAOS",
+      "imagePrompt": "empty 1930s London dockside at sunrise with misty fog over the River Thames",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 102,
-      "startFrame": 780
+      "durationFrames": 138,
+      "startFrame": 921
     }
   ],
   "fps": 30,
-  "totalFrames": 882
+  "totalFrames": 1059
 }
