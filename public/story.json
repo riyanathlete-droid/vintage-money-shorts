@@ -1,8 +1,8 @@
 {
-  "topic": "Why pennies and nickels became worth more than paper checks in 1933",
-  "title": "When 1 Cent Was Worth More Than A Paper Check #Shorts",
-  "title_best": "When 1 Cent Was Worth More Than A Paper Check #Shorts",
-  "description": "Why were sticky copper pennies and heavy nickels worth more than official paper checks in 1933? Discover the bizarre metal chaos of the Great Depression when paper promises meant nothing. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "The 4-Day National Bank Holiday of March 1933 when every bank locked its doors",
+  "title": "When Every Bank Locked Its Doors #Shorts",
+  "title_best": "When Every Bank Locked Its Doors #Shorts",
+  "description": "Imagine waking up to find every single bank in America suddenly locked tight. In March 1933, a sweeping 4-day national bank holiday brought the entire financial system to a screeching halt. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Nineteen thirty-three checks suddenly became completely worthless across the nation.",
+      "narration": "What happened when every single bank locked its doors overnight?",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "CHECK COLLAPSE",
-      "stamp": "TOTAL CHAOS",
-      "imagePrompt": "empty 1930s city street at dusk with a closed bank building and falling newspapers",
+      "on_screen": "EVERY BANK",
+      "stamp": "LOCKED SHUT",
+      "imagePrompt": "empty 1930s city street with massive stone bank buildings and heavy iron doors closed tight",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 137,
+      "durationFrames": 108,
       "startFrame": 0
     },
     {
-      "narration": "Paper money vanished while heavy metal coins ruled the streets.",
+      "narration": "March 1933 started with panic spreading through every city street.",
       "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "NO PAPER",
-      "imagePrompt": "empty 1930s abandoned marketplace with dusty stalls and rolled down iron shutters",
+      "prop": "cash",
+      "on_screen": "MARCH 1933",
+      "imagePrompt": "empty vintage Wall Street financial district during the 1930s with fluttering loose ledger papers on the ground",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 112,
-      "startFrame": 137
+      "durationFrames": 132,
+      "startFrame": 108
     },
     {
-      "narration": "Businesses refused signed paper checks and demanded actual metallic copper.",
-      "expression": "broke",
-      "prop": "jar",
-      "on_screen": "COPPER ONLY",
-      "imagePrompt": "empty 1930s factory floor with idle rusty machinery and broken windows",
+      "narration": "President Roosevelt slammed the brakes with a four day shutdown.",
+      "expression": "smug",
+      "prop": "law",
+      "on_screen": "FOUR DAYS",
+      "imagePrompt": "empty presidential oval office interior in the 1930s with a wooden desk and leather chair",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 138,
-      "startFrame": 249
+      "durationFrames": 110,
+      "startFrame": 240
     },
     {
-      "narration": "Shiny pennies and chunky nickels bought actual food while checks starved.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "REAL COINS",
-      "imagePrompt": "empty 1930s grocery store interior with dusty wooden shelves and no stock",
+      "narration": "Not a single dime could be withdrawn across the nation.",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "ZERO CASH",
+      "imagePrompt": "empty 1930s bank interior vault hallway with heavy steel doors and dark safety deposit boxes",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 130,
-      "startFrame": 387
+      "durationFrames": 102,
+      "startFrame": 350
     },
     {
-      "narration": "But the worst part was still coming for every merchant.",
+      "narration": "But the worst part was still coming for everyday citizens.",
       "expression": "scheming",
-      "prop": "law",
-      "on_screen": "WORST PART",
-      "imagePrompt": "empty 1930s courtroom with dusty mahogany benches and a lonely judge stand",
+      "prop": "stock",
+      "on_screen": "THE WORST",
+      "imagePrompt": "empty 1930s cobblestone alleyway behind a commercial building with old crates and cast iron drainpipes",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 97,
-      "startFrame": 517
+      "durationFrames": 106,
+      "startFrame": 452
     },
     {
-      "narration": "Even wealthy businessmen traded their paper fortunes for a greasy nickel.",
+      "narration": "People stared at closed signs wondering where their savings went.",
       "expression": "panicking",
-      "prop": "stock",
-      "on_screen": "GREASY NICKEL",
-      "imagePrompt": "empty 1930s Wall Street alleyway with scattered trash and looming skyscrapers",
+      "prop": "bank",
+      "on_screen": "CLOSED",
+      "imagePrompt": "empty vintage bank teller counter with brass bars and forgotten deposit slips scattered on marble",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 124,
-      "startFrame": 614
+      "durationFrames": 112,
+      "startFrame": 558
     },
     {
-      "narration": "People melted down anything metallic just to buy basic daily bread.",
-      "expression": "broke",
-      "prop": "bank",
-      "on_screen": "DAILY BREAD",
-      "imagePrompt": "empty 1930s bakery kitchen with cold brick ovens and flour dusted tables",
+      "narration": "The unprecedented holiday froze the entire American economy in place.",
+      "expression": "shocked",
+      "prop": "gold",
+      "on_screen": "FROZEN",
+      "imagePrompt": "empty 1930s federal reserve exterior steps made of weathered white stone under a grey sky",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 121,
-      "startFrame": 738
+      "durationFrames": 135,
+      "startFrame": 670
     },
     {
-      "narration": "Nineteen thirty-three checks suddenly became completely worthless across the nation.",
-      "expression": "shocked",
+      "narration": "Which begs the question of what happened when every bank...",
+      "expression": "broke",
       "prop": "cash",
-      "on_screen": "LOOP AGAIN",
-      "stamp": "WATCH OUT",
-      "imagePrompt": "empty 1930s train station platform with abandoned luggage and fog",
+      "on_screen": "WHAT NEXT?",
+      "stamp": "RESTART",
+      "imagePrompt": "empty 1930s downtown avenue at dusk with glowing vintage streetlamps and no pedestrians",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 137,
-      "startFrame": 859
+      "durationFrames": 98,
+      "startFrame": 805
     }
   ],
   "fps": 30,
-  "totalFrames": 996
+  "totalFrames": 903
 }
