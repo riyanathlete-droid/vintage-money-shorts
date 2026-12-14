@@ -1,8 +1,8 @@
 {
-  "topic": "The 4-Day National Bank Holiday of March 1933 when every bank locked its doors",
-  "title": "When Every Bank Locked Its Doors #Shorts",
-  "title_best": "When Every Bank Locked Its Doors #Shorts",
-  "description": "Imagine waking up to find every single bank in America suddenly locked tight. In March 1933, a sweeping 4-day national bank holiday brought the entire financial system to a screeching halt. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "The 1930 Smoot-Hawley Tariff that accidentally crushed global trade",
+  "title": "How One Law Destroyed Global Trade #Shorts",
+  "title_best": "How One Law Destroyed Global Trade #Shorts",
+  "description": "Ever wonder how a simple tax accidentally crashed worldwide commerce? In 1930, lawmakers tried to protect local business and instead triggered a global trade war. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "What happened when every single bank locked its doors overnight?",
-      "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "EVERY BANK",
-      "stamp": "LOCKED SHUT",
-      "imagePrompt": "empty 1930s city street with massive stone bank buildings and heavy iron doors closed tight",
+      "narration": "Did one crazy law accidentally break global trade forever?",
+      "expression": "panicking",
+      "prop": "law",
+      "on_screen": "60% TAX",
+      "stamp": "FATAL MISTAKE",
+      "imagePrompt": "empty 1930s congressional hearing room with scattered paperwork and wooden desks",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 108,
+      "durationFrames": 116,
       "startFrame": 0
     },
     {
-      "narration": "March 1933 started with panic spreading through every city street.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "MARCH 1933",
-      "imagePrompt": "empty vintage Wall Street financial district during the 1930s with fluttering loose ledger papers on the ground",
+      "narration": "Congress wanted to protect American farms from foreign goods.",
+      "expression": "scheming",
+      "prop": "jar",
+      "on_screen": "HIGH WALLS",
+      "imagePrompt": "empty 1930s rural farmhouse exterior with an overgrown dirt path",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 132,
-      "startFrame": 108
+      "durationFrames": 112,
+      "startFrame": 116
     },
     {
-      "narration": "President Roosevelt slammed the brakes with a four day shutdown.",
+      "narration": "They slapped massive taxes on twenty thousand imported items.",
       "expression": "smug",
-      "prop": "law",
-      "on_screen": "FOUR DAYS",
-      "imagePrompt": "empty presidential oval office interior in the 1930s with a wooden desk and leather chair",
+      "prop": "cash",
+      "on_screen": "20,000 ITEMS",
+      "imagePrompt": "empty 1930s shipping dock warehouse with wooden crates stacked high",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 110,
-      "startFrame": 240
+      "durationFrames": 117,
+      "startFrame": 228
     },
     {
-      "narration": "Not a single dime could be withdrawn across the nation.",
-      "expression": "broke",
-      "prop": "jar",
-      "on_screen": "ZERO CASH",
-      "imagePrompt": "empty 1930s bank interior vault hallway with heavy steel doors and dark safety deposit boxes",
+      "narration": "Foreign nations panicked and hit back with brutal retaliatory tariffs.",
+      "expression": "shocked",
+      "prop": "stock",
+      "on_screen": "RETAIL WAR",
+      "imagePrompt": "empty 1930s international cargo harbor with massive loading cranes",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 102,
-      "startFrame": 350
+      "durationFrames": 128,
+      "startFrame": 345
     },
     {
-      "narration": "But the worst part was still coming for everyday citizens.",
-      "expression": "scheming",
-      "prop": "stock",
-      "on_screen": "THE WORST",
-      "imagePrompt": "empty 1930s cobblestone alleyway behind a commercial building with old crates and cast iron drainpipes",
+      "narration": "But the worst part was still coming for everybody.",
+      "expression": "broke",
+      "prop": "bank",
+      "on_screen": "TRADE PLUNGE",
+      "imagePrompt": "empty 1930s downtown intersection with abandoned storefronts and dim streetlamps",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 106,
-      "startFrame": 452
+      "durationFrames": 91,
+      "startFrame": 473
     },
     {
-      "narration": "People stared at closed signs wondering where their savings went.",
+      "narration": "Global commerce plummeted by over sixty percent almost overnight.",
       "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "CLOSED",
-      "imagePrompt": "empty vintage bank teller counter with brass bars and forgotten deposit slips scattered on marble",
+      "prop": "gold",
+      "on_screen": "MINUS 60%",
+      "imagePrompt": "empty 1930s stock exchange trading floor with dusty desks and tickers",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 112,
-      "startFrame": 558
+      "durationFrames": 120,
+      "startFrame": 564
     },
     {
-      "narration": "The unprecedented holiday froze the entire American economy in place.",
-      "expression": "shocked",
-      "prop": "gold",
-      "on_screen": "FROZEN",
-      "imagePrompt": "empty 1930s federal reserve exterior steps made of weathered white stone under a grey sky",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 135,
-      "startFrame": 670
-    },
-    {
-      "narration": "Which begs the question of what happened when every bank...",
+      "narration": "Ships sat completely empty because nobody could afford anything.",
       "expression": "broke",
       "prop": "cash",
-      "on_screen": "WHAT NEXT?",
-      "stamp": "RESTART",
-      "imagePrompt": "empty 1930s downtown avenue at dusk with glowing vintage streetlamps and no pedestrians",
+      "on_screen": "EMPTY SHIPS",
+      "imagePrompt": "empty 1930s ocean liner pier with fog rolling over wooden planks",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 116,
+      "startFrame": 684
+    },
+    {
+      "narration": "And that is why one crazy law broke global trade.",
+      "expression": "smug",
+      "prop": "law",
+      "on_screen": "GLOBAL CRASH",
+      "stamp": "TRADE WAR",
+      "imagePrompt": "empty 1930s capitol building steps under a cloudy gray sky",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 98,
-      "startFrame": 805
+      "durationFrames": 105,
+      "startFrame": 800
     }
   ],
   "fps": 30,
-  "totalFrames": 903
+  "totalFrames": 905
 }
