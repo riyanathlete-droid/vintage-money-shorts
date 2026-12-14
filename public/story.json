@@ -1,8 +1,8 @@
 {
-  "topic": "The 1930 Smoot-Hawley Tariff that accidentally crushed global trade",
-  "title": "How One Law Destroyed Global Trade #Shorts",
-  "title_best": "How One Law Destroyed Global Trade #Shorts",
-  "description": "Ever wonder how a simple tax accidentally crashed worldwide commerce? In 1930, lawmakers tried to protect local business and instead triggered a global trade war. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "The 1933 Gold Clause Cases: How Congress cancelled gold debts with one vote",
+  "title": "How Congress Made Your Gold Debt Illegal #Shorts",
+  "title_best": "How Congress Made Your Gold Debt Illegal #Shorts",
+  "description": "Ever wonder how Congress legally wiped out billions in gold debts overnight? Discover the wild true story of the 1933 Gold Clause Cases that shocked America's economy. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did one crazy law accidentally break global trade forever?",
-      "expression": "panicking",
-      "prop": "law",
-      "on_screen": "60% TAX",
-      "stamp": "FATAL MISTAKE",
-      "imagePrompt": "empty 1930s congressional hearing room with scattered paperwork and wooden desks",
+      "narration": "Did Uncle Sam legally rip up billions in gold contracts?",
+      "expression": "shocked",
+      "prop": "gold",
+      "on_screen": "BILLIONS IN GOLD",
+      "stamp": "GOLD CANCELLED",
+      "imagePrompt": "empty 1930s courtroom with heavy mahogany benches and dust motes in sunbeams",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 116,
+      "durationFrames": 112,
       "startFrame": 0
     },
     {
-      "narration": "Congress wanted to protect American farms from foreign goods.",
+      "narration": "Every American loan promised payment in solid gold coin value.",
       "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "HIGH WALLS",
-      "imagePrompt": "empty 1930s rural farmhouse exterior with an overgrown dirt path",
+      "prop": "law",
+      "on_screen": "SOLID GOLD COIN",
+      "imagePrompt": "empty 1930s law library with towering rows of leather bound books and shadows",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 112,
-      "startFrame": 116
+      "durationFrames": 123,
+      "startFrame": 112
     },
     {
-      "narration": "They slapped massive taxes on twenty thousand imported items.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "20,000 ITEMS",
-      "imagePrompt": "empty 1930s shipping dock warehouse with wooden crates stacked high",
-      "audioFile": "beat_2.mp3",
-      "imageFile": "scene_2.png",
-      "durationFrames": 117,
-      "startFrame": 228
-    },
-    {
-      "narration": "Foreign nations panicked and hit back with brutal retaliatory tariffs.",
-      "expression": "shocked",
-      "prop": "stock",
-      "on_screen": "RETAIL WAR",
-      "imagePrompt": "empty 1930s international cargo harbor with massive loading cranes",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 128,
-      "startFrame": 345
-    },
-    {
-      "narration": "But the worst part was still coming for everybody.",
+      "narration": "Then the Great Depression hit and the treasury ran dry.",
       "expression": "broke",
       "prop": "bank",
-      "on_screen": "TRADE PLUNGE",
-      "imagePrompt": "empty 1930s downtown intersection with abandoned storefronts and dim streetlamps",
+      "on_screen": "TREASURY DRY",
+      "imagePrompt": "empty 1930s bank vault with heavy steel doors open and empty shelves",
+      "audioFile": "beat_2.mp3",
+      "imageFile": "scene_2.png",
+      "durationFrames": 105,
+      "startFrame": 235
+    },
+    {
+      "narration": "So Congress passed a single vote to ban gold clauses.",
+      "expression": "smug",
+      "prop": "cash",
+      "on_screen": "ONE VOTE",
+      "imagePrompt": "empty 1930s congressional hall with rows of wooden desks under a dome ceiling",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 113,
+      "startFrame": 340
+    },
+    {
+      "narration": "But the worst part was still coming for everyday citizens.",
+      "expression": "panicking",
+      "prop": "jar",
+      "on_screen": "WORST PART",
+      "imagePrompt": "empty 1930s cobblestone alleyway lit by a single flickering gas streetlamp",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 91,
-      "startFrame": 473
+      "durationFrames": 106,
+      "startFrame": 453
     },
     {
-      "narration": "Global commerce plummeted by over sixty percent almost overnight.",
-      "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "MINUS 60%",
-      "imagePrompt": "empty 1930s stock exchange trading floor with dusty desks and tickers",
+      "narration": "Investors sued the government all the way to Supreme Court.",
+      "expression": "shocked",
+      "prop": "law",
+      "on_screen": "SUPREME COURT",
+      "imagePrompt": "empty 1930s marble staircase inside a grand government building with tall pillars",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 120,
-      "startFrame": 564
+      "durationFrames": 105,
+      "startFrame": 559
     },
     {
-      "narration": "Ships sat completely empty because nobody could afford anything.",
-      "expression": "broke",
-      "prop": "cash",
-      "on_screen": "EMPTY SHIPS",
-      "imagePrompt": "empty 1930s ocean liner pier with fog rolling over wooden planks",
+      "narration": "The court agreed it was unconstitutional yet somehow permitted it.",
+      "expression": "scheming",
+      "prop": "gold",
+      "on_screen": "PERMITTED FRAUD",
+      "imagePrompt": "empty 1930s newspaper printing press room with heavy metal machinery and shadows",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 116,
-      "startFrame": 684
+      "durationFrames": 111,
+      "startFrame": 664
     },
     {
-      "narration": "And that is why one crazy law broke global trade.",
-      "expression": "smug",
-      "prop": "law",
-      "on_screen": "GLOBAL CRASH",
-      "stamp": "TRADE WAR",
-      "imagePrompt": "empty 1930s capitol building steps under a cloudy gray sky",
+      "narration": "Which meant Uncle Sam legally ripped up billions in gold?",
+      "expression": "broke",
+      "prop": "bank",
+      "on_screen": "RIPPED UP",
+      "stamp": "WAIT WHAT",
+      "imagePrompt": "empty 1930s train station platform at dawn with steam fading into fog",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 105,
-      "startFrame": 800
+      "durationFrames": 106,
+      "startFrame": 775
     }
   ],
   "fps": 30,
-  "totalFrames": 905
+  "totalFrames": 881
 }
