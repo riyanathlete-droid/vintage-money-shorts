@@ -1,8 +1,8 @@
 {
-  "topic": "Why people buried cash in Mason jars and lost millions to termites in the 1930s",
-  "title": "The $2 Million Mason Jar Trap #Shorts",
-  "title_best": "The $2 Million Mason Jar Trap #Shorts",
-  "description": "Ever wonder why people buried their life savings in glass jars during the Great Depression? Millions of dollars turned into literal bug food when hungry termites discovered the paper cash underground. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "The 1934 SEC creation: How Wall Street's biggest insider trader became its first cop",
+  "title": "How a criminal became Wall Street's first cop! #Shorts",
+  "title_best": "How a criminal became Wall Street's first cop! #Shorts",
+  "description": "Meet Joseph Kennedy, the legendary operator who made a fortune breaking every rule before becoming the SEC's first chairman. Discover how the ultimate insider trader was hired to police the very market he conquered. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did 1930s folks really bury all their cash underground?",
-      "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "NO BANKS",
-      "stamp": "TOTAL CHAOS",
-      "imagePrompt": "empty 1930s small town main street with dust blowing across abandoned storefronts",
+      "narration": "Who made millions rigging the roaring twenties stock market?",
+      "expression": "scheming",
+      "prop": "stock",
+      "on_screen": "MILLIONS MADE",
+      "stamp": "WALL STREET",
+      "imagePrompt": "empty 1930s financial district street with tall brick buildings and rolling tumbleweeds of trash",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 117,
+      "durationFrames": 100,
       "startFrame": 0
     },
     {
-      "narration": "They shoved crisp dollar bills straight into glass mason jars.",
-      "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "MASON JARS",
-      "imagePrompt": "empty 1930s farmhouse kitchen interior with weathered wooden floorboards and peeling wallpaper",
-      "audioFile": "beat_1.mp3",
-      "imageFile": "scene_1.png",
-      "durationFrames": 120,
-      "startFrame": 117
-    },
-    {
-      "narration": "Families hid millions of dollars deep in their backyards.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "MILLIONS HIDDEN",
-      "imagePrompt": "empty overgrown backyard garden plot with weathered soil under a gray overcast sky",
-      "audioFile": "beat_2.mp3",
-      "imageFile": "scene_2.png",
-      "durationFrames": 104,
-      "startFrame": 237
-    },
-    {
-      "narration": "But the worst part was still coming for those savings.",
-      "expression": "panicking",
-      "prop": "law",
-      "on_screen": "HIDDEN DANGER",
-      "imagePrompt": "dark underground dirt tunnel cross section with exposed tree roots and damp earth",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 98,
-      "startFrame": 341
-    },
-    {
-      "narration": "Hungry termites crawled right through the rusted metal jar lids.",
-      "expression": "broke",
-      "prop": "jar",
-      "on_screen": "BUGS ATTACK",
-      "imagePrompt": "dark empty wooden shed interior with rotting floorboards and dusty corners",
-      "audioFile": "beat_4.mp3",
-      "imageFile": "scene_4.png",
-      "durationFrames": 116,
-      "startFrame": 439
-    },
-    {
-      "narration": "The little pests ate every single paper dead president alive.",
+      "narration": "Joe Kennedy was the ultimate king of illegal insider trading.",
       "expression": "shocked",
       "prop": "cash",
-      "on_screen": "PAPER SNACK",
-      "imagePrompt": "close up of dark empty damp basement floor with cracked concrete and debris",
-      "audioFile": "beat_5.mp3",
-      "imageFile": "scene_5.png",
-      "durationFrames": 115,
-      "startFrame": 555
+      "on_screen": "INSIDER KING",
+      "imagePrompt": "empty 1930s brokerage office with abandoned wooden desks and scattered papers on the floor",
+      "audioFile": "beat_1.mp3",
+      "imageFile": "scene_1.png",
+      "durationFrames": 114,
+      "startFrame": 100
     },
     {
-      "narration": "Thirsty bugs turned thousands of dollars into fine green dust.",
+      "narration": "Wall Street was totally lawless and bleeding ordinary investors dry.",
       "expression": "panicking",
       "prop": "bank",
-      "on_screen": "ZERO VALUE",
-      "imagePrompt": "abandoned dusty 1930s cellar interior with empty wooden storage shelves",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 119,
-      "startFrame": 670
+      "on_screen": "TOTAL CHAOS",
+      "imagePrompt": "empty 1930s New York street at dusk with dim streetlamps casting long shadows",
+      "audioFile": "beat_2.mp3",
+      "imageFile": "scene_2.png",
+      "durationFrames": 123,
+      "startFrame": 214
     },
     {
-      "narration": "Did 1930s folks really bury all their cash underground?",
-      "expression": "broke",
-      "prop": "jar",
-      "on_screen": "BUG FOOD",
-      "stamp": "FINAL LESSON",
-      "imagePrompt": "empty 1930s rural landscape with a rusted metal shovel stuck in dry cracked earth",
+      "narration": "President Roosevelt decided to fight fire with the biggest crook.",
+      "expression": "shocked",
+      "prop": "law",
+      "on_screen": "FDR'S MOVE",
+      "imagePrompt": "empty 1930s Washington DC marble hallway with tall classical pillars and echoing emptiness",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 113,
+      "startFrame": 337
+    },
+    {
+      "narration": "But the worst part was still coming for Wall Street.",
+      "expression": "smug",
+      "prop": "gold",
+      "on_screen": "THE TRAP",
+      "imagePrompt": "empty 1930s bank vault interior with massive open steel doors and empty shelves",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 94,
+      "startFrame": 450
+    },
+    {
+      "narration": "FDR handed the fox the keys to guard the henhouse.",
+      "expression": "scheming",
+      "prop": "stock",
+      "on_screen": "NEW SHERIFF",
+      "imagePrompt": "empty 1930s congressional hearing room with rows of wooden benches and a raised podium",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 110,
+      "startFrame": 544
+    },
+    {
+      "narration": "Kennedy created the SEC and wrote the toughest rules ever.",
+      "expression": "shocked",
+      "prop": "law",
+      "on_screen": "SEC BORN",
+      "imagePrompt": "empty 1930s government office room with a solitary wooden desk and an ink blotter",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 113,
+      "startFrame": 654
+    },
+    {
+      "narration": "Who else could catch a cheat better than the master?",
+      "expression": "smug",
+      "prop": "cash",
+      "on_screen": "GAME OVER",
+      "stamp": "THE BOSS",
+      "imagePrompt": "empty 1930s alleyway between brick buildings under a pale morning sky",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 117,
-      "startFrame": 789
+      "durationFrames": 88,
+      "startFrame": 767
     }
   ],
   "fps": 30,
-  "totalFrames": 906
+  "totalFrames": 855
 }
