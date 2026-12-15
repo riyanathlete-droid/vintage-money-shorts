@@ -1,8 +1,8 @@
 {
-  "topic": "The 1933 Glass-Steagall Act that split Wall Street banks in two",
-  "title": "How 1 Law Split Wall Street in Two! #Shorts",
-  "title_best": "How 1 Law Split Wall Street in Two! #Shorts",
-  "description": "Ever wonder how one law completely shattered Wall Street in 1933? Discover the wild story of the Glass-Steagall Act separating risky speculation from everyday savings. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "Why people buried cash in Mason jars and lost millions to termites in the 1930s",
+  "title": "The $2 Million Mason Jar Trap #Shorts",
+  "title_best": "The $2 Million Mason Jar Trap #Shorts",
+  "description": "Ever wonder why people buried their life savings in glass jars during the Great Depression? Millions of dollars turned into literal bug food when hungry termites discovered the paper cash underground. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did Wall Street gamble your life savings away in 1933?",
+      "narration": "Did 1930s folks really bury all their cash underground?",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "WALL STREET",
+      "on_screen": "NO BANKS",
       "stamp": "TOTAL CHAOS",
-      "imagePrompt": "empty 1930s city street with scattered falling paper and closed financial buildings",
+      "imagePrompt": "empty 1930s small town main street with dust blowing across abandoned storefronts",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 120,
+      "durationFrames": 117,
       "startFrame": 0
     },
     {
-      "narration": "Commercial banks were playing the stock market with your money.",
+      "narration": "They shoved crisp dollar bills straight into glass mason jars.",
       "expression": "scheming",
-      "prop": "stock",
-      "on_screen": "RISKY BETS",
-      "imagePrompt": "empty 1930s stock exchange floor with abandoned trading desks and dim lighting",
+      "prop": "jar",
+      "on_screen": "MASON JARS",
+      "imagePrompt": "empty 1930s farmhouse kitchen interior with weathered wooden floorboards and peeling wallpaper",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 100,
-      "startFrame": 120
+      "durationFrames": 120,
+      "startFrame": 117
     },
     {
-      "narration": "When the market crashed, millions lost everything they owned.",
-      "expression": "broke",
+      "narration": "Families hid millions of dollars deep in their backyards.",
+      "expression": "smug",
       "prop": "cash",
-      "on_screen": "ZERO DOLLARS",
-      "imagePrompt": "empty 1930s apartment room with bare walls and a single wooden table",
+      "on_screen": "MILLIONS HIDDEN",
+      "imagePrompt": "empty overgrown backyard garden plot with weathered soil under a gray overcast sky",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 112,
-      "startFrame": 220
+      "durationFrames": 104,
+      "startFrame": 237
     },
     {
-      "narration": "Uncle Sam stepped in with a massive federal hammer.",
-      "expression": "smug",
+      "narration": "But the worst part was still coming for those savings.",
+      "expression": "panicking",
       "prop": "law",
-      "on_screen": "NEW LAW",
-      "imagePrompt": "empty 1930s government courtroom with polished oak benches and high arched windows",
+      "on_screen": "HIDDEN DANGER",
+      "imagePrompt": "dark underground dirt tunnel cross section with exposed tree roots and damp earth",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
       "durationFrames": 98,
-      "startFrame": 332
+      "startFrame": 341
     },
     {
-      "narration": "Congress passed the Glass-Steagall Act to split banks apart.",
-      "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "SPLIT IN TWO",
-      "imagePrompt": "empty 1930s grand hallway with marble pillars and divided double doors",
+      "narration": "Hungry termites crawled right through the rusted metal jar lids.",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "BUGS ATTACK",
+      "imagePrompt": "dark empty wooden shed interior with rotting floorboards and dusty corners",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 111,
-      "startFrame": 430
+      "durationFrames": 116,
+      "startFrame": 439
     },
     {
-      "narration": "Investment banking and everyday savings accounts were instantly torn apart.",
+      "narration": "The little pests ate every single paper dead president alive.",
       "expression": "shocked",
-      "prop": "stock",
-      "on_screen": "NO MIXING",
-      "imagePrompt": "empty 1930s vault interior with heavy steel walls and empty metal shelves",
+      "prop": "cash",
+      "on_screen": "PAPER SNACK",
+      "imagePrompt": "close up of dark empty damp basement floor with cracked concrete and debris",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 130,
-      "startFrame": 541
+      "durationFrames": 115,
+      "startFrame": 555
     },
     {
-      "narration": "Speculators wept while everyday depositors finally got true safety.",
-      "expression": "broke",
-      "prop": "cash",
-      "on_screen": "SAFE SAVINGS",
-      "imagePrompt": "empty 1930s bank lobby with polished stone floors and shuttered teller windows",
+      "narration": "Thirsty bugs turned thousands of dollars into fine green dust.",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "ZERO VALUE",
+      "imagePrompt": "abandoned dusty 1930s cellar interior with empty wooden storage shelves",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 130,
-      "startFrame": 671
+      "durationFrames": 119,
+      "startFrame": 670
     },
     {
-      "narration": "So did Wall Street really gamble your life savings away?",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "THE SPLIT",
-      "stamp": "SAVED AGAIN",
-      "imagePrompt": "empty 1930s street corner at sunrise with long shadows and historic brick facades",
+      "narration": "Did 1930s folks really bury all their cash underground?",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "BUG FOOD",
+      "stamp": "FINAL LESSON",
+      "imagePrompt": "empty 1930s rural landscape with a rusted metal shovel stuck in dry cracked earth",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 104,
-      "startFrame": 801
+      "durationFrames": 117,
+      "startFrame": 789
     }
   ],
   "fps": 30,
-  "totalFrames": 905
+  "totalFrames": 906
 }
