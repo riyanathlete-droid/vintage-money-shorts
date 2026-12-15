@@ -1,8 +1,8 @@
 {
-  "topic": "The 1933 Gold Clause Cases: How Congress cancelled gold debts with one vote",
-  "title": "How Congress Made Your Gold Debt Illegal #Shorts",
-  "title_best": "How Congress Made Your Gold Debt Illegal #Shorts",
-  "description": "Ever wonder how Congress legally wiped out billions in gold debts overnight? Discover the wild true story of the 1933 Gold Clause Cases that shocked America's economy. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "The 1933 Glass-Steagall Act that split Wall Street banks in two",
+  "title": "How 1 Law Split Wall Street in Two! #Shorts",
+  "title_best": "How 1 Law Split Wall Street in Two! #Shorts",
+  "description": "Ever wonder how one law completely shattered Wall Street in 1933? Discover the wild story of the Glass-Steagall Act separating risky speculation from everyday savings. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did Uncle Sam legally rip up billions in gold contracts?",
+      "narration": "Did Wall Street gamble your life savings away in 1933?",
       "expression": "shocked",
-      "prop": "gold",
-      "on_screen": "BILLIONS IN GOLD",
-      "stamp": "GOLD CANCELLED",
-      "imagePrompt": "empty 1930s courtroom with heavy mahogany benches and dust motes in sunbeams",
+      "prop": "bank",
+      "on_screen": "WALL STREET",
+      "stamp": "TOTAL CHAOS",
+      "imagePrompt": "empty 1930s city street with scattered falling paper and closed financial buildings",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 112,
+      "durationFrames": 120,
       "startFrame": 0
     },
     {
-      "narration": "Every American loan promised payment in solid gold coin value.",
+      "narration": "Commercial banks were playing the stock market with your money.",
       "expression": "scheming",
-      "prop": "law",
-      "on_screen": "SOLID GOLD COIN",
-      "imagePrompt": "empty 1930s law library with towering rows of leather bound books and shadows",
+      "prop": "stock",
+      "on_screen": "RISKY BETS",
+      "imagePrompt": "empty 1930s stock exchange floor with abandoned trading desks and dim lighting",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 123,
-      "startFrame": 112
+      "durationFrames": 100,
+      "startFrame": 120
     },
     {
-      "narration": "Then the Great Depression hit and the treasury ran dry.",
+      "narration": "When the market crashed, millions lost everything they owned.",
       "expression": "broke",
-      "prop": "bank",
-      "on_screen": "TREASURY DRY",
-      "imagePrompt": "empty 1930s bank vault with heavy steel doors open and empty shelves",
+      "prop": "cash",
+      "on_screen": "ZERO DOLLARS",
+      "imagePrompt": "empty 1930s apartment room with bare walls and a single wooden table",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 105,
-      "startFrame": 235
+      "durationFrames": 112,
+      "startFrame": 220
     },
     {
-      "narration": "So Congress passed a single vote to ban gold clauses.",
+      "narration": "Uncle Sam stepped in with a massive federal hammer.",
       "expression": "smug",
-      "prop": "cash",
-      "on_screen": "ONE VOTE",
-      "imagePrompt": "empty 1930s congressional hall with rows of wooden desks under a dome ceiling",
+      "prop": "law",
+      "on_screen": "NEW LAW",
+      "imagePrompt": "empty 1930s government courtroom with polished oak benches and high arched windows",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 113,
-      "startFrame": 340
+      "durationFrames": 98,
+      "startFrame": 332
     },
     {
-      "narration": "But the worst part was still coming for everyday citizens.",
+      "narration": "Congress passed the Glass-Steagall Act to split banks apart.",
       "expression": "panicking",
-      "prop": "jar",
-      "on_screen": "WORST PART",
-      "imagePrompt": "empty 1930s cobblestone alleyway lit by a single flickering gas streetlamp",
+      "prop": "bank",
+      "on_screen": "SPLIT IN TWO",
+      "imagePrompt": "empty 1930s grand hallway with marble pillars and divided double doors",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 106,
-      "startFrame": 453
+      "durationFrames": 111,
+      "startFrame": 430
     },
     {
-      "narration": "Investors sued the government all the way to Supreme Court.",
+      "narration": "Investment banking and everyday savings accounts were instantly torn apart.",
       "expression": "shocked",
-      "prop": "law",
-      "on_screen": "SUPREME COURT",
-      "imagePrompt": "empty 1930s marble staircase inside a grand government building with tall pillars",
+      "prop": "stock",
+      "on_screen": "NO MIXING",
+      "imagePrompt": "empty 1930s vault interior with heavy steel walls and empty metal shelves",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 105,
-      "startFrame": 559
+      "durationFrames": 130,
+      "startFrame": 541
     },
     {
-      "narration": "The court agreed it was unconstitutional yet somehow permitted it.",
-      "expression": "scheming",
-      "prop": "gold",
-      "on_screen": "PERMITTED FRAUD",
-      "imagePrompt": "empty 1930s newspaper printing press room with heavy metal machinery and shadows",
+      "narration": "Speculators wept while everyday depositors finally got true safety.",
+      "expression": "broke",
+      "prop": "cash",
+      "on_screen": "SAFE SAVINGS",
+      "imagePrompt": "empty 1930s bank lobby with polished stone floors and shuttered teller windows",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 111,
-      "startFrame": 664
+      "durationFrames": 130,
+      "startFrame": 671
     },
     {
-      "narration": "Which meant Uncle Sam legally ripped up billions in gold?",
-      "expression": "broke",
-      "prop": "bank",
-      "on_screen": "RIPPED UP",
-      "stamp": "WAIT WHAT",
-      "imagePrompt": "empty 1930s train station platform at dawn with steam fading into fog",
+      "narration": "So did Wall Street really gamble your life savings away?",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "THE SPLIT",
+      "stamp": "SAVED AGAIN",
+      "imagePrompt": "empty 1930s street corner at sunrise with long shadows and historic brick facades",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 106,
-      "startFrame": 775
+      "durationFrames": 104,
+      "startFrame": 801
     }
   ],
   "fps": 30,
-  "totalFrames": 881
+  "totalFrames": 905
 }
