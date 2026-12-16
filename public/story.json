@@ -1,8 +1,8 @@
 {
-  "topic": "The 1934 SEC creation: How Wall Street's biggest insider trader became its first cop",
-  "title": "How a criminal became Wall Street's first cop! #Shorts",
-  "title_best": "How a criminal became Wall Street's first cop! #Shorts",
-  "description": "Meet Joseph Kennedy, the legendary operator who made a fortune breaking every rule before becoming the SEC's first chairman. Discover how the ultimate insider trader was hired to police the very market he conquered. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "Company Scrip Towns: Why 1930s coal miners were paid in fake store tokens",
+  "title": "Why 1930s Bosses Paid In Fake Cash #Shorts",
+  "title_best": "Why 1930s Bosses Paid In Fake Cash #Shorts",
+  "description": "Ever wonder why 1930s coal miners were paid in worthless store tokens instead of real US dollars? Discover how company towns trapped workers in endless debt using fake money. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Who made millions rigging the roaring twenties stock market?",
-      "expression": "scheming",
-      "prop": "stock",
-      "on_screen": "MILLIONS MADE",
-      "stamp": "WALL STREET",
-      "imagePrompt": "empty 1930s financial district street with tall brick buildings and rolling tumbleweeds of trash",
+      "narration": "Ever wonder why 1930s miners got paid in fake plastic tokens?",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "FAKE CASH",
+      "stamp": "TOKEN TRAP",
+      "imagePrompt": "empty 1930s Appalachian mountain valley with a desolate coal tipple and dark smoke",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 100,
+      "durationFrames": 135,
       "startFrame": 0
     },
     {
-      "narration": "Joe Kennedy was the ultimate king of illegal insider trading.",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "INSIDER KING",
-      "imagePrompt": "empty 1930s brokerage office with abandoned wooden desks and scattered papers on the floor",
+      "narration": "Real American dollars were practically impossible to find during the Depression.",
+      "expression": "broke",
+      "prop": "bank",
+      "on_screen": "ZERO CASH",
+      "imagePrompt": "interior of an empty 1930s mercantile store with dusty wooden shelves and no people",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 114,
-      "startFrame": 100
+      "durationFrames": 128,
+      "startFrame": 135
     },
     {
-      "narration": "Wall Street was totally lawless and bleeding ordinary investors dry.",
-      "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "TOTAL CHAOS",
-      "imagePrompt": "empty 1930s New York street at dusk with dim streetlamps casting long shadows",
+      "narration": "So coal companies printed their own brass and cardboard money instead.",
+      "expression": "scheming",
+      "prop": "gold",
+      "on_screen": "COMPANY SCRIP",
+      "imagePrompt": "close up of an empty wooden counter in a desolate 1930s company headquarters",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 123,
-      "startFrame": 214
+      "durationFrames": 124,
+      "startFrame": 263
     },
     {
-      "narration": "President Roosevelt decided to fight fire with the biggest crook.",
-      "expression": "shocked",
+      "narration": "Miners bought food and rent using only this company store scrip.",
+      "expression": "smug",
       "prop": "law",
-      "on_screen": "FDR'S MOVE",
-      "imagePrompt": "empty 1930s Washington DC marble hallway with tall classical pillars and echoing emptiness",
+      "on_screen": "STORE ONLY",
+      "imagePrompt": "narrow 1930s mining camp dirt road lined with identical wooden shacks and no people",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 113,
-      "startFrame": 337
+      "durationFrames": 116,
+      "startFrame": 387
     },
     {
-      "narration": "But the worst part was still coming for Wall Street.",
-      "expression": "smug",
-      "prop": "gold",
-      "on_screen": "THE TRAP",
-      "imagePrompt": "empty 1930s bank vault interior with massive open steel doors and empty shelves",
+      "narration": "But the worst part was still coming for every single worker.",
+      "expression": "panicking",
+      "prop": "jar",
+      "on_screen": "ENDLESS DEBT",
+      "imagePrompt": "dimly lit interior of a 1930s underground coal mine shaft with wooden support beams",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 94,
-      "startFrame": 450
+      "durationFrames": 105,
+      "startFrame": 503
     },
     {
-      "narration": "FDR handed the fox the keys to guard the henhouse.",
-      "expression": "scheming",
+      "narration": "The boss set the prices so high that wages vanished instantly.",
+      "expression": "shocked",
       "prop": "stock",
-      "on_screen": "NEW SHERIFF",
-      "imagePrompt": "empty 1930s congressional hearing room with rows of wooden benches and a raised podium",
+      "on_screen": "RIGGED PRICES",
+      "imagePrompt": "abandoned 1930s company pay office with an empty desk and a rusted ledger",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 110,
-      "startFrame": 544
+      "durationFrames": 119,
+      "startFrame": 608
     },
     {
-      "narration": "Kennedy created the SEC and wrote the toughest rules ever.",
-      "expression": "shocked",
-      "prop": "law",
-      "on_screen": "SEC BORN",
-      "imagePrompt": "empty 1930s government office room with a solitary wooden desk and an ink blotter",
+      "narration": "Miners ended every single month owing more money than they earned.",
+      "expression": "broke",
+      "prop": "bank",
+      "on_screen": "TRAPPED WORKERS",
+      "imagePrompt": "empty 1930s weighing scale on a wooden platform outside a closed coal mine",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
       "durationFrames": 113,
-      "startFrame": 654
+      "startFrame": 727
     },
     {
-      "narration": "Who else could catch a cheat better than the master?",
-      "expression": "smug",
+      "narration": "Which is why those 1930s miners got paid in fake tokens.",
+      "expression": "scheming",
       "prop": "cash",
-      "on_screen": "GAME OVER",
-      "stamp": "THE BOSS",
-      "imagePrompt": "empty 1930s alleyway between brick buildings under a pale morning sky",
+      "on_screen": "FAKE MONEY",
+      "stamp": "THE TRAP",
+      "imagePrompt": "empty 1930s Appalachian mountain valley with a desolate coal tipple and dark smoke",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 88,
-      "startFrame": 767
+      "durationFrames": 125,
+      "startFrame": 840
     }
   ],
   "fps": 30,
-  "totalFrames": 855
+  "totalFrames": 965
 }
