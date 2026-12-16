@@ -1,8 +1,8 @@
 {
-  "topic": "Company Scrip Towns: Why 1930s coal miners were paid in fake store tokens",
-  "title": "Why 1930s Bosses Paid In Fake Cash #Shorts",
-  "title_best": "Why 1930s Bosses Paid In Fake Cash #Shorts",
-  "description": "Ever wonder why 1930s coal miners were paid in worthless store tokens instead of real US dollars? Discover how company towns trapped workers in endless debt using fake money. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "Tenino Wooden Nickels: The town that printed money on spruce wood in 1931",
+  "title": "When A Tiny Town Printed Money On Wood! #Shorts",
+  "title_best": "When A Tiny Town Printed Money On Wood! #Shorts",
+  "description": "What happens when a small Washington town runs completely out of cash during the Great Depression? In 1931, Tenino solved the banking crisis by printing emergency currency on thin slices of spruce wood. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Ever wonder why 1930s miners got paid in fake plastic tokens?",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "FAKE CASH",
-      "stamp": "TOKEN TRAP",
-      "imagePrompt": "empty 1930s Appalachian mountain valley with a desolate coal tipple and dark smoke",
+      "narration": "What if your local bank locked its doors forever today?",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "BANK CLOSED",
+      "stamp": "TOTAL CRASH",
+      "imagePrompt": "empty 1930s bank interior with locked iron gates and scattered paper",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 135,
+      "durationFrames": 99,
       "startFrame": 0
     },
     {
-      "narration": "Real American dollars were practically impossible to find during the Depression.",
+      "narration": "Tenino Washington lost its only bank in December nineteen thirty.",
       "expression": "broke",
-      "prop": "bank",
+      "prop": "cash",
       "on_screen": "ZERO CASH",
-      "imagePrompt": "interior of an empty 1930s mercantile store with dusty wooden shelves and no people",
+      "imagePrompt": "empty 1930s small town main street with wooden storefronts and tumbleweed",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 128,
-      "startFrame": 135
+      "durationFrames": 119,
+      "startFrame": 99
     },
     {
-      "narration": "So coal companies printed their own brass and cardboard money instead.",
-      "expression": "scheming",
+      "narration": "Citizens had zero coins and merchants could not give change.",
+      "expression": "shocked",
       "prop": "gold",
-      "on_screen": "COMPANY SCRIP",
-      "imagePrompt": "close up of an empty wooden counter in a desolate 1930s company headquarters",
+      "on_screen": "NO COINS",
+      "imagePrompt": "empty 1930s merchant counter with old brass cash register and dust",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 124,
-      "startFrame": 263
+      "durationFrames": 116,
+      "startFrame": 218
     },
     {
-      "narration": "Miners bought food and rent using only this company store scrip.",
-      "expression": "smug",
+      "narration": "But the worst part was still coming for local businesses.",
+      "expression": "scheming",
       "prop": "law",
-      "on_screen": "STORE ONLY",
-      "imagePrompt": "narrow 1930s mining camp dirt road lined with identical wooden shacks and no people",
+      "on_screen": "LOCAL CRISIS",
+      "imagePrompt": "empty 1930s town hall interior with wooden chairs and an empty podium",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 116,
-      "startFrame": 387
+      "durationFrames": 102,
+      "startFrame": 334
     },
     {
-      "narration": "But the worst part was still coming for every single worker.",
-      "expression": "panicking",
-      "prop": "jar",
-      "on_screen": "ENDLESS DEBT",
-      "imagePrompt": "dimly lit interior of a 1930s underground coal mine shaft with wooden support beams",
+      "narration": "The local chamber of commerce decided to invent their own currency.",
+      "expression": "smug",
+      "prop": "stock",
+      "on_screen": "NEW MONEY",
+      "imagePrompt": "empty 1930s lumber mill office with a wooden desk and ink bottles",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 105,
-      "startFrame": 503
+      "durationFrames": 120,
+      "startFrame": 436
     },
     {
-      "narration": "The boss set the prices so high that wages vanished instantly.",
+      "narration": "They fired up a printing press and stamped spruce wood veneers.",
       "expression": "shocked",
-      "prop": "stock",
-      "on_screen": "RIGGED PRICES",
-      "imagePrompt": "abandoned 1930s company pay office with an empty desk and a rusted ledger",
+      "prop": "cash",
+      "on_screen": "SPRUCE WOOD",
+      "imagePrompt": "empty 1930s printing workshop with old heavy machinery and rollers",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 119,
-      "startFrame": 608
+      "durationFrames": 114,
+      "startFrame": 556
     },
     {
-      "narration": "Miners ended every single month owing more money than they earned.",
-      "expression": "broke",
+      "narration": "Wooden nickels and dollars actually bought groceries across the whole town.",
+      "expression": "smug",
       "prop": "bank",
-      "on_screen": "TRAPPED WORKERS",
-      "imagePrompt": "empty 1930s weighing scale on a wooden platform outside a closed coal mine",
+      "on_screen": "WOODEN CASH",
+      "imagePrompt": "empty 1930s grocery store interior with empty wooden shelves and barrels",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 113,
-      "startFrame": 727
+      "durationFrames": 124,
+      "startFrame": 670
     },
     {
-      "narration": "Which is why those 1930s miners got paid in fake tokens.",
-      "expression": "scheming",
+      "narration": "So would you trust a wooden dollar if your bank closed?",
+      "expression": "panicking",
       "prop": "cash",
-      "on_screen": "FAKE MONEY",
-      "stamp": "THE TRAP",
-      "imagePrompt": "empty 1930s Appalachian mountain valley with a desolate coal tipple and dark smoke",
+      "on_screen": "SPRUCE BUCK",
+      "stamp": "WOULD YOU?",
+      "imagePrompt": "empty 1930s village square at sunset with long shadows and no people",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 125,
-      "startFrame": 840
+      "durationFrames": 98,
+      "startFrame": 794
     }
   ],
   "fps": 30,
-  "totalFrames": 965
+  "totalFrames": 892
 }
