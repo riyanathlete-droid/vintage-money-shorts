@@ -1,8 +1,8 @@
 {
-  "topic": "Tenino Wooden Nickels: The town that printed money on spruce wood in 1931",
-  "title": "When A Tiny Town Printed Money On Wood! #Shorts",
-  "title_best": "When A Tiny Town Printed Money On Wood! #Shorts",
-  "description": "What happens when a small Washington town runs completely out of cash during the Great Depression? In 1931, Tenino solved the banking crisis by printing emergency currency on thin slices of spruce wood. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "Depression Scrip: How American cities printed fake money that expired every week",
+  "title": "Why 1930s Money Expired Every Week!",
+  "title_best": "Why 1930s Money Expired Every Week!",
+  "description": "Ever heard of money that literally expired in seven days during the Great Depression? American cities started printing their own emergency paper cash to keep local stores alive. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "What if your local bank locked its doors forever today?",
-      "expression": "panicking",
+      "narration": "What if your cash lost value every single week?",
+      "expression": "shocked",
       "prop": "bank",
-      "on_screen": "BANK CLOSED",
-      "stamp": "TOTAL CRASH",
-      "imagePrompt": "empty 1930s bank interior with locked iron gates and scattered paper",
+      "on_screen": "EXPIRED CASH",
+      "stamp": "EXPIRED MONEY",
+      "imagePrompt": "empty 1930s street with blowing debris and closed storefronts",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 99,
+      "durationFrames": 96,
       "startFrame": 0
     },
     {
-      "narration": "Tenino Washington lost its only bank in December nineteen thirty.",
-      "expression": "broke",
+      "narration": "In nineteen thirty-three, American cities ran totally out of money.",
+      "expression": "panicking",
       "prop": "cash",
-      "on_screen": "ZERO CASH",
-      "imagePrompt": "empty 1930s small town main street with wooden storefronts and tumbleweed",
+      "on_screen": "ZERO DOLLARS",
+      "imagePrompt": "abandoned downtown 1930s alleyway with cracked pavement and brick walls",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 119,
-      "startFrame": 99
+      "durationFrames": 128,
+      "startFrame": 96
     },
     {
-      "narration": "Citizens had zero coins and merchants could not give change.",
-      "expression": "shocked",
-      "prop": "gold",
-      "on_screen": "NO COINS",
-      "imagePrompt": "empty 1930s merchant counter with old brass cash register and dust",
+      "narration": "So mayors grabbed printing presses and made their own currency.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "CITY SCRIP",
+      "imagePrompt": "empty 1930s print shop interior with heavy wooden machinery and shadows",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
       "durationFrames": 116,
-      "startFrame": 218
+      "startFrame": 224
     },
     {
-      "narration": "But the worst part was still coming for local businesses.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "LOCAL CRISIS",
-      "imagePrompt": "empty 1930s town hall interior with wooden chairs and an empty podium",
+      "narration": "They called it scrip, but it came with a catch.",
+      "expression": "smug",
+      "prop": "jar",
+      "on_screen": "WEEKLY TAX",
+      "imagePrompt": "dusty wooden table inside an empty 1930s general store with bare shelves",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 102,
-      "startFrame": 334
+      "durationFrames": 94,
+      "startFrame": 340
     },
     {
-      "narration": "The local chamber of commerce decided to invent their own currency.",
-      "expression": "smug",
+      "narration": "But the worst part was still coming for everyone.",
+      "expression": "broke",
       "prop": "stock",
-      "on_screen": "NEW MONEY",
-      "imagePrompt": "empty 1930s lumber mill office with a wooden desk and ink bottles",
+      "on_screen": "TICK TOCK",
+      "imagePrompt": "empty industrial factory interior with large iron gears and afternoon light",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 120,
-      "startFrame": 436
+      "durationFrames": 90,
+      "startFrame": 434
     },
     {
-      "narration": "They fired up a printing press and stamped spruce wood veneers.",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "SPRUCE WOOD",
-      "imagePrompt": "empty 1930s printing workshop with old heavy machinery and rollers",
-      "audioFile": "beat_5.mp3",
-      "imageFile": "scene_5.png",
-      "durationFrames": 114,
-      "startFrame": 556
-    },
-    {
-      "narration": "Wooden nickels and dollars actually bought groceries across the whole town.",
-      "expression": "smug",
-      "prop": "bank",
-      "on_screen": "WOODEN CASH",
-      "imagePrompt": "empty 1930s grocery store interior with empty wooden shelves and barrels",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 124,
-      "startFrame": 670
-    },
-    {
-      "narration": "So would you trust a wooden dollar if your bank closed?",
+      "narration": "You had to buy a stamp every week to spend it.",
       "expression": "panicking",
       "prop": "cash",
-      "on_screen": "SPRUCE BUCK",
-      "stamp": "WOULD YOU?",
-      "imagePrompt": "empty 1930s village square at sunset with long shadows and no people",
+      "on_screen": "BUY STAMPS",
+      "imagePrompt": "empty 1930s post office lobby with wooden counters and barred windows",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 89,
+      "startFrame": 524
+    },
+    {
+      "narration": "If you waited too long, your dollar became totally worthless.",
+      "expression": "shocked",
+      "prop": "bank",
+      "on_screen": "WORTHLESS",
+      "imagePrompt": "empty 1930s municipal office with tall filing cabinets and peeling wallpaper",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 118,
+      "startFrame": 613
+    },
+    {
+      "narration": "Could you survive holding money that expires every single week?",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "EXPIRED CASH",
+      "stamp": "EXPIRED MONEY",
+      "imagePrompt": "empty 1930s street at dusk with gas lamps and long shadows",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 98,
-      "startFrame": 794
+      "durationFrames": 109,
+      "startFrame": 731
     }
   ],
   "fps": 30,
-  "totalFrames": 892
+  "totalFrames": 840
 }
