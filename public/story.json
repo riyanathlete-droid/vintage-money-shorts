@@ -1,8 +1,8 @@
 {
-  "topic": "How Switzerland invented secret numbered bank accounts in 1934",
-  "title": "Why 1934 Switzerland Made Secret Bank Accounts Illegal #Shorts",
-  "title_best": "Why 1934 Switzerland Made Secret Bank Accounts Illegal #Shorts",
-  "description": "Discover how a 1934 banking law in Switzerland accidentally created the world's most famous financial secret. Explore the dramatic history of wealth hiding during the Great Depression. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "The 1935 Social Security Number trick that Americans thought was a government tattoo",
+  "title": "Did 1930s Americans Think SSNs Were Tattoos? #Shorts",
+  "title_best": "Did 1930s Americans Think SSNs Were Tattoos? #Shorts",
+  "description": "In 1935, the government rolled out new Social Security numbers and sparked a wild panic. Terrified factory workers genuinely believed Uncle Sam was about to forcefully tattoo them like livestock. Discover the bizarre historical rumor that had 1930s America sweating bullets. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,95 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did secret Swiss bank accounts start to hide stolen cash?",
+      "narration": "Did 1930s workers think a new number meant permanent skin ink?",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "1934 SECRET",
-      "stamp": "SECRET VAULT",
-      "imagePrompt": "empty 1930s cobblestone street outside a European financial district at dawn with long shadows",
+      "prop": "law",
+      "on_screen": "1935 PANIC",
+      "stamp": "SECRET TRICK",
+      "imagePrompt": "empty 1930s factory floor with dusty machinery and long shadows under dim pendant lamps",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 110,
+      "durationFrames": 120,
       "startFrame": 0
     },
     {
-      "narration": "European tax collectors hunted down every hidden foreign fortune aggressively.",
-      "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "TAX RAID",
-      "imagePrompt": "empty marble lobby of an old European bank with dust motes floating in afternoon light",
+      "narration": "Washington launched Social Security in nineteen thirty five to track wages.",
+      "expression": "scheming",
+      "prop": "cash",
+      "on_screen": "NEW SYSTEM",
+      "imagePrompt": "empty 1930s government office room with rows of wooden desks and metal filing cabinets",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 138,
-      "startFrame": 110
+      "durationFrames": 135,
+      "startFrame": 120
     },
     {
-      "narration": "Swiss bankers whispered behind locked doors to protect elite clients.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "NEW LAW",
-      "imagePrompt": "empty 1930s boardroom with heavy oak furniture and dark green leather chairs",
+      "narration": "Citizens received little paper cards containing a brand new digits sequence.",
+      "expression": "panicking",
+      "prop": "stock",
+      "on_screen": "PAPER CARDS",
+      "imagePrompt": "empty 1930s post office interior with wooden service counter and brass mail slots",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 130,
-      "startFrame": 248
+      "durationFrames": 138,
+      "startFrame": 255
     },
     {
-      "narration": "But the worst part was still coming for curious inspectors.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "PRISON TIME",
-      "imagePrompt": "empty 1930s archives room filled with tall wooden shelves and stacked ledger books",
+      "narration": "Wild rumors spread that needles would permanently brand every single worker.",
+      "expression": "shocked",
+      "prop": "gold",
+      "on_screen": "SKIN BRANDS",
+      "imagePrompt": "empty 1930s medical clinic room with white tiled walls and a metal examination table",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 108,
-      "startFrame": 378
+      "durationFrames": 128,
+      "startFrame": 393
     },
     {
-      "narration": "A brand new law made exposing account holders a felony.",
-      "expression": "shocked",
+      "narration": "Factories buzzed with fear because the worst part was still coming.",
+      "expression": "broke",
       "prop": "bank",
-      "on_screen": "ARTICLE 47",
-      "imagePrompt": "empty 1930s courthouse interior with polished stone floors and towering marble columns",
+      "on_screen": "FEAR SPREADS",
+      "imagePrompt": "empty 1930s industrial alleyway with brick walls and scattered autumn leaves",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 110,
-      "startFrame": 486
+      "durationFrames": 115,
+      "startFrame": 521
     },
     {
-      "narration": "Names were completely erased and replaced by secret numbered digits.",
-      "expression": "scheming",
-      "prop": "gold",
-      "on_screen": "NO NAMES",
-      "imagePrompt": "empty basement vault room with heavy steel doors and empty safety deposit boxes",
+      "narration": "Some employees actually quit jobs to escape the dreaded government needle.",
+      "expression": "panicking",
+      "prop": "cash",
+      "on_screen": "WORKERS QUIT",
+      "imagePrompt": "empty 1930s train station platform with weathered wooden benches and iron pillars",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 124,
-      "startFrame": 596
+      "durationFrames": 127,
+      "startFrame": 636
     },
     {
-      "narration": "Billions flooded into Zurich as wealthy foreigners secured their wealth.",
+      "narration": "Officials desperately clarified that cards lived in pockets, not on flesh.",
       "expression": "smug",
-      "prop": "cash",
-      "on_screen": "BILLIONS IN",
-      "imagePrompt": "empty 1930s railway station platform with steam fog and vintage iron architecture",
+      "prop": "law",
+      "on_screen": "JUST PAPER",
+      "imagePrompt": "empty 1930s city square with cobblestone streets and a classical stone courthouse facade",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 120,
-      "startFrame": 720
+      "durationFrames": 141,
+      "startFrame": 763
     },
     {
-      "narration": "Did secret Swiss bank accounts start to hide stolen cash?",
-      "expression": "panicking",
-      "prop": "law",
-      "on_screen": "HIDDEN CASH",
-      "stamp": "LOOP AGAIN",
+      "narration": "Yet citizens still wondered if workers really thought numbers meant skin ink.",
+      "expression": "shocked",
+      "prop": "stock",
+      "on_screen": "REAL INK?",
+      "stamp": "TRUE STORY",
+      "imagePrompt": "empty 1930s newspaper stand on a deserted sidewalk with scattered headlines blowing away",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 110,
-      "startFrame": 840
+      "durationFrames": 130,
+      "startFrame": 904
     }
   ],
   "fps": 30,
-  "totalFrames": 950
+  "totalFrames": 1034
 }
