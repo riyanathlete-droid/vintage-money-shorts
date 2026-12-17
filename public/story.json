@@ -1,8 +1,8 @@
 {
-  "topic": "Depression Scrip: How American cities printed fake money that expired every week",
-  "title": "Why 1930s Money Expired Every Week!",
-  "title_best": "Why 1930s Money Expired Every Week!",
-  "description": "Ever heard of money that literally expired in seven days during the Great Depression? American cities started printing their own emergency paper cash to keep local stores alive. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "Black Tuesday Margin Calls: How 10% down payments bankrupted millionaires overnight",
+  "title": "How 10% Down Broke Millionaires #Shorts",
+  "title_best": "How 10% Down Broke Millionaires #Shorts",
+  "description": "Ever bought a luxury mansion with only ten percent down? In 1929, Wall Street millionaires did it with stocks—until the math destroyed them overnight. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "What if your cash lost value every single week?",
-      "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "EXPIRED CASH",
-      "stamp": "EXPIRED MONEY",
-      "imagePrompt": "empty 1930s street with blowing debris and closed storefronts",
+      "narration": "What if you could buy stocks with ten percent cash?",
+      "expression": "smug",
+      "prop": "stock",
+      "on_screen": "10 PERCENT DOWN",
+      "stamp": "MARGIN CALL",
+      "imagePrompt": "empty 1929 stock exchange floor with abandoned trading desks and scattered ticker tape",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 96,
+      "durationFrames": 91,
       "startFrame": 0
     },
     {
-      "narration": "In nineteen thirty-three, American cities ran totally out of money.",
-      "expression": "panicking",
+      "narration": "Wall Street tycoons loved borrowing ninety percent to get rich.",
+      "expression": "scheming",
       "prop": "cash",
-      "on_screen": "ZERO DOLLARS",
-      "imagePrompt": "abandoned downtown 1930s alleyway with cracked pavement and brick walls",
+      "on_screen": "BORROWED MONEY",
+      "imagePrompt": "empty 1930s executive boardroom with massive mahogany tables and dark wood paneling",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 128,
-      "startFrame": 96
+      "durationFrames": 118,
+      "startFrame": 91
     },
     {
-      "narration": "So mayors grabbed printing presses and made their own currency.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "CITY SCRIP",
-      "imagePrompt": "empty 1930s print shop interior with heavy wooden machinery and shadows",
+      "narration": "They felt totally invincible while the market climbed higher daily.",
+      "expression": "smug",
+      "prop": "stock",
+      "on_screen": "RECORD HIGHS",
+      "imagePrompt": "empty 1930s upscale Manhattan penthouse balcony overlooking a grey city skyline",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 116,
-      "startFrame": 224
+      "durationFrames": 117,
+      "startFrame": 209
     },
     {
-      "narration": "They called it scrip, but it came with a catch.",
-      "expression": "smug",
-      "prop": "jar",
-      "on_screen": "WEEKLY TAX",
-      "imagePrompt": "dusty wooden table inside an empty 1930s general store with bare shelves",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 94,
-      "startFrame": 340
-    },
-    {
-      "narration": "But the worst part was still coming for everyone.",
-      "expression": "broke",
-      "prop": "stock",
-      "on_screen": "TICK TOCK",
-      "imagePrompt": "empty industrial factory interior with large iron gears and afternoon light",
-      "audioFile": "beat_4.mp3",
-      "imageFile": "scene_4.png",
-      "durationFrames": 90,
-      "startFrame": 434
-    },
-    {
-      "narration": "You had to buy a stamp every week to spend it.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "BUY STAMPS",
-      "imagePrompt": "empty 1930s post office lobby with wooden counters and barred windows",
-      "audioFile": "beat_5.mp3",
-      "imageFile": "scene_5.png",
-      "durationFrames": 89,
-      "startFrame": 524
-    },
-    {
-      "narration": "If you waited too long, your dollar became totally worthless.",
+      "narration": "Then Black Tuesday hit and prices plunged off a cliff.",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "WORTHLESS",
-      "imagePrompt": "empty 1930s municipal office with tall filing cabinets and peeling wallpaper",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 118,
-      "startFrame": 613
+      "on_screen": "PRICE CRASH",
+      "imagePrompt": "empty 1930s Wall Street alleyway with tall brick buildings and shadows",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 109,
+      "startFrame": 326
     },
     {
-      "narration": "Could you survive holding money that expires every single week?",
-      "expression": "scheming",
+      "narration": "But the worst part was still coming for those borrowers.",
+      "expression": "panicking",
+      "prop": "jar",
+      "on_screen": "DEBT TRAP",
+      "imagePrompt": "empty 1930s bank vault interior with heavy steel doors and empty safe deposit boxes",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 97,
+      "startFrame": 435
+    },
+    {
+      "narration": "Brokers demanded immediate cash for every single unpaid borrowed dollar.",
+      "expression": "broke",
+      "prop": "cash",
+      "on_screen": "PAY NOW",
+      "imagePrompt": "empty 1930s telegraph office with vintage wooden desks and brass equipment",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 129,
+      "startFrame": 532
+    },
+    {
+      "narration": "Mansions and yachts vanished as millionaires went completely broke instantly.",
+      "expression": "panicking",
       "prop": "law",
-      "on_screen": "EXPIRED CASH",
-      "stamp": "EXPIRED MONEY",
-      "imagePrompt": "empty 1930s street at dusk with gas lamps and long shadows",
+      "on_screen": "ZERO DOLLARS",
+      "imagePrompt": "empty 1930s harbor dock with weathered wooden piers and calm dark water",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 128,
+      "startFrame": 661
+    },
+    {
+      "narration": "So tell me, would you risk everything on ten percent?",
+      "expression": "shocked",
+      "prop": "stock",
+      "on_screen": "RUIN",
+      "stamp": "PLAY AGAIN",
+      "imagePrompt": "empty 1930s urban street corner with a single flickering vintage streetlamp",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 109,
-      "startFrame": 731
+      "durationFrames": 99,
+      "startFrame": 789
     }
   ],
   "fps": 30,
-  "totalFrames": 840
+  "totalFrames": 888
 }
