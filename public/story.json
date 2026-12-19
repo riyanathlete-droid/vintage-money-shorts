@@ -1,8 +1,8 @@
 {
-  "topic": "The 1935 Social Security Number trick that Americans thought was a government tattoo",
-  "title": "Did 1930s Americans Think SSNs Were Tattoos? #Shorts",
-  "title_best": "Did 1930s Americans Think SSNs Were Tattoos? #Shorts",
-  "description": "In 1935, the government rolled out new Social Security numbers and sparked a wild panic. Terrified factory workers genuinely believed Uncle Sam was about to forcefully tattoo them like livestock. Discover the bizarre historical rumor that had 1930s America sweating bullets. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "Why the US stopped minting $20 Saint-Gaudens gold coins in 1933",
+  "title": "Why $20 Gold Coins Became Illegal #Shorts",
+  "title_best": "Why $20 Gold Coins Became Illegal #Shorts",
+  "description": "Discover why the iconic $20 Saint-Gaudens gold coin was suddenly pulled from circulation during the Great Depression. Learn the hidden backstory of how America locked up its shiny gold. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did 1930s workers think a new number meant permanent skin ink?",
+      "narration": "Did America really outlaw holding shiny twenty dollar gold coins?",
       "expression": "shocked",
-      "prop": "law",
-      "on_screen": "1935 PANIC",
-      "stamp": "SECRET TRICK",
-      "imagePrompt": "empty 1930s factory floor with dusty machinery and long shadows under dim pendant lamps",
+      "prop": "gold",
+      "on_screen": "$20 SAINT-GAUDENS",
+      "stamp": "BANNED GOLD",
+      "imagePrompt": "empty 1930s US mint factory floor with dusty machinery and shafts of sunlight",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 120,
+      "durationFrames": 125,
       "startFrame": 0
     },
     {
-      "narration": "Washington launched Social Security in nineteen thirty five to track wages.",
-      "expression": "scheming",
+      "narration": "In nineteen thirty-three, the brilliant double eagle coin faced doom.",
+      "expression": "panicking",
       "prop": "cash",
-      "on_screen": "NEW SYSTEM",
-      "imagePrompt": "empty 1930s government office room with rows of wooden desks and metal filing cabinets",
+      "on_screen": "1933 CRISIS",
+      "imagePrompt": "empty 1930s Philadelphia cobblestone street with a discarded bowler hat rolling in the wind",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 135,
-      "startFrame": 120
+      "durationFrames": 129,
+      "startFrame": 125
     },
     {
-      "narration": "Citizens received little paper cards containing a brand new digits sequence.",
-      "expression": "panicking",
-      "prop": "stock",
-      "on_screen": "PAPER CARDS",
-      "imagePrompt": "empty 1930s post office interior with wooden service counter and brass mail slots",
-      "audioFile": "beat_2.mp3",
-      "imageFile": "scene_2.png",
-      "durationFrames": 138,
-      "startFrame": 255
-    },
-    {
-      "narration": "Wild rumors spread that needles would permanently brand every single worker.",
-      "expression": "shocked",
-      "prop": "gold",
-      "on_screen": "SKIN BRANDS",
-      "imagePrompt": "empty 1930s medical clinic room with white tiled walls and a metal examination table",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 128,
-      "startFrame": 393
-    },
-    {
-      "narration": "Factories buzzed with fear because the worst part was still coming.",
+      "narration": "Citizens were hoarding physical gold while the banking system crashed.",
       "expression": "broke",
       "prop": "bank",
-      "on_screen": "FEAR SPREADS",
-      "imagePrompt": "empty 1930s industrial alleyway with brick walls and scattered autumn leaves",
+      "on_screen": "HOARDING GOLD",
+      "imagePrompt": "empty interior of a desolate 1930s bank lobby with iron teller cages and scattered dust",
+      "audioFile": "beat_2.mp3",
+      "imageFile": "scene_2.png",
+      "durationFrames": 123,
+      "startFrame": 254
+    },
+    {
+      "narration": "President Roosevelt wanted every single ounce safely locked away.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "EXECUTIVE ORDER",
+      "imagePrompt": "empty 1930s Washington DC executive office with a wooden desk and heavy velvet curtains",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 115,
+      "startFrame": 377
+    },
+    {
+      "narration": "But the worst part was still coming for proud coin owners.",
+      "expression": "panicking",
+      "prop": "jar",
+      "on_screen": "CONFISCATION",
+      "imagePrompt": "empty 1930s wooden pantry shelf covered in cobwebs and peeling wallpaper",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 115,
-      "startFrame": 521
+      "durationFrames": 107,
+      "startFrame": 492
     },
     {
-      "narration": "Some employees actually quit jobs to escape the dreaded government needle.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "WORKERS QUIT",
-      "imagePrompt": "empty 1930s train station platform with weathered wooden benches and iron pillars",
+      "narration": "Melting pots roared as millions of gorgeous gold pieces vanished forever.",
+      "expression": "shocked",
+      "prop": "gold",
+      "on_screen": "MELTED DOWN",
+      "imagePrompt": "empty industrial furnace room from the 1930s with a dark brick chimney and soot-stained walls",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 127,
-      "startFrame": 636
+      "durationFrames": 134,
+      "startFrame": 599
     },
     {
-      "narration": "Officials desperately clarified that cards lived in pockets, not on flesh.",
+      "narration": "Only a tiny handful escaped the melting pot to become legends.",
       "expression": "smug",
-      "prop": "law",
-      "on_screen": "JUST PAPER",
-      "imagePrompt": "empty 1930s city square with cobblestone streets and a classical stone courthouse facade",
+      "prop": "cash",
+      "on_screen": "RARE SURVIVORS",
+      "imagePrompt": "empty 1930s auction house floor with rows of wooden folding chairs facing an empty stage",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 141,
-      "startFrame": 763
+      "durationFrames": 118,
+      "startFrame": 733
     },
     {
-      "narration": "Yet citizens still wondered if workers really thought numbers meant skin ink.",
+      "narration": "Making you wonder, did America really outlaw holding shiny gold?",
       "expression": "shocked",
-      "prop": "stock",
-      "on_screen": "REAL INK?",
-      "stamp": "TRUE STORY",
-      "imagePrompt": "empty 1930s newspaper stand on a deserted sidewalk with scattered headlines blowing away",
+      "prop": "bank",
+      "on_screen": "GONE FOREVER",
+      "stamp": "LOOP IT",
+      "imagePrompt": "empty 1930s street corner with a vintage gas streetlight glowing against a gray evening sky",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 130,
-      "startFrame": 904
+      "durationFrames": 125,
+      "startFrame": 851
     }
   ],
   "fps": 30,
-  "totalFrames": 1034
+  "totalFrames": 976
 }
