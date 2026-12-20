@@ -1,8 +1,8 @@
 {
-  "topic": "How gangster John Dillinger became a folk hero by burning bank mortgage records",
-  "title": "Why America Cheered For A Bank Robber #Shorts",
-  "title_best": "Why America Cheered For A Bank Robber #Shorts",
-  "description": "Ever wonder why a notorious 1930s outlaw was treated like a modern Robin Hood? During the Great Depression, John Dillinger stole millions, but his best trick was burning the mortgage ledgers to free everyday families. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "The 1933 Agricultural Adjustment Act that paid farmers to destroy crops",
+  "title": "Why Uncle Sam Paid Farmers To Destroy Food #Shorts",
+  "title_best": "Why Uncle Sam Paid Farmers To Destroy Food #Shorts",
+  "description": "In 1933, the US government paid farmers cold hard cash to destroy their own crops. While millions starved, millions of pounds of food were literally plowed under to fix prices. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,97 @@
   ],
   "beats": [
     {
-      "narration": "Could a ruthless bank robber actually become a national hero?",
+      "narration": "Why did America pay farmers to destroy millions of crops?",
       "expression": "shocked",
+      "bank": "bank",
       "prop": "bank",
-      "on_screen": "BANK ROBBER",
-      "stamp": "PUBLIC ENEMY",
-      "imagePrompt": "empty 1930s brick bank building facade with barred windows and peeling paint",
+      "on_screen": "DESTROY CROPS",
+      "stamp": "CRAZY 1933 LAW",
+      "imagePrompt": "empty 1930s rural dirt road with overgrown weeds and a distant wooden barn at midday",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 108,
+      "durationFrames": 112,
       "startFrame": 0
     },
     {
-      "narration": "During the Great Depression, banks seized everything from broke families.",
+      "narration": "Prices collapsed during the depression so the government took drastic action.",
       "expression": "broke",
-      "prop": "cash",
-      "on_screen": "ZERO CASH",
-      "imagePrompt": "abandoned 1930s dusty wooden desk with scattered blank paper and an empty inkwell",
+      "prop": "gold",
+      "on_screen": "PRICES CRASH",
+      "imagePrompt": "abandoned 1930s agricultural field under a dusty grey sky with no people or animals",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 126,
-      "startFrame": 108
+      "durationFrames": 125,
+      "startFrame": 112
     },
     {
-      "narration": "John Dillinger walked in and grabbed the stolen money bags.",
+      "narration": "Uncle Sam handed out crisp dollar bills to slaughter healthy pigs.",
       "expression": "scheming",
-      "prop": "gold",
-      "on_screen": "STOLEN LOOT",
-      "imagePrompt": "empty 1930s concrete vault interior with open heavy metal safe doors",
+      "prop": "jar",
+      "on_screen": "PIG SLAUGHTER",
+      "imagePrompt": "empty 1930s rural fence line with wooden posts and a dry dirt path",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 112,
-      "startFrame": 234
+      "durationFrames": 125,
+      "startFrame": 237
     },
     {
-      "narration": "But the worst part was still coming for struggling homeowners.",
+      "narration": "But the worst part was still coming for hungry citizens everywhere.",
       "expression": "panicking",
-      "prop": "law",
-      "on_screen": "FORECLOSURE",
-      "imagePrompt": "dusty 1930s courtroom interior with empty wooden benches and an abandoned judge chair",
+      "prop": "stock",
+      "on_screen": "STARVING CITIES",
+      "imagePrompt": "empty 1930s industrial alleyway with brick walls and a single rusted metal barrel",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 107,
-      "startFrame": 346
+      "durationFrames": 116,
+      "startFrame": 362
     },
     {
-      "narration": "Instead of keeping it all, he torched every single mortgage ledger.",
+      "narration": "Tractors plowed under endless fields of cotton while families begged for bread.",
       "expression": "smug",
-      "prop": "bank",
-      "on_screen": "FIERY CHAOS",
-      "imagePrompt": "darkened 1930s alleyway with weathered cobblestones and scattered grey ash on the ground",
+      "prop": "law",
+      "on_screen": "FIELDS PLOWED",
+      "imagePrompt": "barren 1930s farmland with cracked dry soil and deep tractor wheel ruts",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 120,
-      "startFrame": 453
+      "durationFrames": 130,
+      "startFrame": 478
     },
     {
-      "narration": "Suddenly, thousands of crushing debts vanished completely into thin air.",
+      "narration": "The crazy plan actually worked to artificially spike crop market values.",
       "expression": "shocked",
       "prop": "cash",
-      "on_screen": "DEBT ERASED",
-      "imagePrompt": "empty 1930s rural dirt road leading toward a distant wooden barn under gray skies",
+      "on_screen": "MARKET SPIKE",
+      "imagePrompt": "empty 1930s country store porch with wooden floorboards and empty rocking chairs",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
       "durationFrames": 134,
-      "startFrame": 573
+      "startFrame": 608
     },
     {
-      "narration": "Ordinary citizens cheered as the outlaw wiped out their home loans.",
-      "expression": "smug",
-      "prop": "law",
-      "on_screen": "FOLK HERO",
-      "imagePrompt": "empty 1930s town square with a rusted water pump and wooden fence posts",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 125,
-      "startFrame": 707
-    },
-    {
-      "narration": "Now ask yourself, could a ruthless bank robber actually do this?",
+      "narration": "Economics went completely upside down when wasting food became the law.",
       "expression": "broke",
       "prop": "bank",
-      "on_screen": "THE OUTLAW",
-      "stamp": "LOAN DESTROYER",
-      "imagePrompt": "empty 1930s railway station platform with vintage wooden benches and iron pillars",
+      "on_screen": "WASTE IS LAW",
+      "imagePrompt": "empty 1930s grain silo exterior made of weathered corrugated metal under a pale sun",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 131,
+      "startFrame": 742
+    },
+    {
+      "narration": "So why did America pay farmers to destroy millions of crops?",
+      "expression": "scheming",
+      "prop": "gold",
+      "on_screen": "CASH FOR WASTE",
+      "stamp": "LOOP START",
+      "imagePrompt": "empty 1930s rural crossroads with a weathered wooden directional sign pointing to nowhere",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 124,
-      "startFrame": 832
+      "durationFrames": 117,
+      "startFrame": 873
     }
   ],
   "fps": 30,
-  "totalFrames": 956
+  "totalFrames": 990
 }
