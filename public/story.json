@@ -1,8 +1,8 @@
 {
-  "topic": "The 1933 Agricultural Adjustment Act that paid farmers to destroy crops",
-  "title": "Why Uncle Sam Paid Farmers To Destroy Food #Shorts",
-  "title_best": "Why Uncle Sam Paid Farmers To Destroy Food #Shorts",
-  "description": "In 1933, the US government paid farmers cold hard cash to destroy their own crops. While millions starved, millions of pounds of food were literally plowed under to fix prices. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "Worgl Stamp Scrip: The shrinking money experiment that wiped out unemployment in 1932",
+  "title": "The Town That Made Money Shrink #Shorts",
+  "title_best": "The Town That Made Money Shrink #Shorts",
+  "description": "How did a tiny Austrian village completely wipe out unemployment by making their currency literally lose value every single week? In 1932, Wörgl launched a radical monetary experiment that panicked central bankers worldwide. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,97 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Why did America pay farmers to destroy millions of crops?",
+      "narration": "What if hoarding your cash actually destroyed your own wealth?",
       "expression": "shocked",
-      "bank": "bank",
       "prop": "bank",
-      "on_screen": "DESTROY CROPS",
-      "stamp": "CRAZY 1933 LAW",
-      "imagePrompt": "empty 1930s rural dirt road with overgrown weeds and a distant wooden barn at midday",
+      "on_screen": "HOARDED CASH",
+      "stamp": "SHRINKING MONEY",
+      "imagePrompt": "empty 1930s village square with closed wooden storefronts and overcast grey sky",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 112,
+      "durationFrames": 102,
       "startFrame": 0
     },
     {
-      "narration": "Prices collapsed during the depression so the government took drastic action.",
+      "narration": "In nineteen thirty two, the town of Wörgl was completely broke.",
       "expression": "broke",
-      "prop": "gold",
-      "on_screen": "PRICES CRASH",
-      "imagePrompt": "abandoned 1930s agricultural field under a dusty grey sky with no people or animals",
+      "prop": "cash",
+      "on_screen": "ZERO JOBS",
+      "imagePrompt": "empty 1930s cobblestone street with a rusty abandoned industrial factory building",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 125,
-      "startFrame": 112
+      "durationFrames": 123,
+      "startFrame": 102
     },
     {
-      "narration": "Uncle Sam handed out crisp dollar bills to slaughter healthy pigs.",
+      "narration": "So the mayor invented a crazy paper money that lost value weekly.",
       "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "PIG SLAUGHTER",
-      "imagePrompt": "empty 1930s rural fence line with wooden posts and a dry dirt path",
+      "prop": "law",
+      "on_screen": "1 PERCENT LOSS",
+      "imagePrompt": "empty 1930s municipal office desk with ink wells and scattered blank paper",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 125,
-      "startFrame": 237
+      "durationFrames": 120,
+      "startFrame": 225
     },
     {
-      "narration": "But the worst part was still coming for hungry citizens everywhere.",
-      "expression": "panicking",
-      "prop": "stock",
-      "on_screen": "STARVING CITIES",
-      "imagePrompt": "empty 1930s industrial alleyway with brick walls and a single rusted metal barrel",
+      "narration": "To keep it valid, citizens had to buy a tiny stamp.",
+      "expression": "smug",
+      "prop": "gold",
+      "on_screen": "BUY STAMPS",
+      "imagePrompt": "empty 1930s post office counter with brass scales and empty postal slots",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 116,
-      "startFrame": 362
+      "durationFrames": 109,
+      "startFrame": 345
     },
     {
-      "narration": "Tractors plowed under endless fields of cotton while families begged for bread.",
-      "expression": "smug",
-      "prop": "law",
-      "on_screen": "FIELDS PLOWED",
-      "imagePrompt": "barren 1930s farmland with cracked dry soil and deep tractor wheel ruts",
+      "narration": "Nobody wanted to hold it, so spending exploded overnight everywhere.",
+      "expression": "panicking",
+      "prop": "stock",
+      "on_screen": "SPEND FAST",
+      "imagePrompt": "empty 1930s local marketplace with vacant wooden vendor stalls and straw",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 130,
-      "startFrame": 478
+      "durationFrames": 127,
+      "startFrame": 454
     },
     {
-      "narration": "The crazy plan actually worked to artificially spike crop market values.",
+      "narration": "Roads were paved, bridges fixed, and unemployment dropped straight to zero.",
       "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "MARKET SPIKE",
-      "imagePrompt": "empty 1930s country store porch with wooden floorboards and empty rocking chairs",
+      "prop": "bank",
+      "on_screen": "100 PERCENT",
+      "imagePrompt": "empty 1930s newly paved mountain road curving into a misty forest",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 134,
-      "startFrame": 608
+      "durationFrames": 143,
+      "startFrame": 581
     },
     {
-      "narration": "Economics went completely upside down when wasting food became the law.",
+      "narration": "But the central bank panicked and banned the miracle currency instantly.",
       "expression": "broke",
-      "prop": "bank",
-      "on_screen": "WASTE IS LAW",
-      "imagePrompt": "empty 1930s grain silo exterior made of weathered corrugated metal under a pale sun",
+      "prop": "law",
+      "on_screen": "BANNED FAST",
+      "imagePrompt": "empty 1930s high court interior with wooden benches and a judge podium",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 131,
-      "startFrame": 742
+      "durationFrames": 121,
+      "startFrame": 724
     },
     {
-      "narration": "So why did America pay farmers to destroy millions of crops?",
+      "narration": "Can you imagine hoarding cash when money loses value daily?",
       "expression": "scheming",
-      "prop": "gold",
-      "on_screen": "CASH FOR WASTE",
-      "stamp": "LOOP START",
-      "imagePrompt": "empty 1930s rural crossroads with a weathered wooden directional sign pointing to nowhere",
+      "prop": "cash",
+      "on_screen": "DAILY LOSS",
+      "stamp": "ENDLESS LOOP",
+      "imagePrompt": "empty 1930s train station platform with iron tracks vanishing into fog",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 117,
-      "startFrame": 873
+      "durationFrames": 108,
+      "startFrame": 845
     }
   ],
   "fps": 30,
-  "totalFrames": 990
+  "totalFrames": 953
 }
