@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1930 Monopoly board game saved its broke creator Parker Brothers by becoming a nationwide obsession about getting rich during the Great Depression.",
-  "title": "How a Broke Game Maker Invented Monopoly #Shorts",
-  "title_best": "How a Broke Game Maker Invented Monopoly #Shorts",
-  "description": "How did a rejected board game save Parker Brothers from total ruin during the darkest days of the Great Depression? Everyone wanted to roleplay getting rich when they had zero cash left in their pockets. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1932 Olympic Games in Los Angeles survived a severe cash shortage by issuing commemorative medals as makeshift currency for athletes and visitors.",
+  "title": "When 1932 Olympics Used Medals As Cash #Shorts",
+  "title_best": "When 1932 Olympics Used Medals As Cash #Shorts",
+  "description": "How did the 1932 Los Angeles Olympics survive the Great Depression when nobody had any cash? Organizers turned shiny winner medals into makeshift spending money for athletes and visitors. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Are you broke enough to invent a billion dollar obsession?",
+      "narration": "Zero dollars? How did 1932 Olympics host the world broke?",
       "expression": "broke",
       "prop": "cash",
-      "on_screen": "ZERO CASH",
-      "stamp": "TOTAL RUIN",
-      "imagePrompt": "empty 1930s apartment interior with peeling wallpaper and bare wooden floorboards",
+      "on_screen": "ZERO DOLLARS",
+      "stamp": "EMPTY VAULT",
+      "imagePrompt": "empty 1930s stadium ticket booth with a closed sign and blowing dust",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 98,
+      "durationFrames": 152,
       "startFrame": 0
     },
     {
-      "narration": "In nineteen thirty, nobody had jobs or any spare change.",
-      "expression": "panicking",
+      "narration": "The Great Depression crashed the party right before opening ceremonies.",
+      "expression": "shocked",
       "prop": "bank",
-      "on_screen": "BROKE",
-      "imagePrompt": "empty 1930s city street with gray concrete sidewalks and blowing dust",
+      "on_screen": "EMPTY POCKETS",
+      "imagePrompt": "empty 1930s city street with abandoned vintage cars and closed storefronts",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 119,
-      "startFrame": 98
+      "durationFrames": 123,
+      "startFrame": 152
     },
     {
-      "narration": "Then an unemployed heating salesman pitched a weird real estate game.",
-      "expression": "scheming",
-      "prop": "stock",
-      "on_screen": "BOARD GAME",
-      "imagePrompt": "empty 1930s dining room with a plain wooden table and a single chair",
+      "narration": "Athletes arrived hungry, but the local banks were totally dry.",
+      "expression": "panicking",
+      "prop": "gold",
+      "on_screen": "NO CASH",
+      "imagePrompt": "empty 1930s hotel lobby with dusty furniture and dark chandeliers",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 124,
-      "startFrame": 217
+      "durationFrames": 122,
+      "startFrame": 275
     },
     {
-      "narration": "Parker Brothers rejected it for having fifty two fatal design flaws.",
-      "expression": "shocked",
+      "narration": "Organizers needed a miracle, and the worst part was still coming.",
+      "expression": "scheming",
       "prop": "law",
-      "on_screen": "REJECTED",
-      "imagePrompt": "empty 1930s corporate office with rows of empty wooden desks",
+      "on_screen": "DESPERATE MOVE",
+      "imagePrompt": "empty 1930s executive boardroom with a large wooden table and blank chalkboard",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 128,
-      "startFrame": 341
+      "durationFrames": 120,
+      "startFrame": 397
     },
     {
-      "narration": "But the worst part was still coming for the company.",
+      "narration": "So they minted shiny bronze medals to use as money!",
       "expression": "smug",
-      "prop": "jar",
-      "on_screen": "BANKRUPT",
-      "imagePrompt": "empty 1930s warehouse interior with dusty wooden crates stacked high",
+      "prop": "cash",
+      "on_screen": "MEDAL CURRENCY",
+      "imagePrompt": "empty 1930s mint factory floor with idle machinery and no people",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 89,
-      "startFrame": 469
+      "durationFrames": 104,
+      "startFrame": 517
     },
     {
-      "narration": "Desperate players copied the game by hand and traded it secretly.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "SECRET COPIES",
-      "imagePrompt": "empty 1930s print shop floor with idle vintage machinery and shadows",
-      "audioFile": "beat_5.mp3",
-      "imageFile": "scene_5.png",
-      "durationFrames": 118,
-      "startFrame": 558
-    },
-    {
-      "narration": "Suddenly everyone was buying hotels and collecting fake rental income.",
-      "expression": "scheming",
-      "prop": "gold",
-      "on_screen": "HOTELS",
-      "imagePrompt": "empty 1930s upscale hotel lobby with marble columns and no people",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 128,
-      "startFrame": 676
-    },
-    {
-      "narration": "So are you broke enough to invent a billion dollar obsession?",
+      "narration": "Visitors spent heavy bronze pieces to buy hotdogs and souvenirs.",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "PASS GO",
-      "stamp": "GET RICH",
-      "imagePrompt": "empty 1930s train station platform at dawn with steel tracks stretching away",
+      "on_screen": "SPEND MEDALS",
+      "imagePrompt": "empty 1930s concession stand exterior with closed shutters and scattered trash",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 125,
+      "startFrame": 621
+    },
+    {
+      "narration": "Los Angeles pulled off the games using metal as actual dollars.",
+      "expression": "smug",
+      "prop": "gold",
+      "on_screen": "GAME SAVED",
+      "imagePrompt": "empty 1930s Olympic track field with empty wooden grandstands under grey sky",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 120,
+      "startFrame": 746
+    },
+    {
+      "narration": "Zero dollars was no match for creative bronze medal spending.",
+      "expression": "broke",
+      "prop": "cash",
+      "on_screen": "ZERO DOLLARS",
+      "stamp": "LOOP BACK",
+      "imagePrompt": "empty 1930s Los Angeles street corner with a vintage streetlight at dusk",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 105,
-      "startFrame": 804
+      "durationFrames": 116,
+      "startFrame": 866
     }
   ],
   "fps": 30,
-  "totalFrames": 909
+  "totalFrames": 982
 }
