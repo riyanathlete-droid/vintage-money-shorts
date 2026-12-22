@@ -18,7 +18,10 @@ VOICE = "en-US-ChristopherNeural"
 RATE = "+18%"
 FPS = 30
 NUM_BEATS = 8
-MODELS = ["gemini-3.5-flash-lite", "gemini-3-flash"]
+# Stable Gemini API model IDs, tried in order. "gemini-3-flash" was removed
+# (404 NOT_FOUND), so it is intentionally not listed here.
+MODELS = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.5-flash"]
+MAX_RETRIES_PER_MODEL = 3
 EXPRESSIONS = ["panicking", "scheming", "shocked", "smug", "broke"]
 PROPS = ["bank", "gold", "jar", "stock", "law", "cash"]
 
@@ -82,6 +85,28 @@ def get_client() -> genai.Client:
     return genai.Client(api_key=api_key)
 
 
+def call_gemini(client: genai.Client, contents: str, config: types.GenerateContentConfig):
+    """Try each model in MODELS. Retry transient errors (503/429/500) with backoff;
+    skip a model immediately on 404 (model ID not available). Returns the response
+    or raises RuntimeError with the last error."""
+    last_err = None
+    for model_name in MODELS:
+        for attempt in range(1, MAX_RETRIES_PER_MODEL + 1):
+            try:
+                return client.models.generate_content(
+                    model=model_name, contents=contents, config=config
+                )
+            except Exception as e:
+                last_err = e
+                msg = str(e)
+                print(f"Model {model_name} attempt {attempt} failed: {msg[:200]}")
+                if "404" in msg or "NOT_FOUND" in msg:
+                    break  # wrong/removed model ID: retrying won't help
+                if attempt < MAX_RETRIES_PER_MODEL:
+                    time.sleep(5 * attempt)  # transient: back off and retry
+    raise RuntimeError(f"All Gemini models failed: {last_err}")
+
+
 def invent_new_topic(client: genai.Client, used: list[str]) -> str:
     avoid = "\n".join(f"- {t}" for t in used[-60:]) or "None"
     prompt = (
@@ -89,18 +114,13 @@ def invent_new_topic(client: genai.Client, used: list[str]) -> str:
         "40-second YouTube Short. It must NOT resemble any of these:\n"
         f"{avoid}\n\nReturn only the topic as one plain sentence, no quotes."
     )
-    for model_name in MODELS:
-        try:
-            resp = client.models.generate_content(
-                model=model_name,
-                contents=prompt,
-                config=types.GenerateContentConfig(temperature=1.0),
-            )
-            topic = (resp.text or "").strip().strip('"').splitlines()[0].strip()
-            if topic and topic.lower() not in {u.lower() for u in used}:
-                return topic
-        except Exception as e:
-            print(f"Topic model {model_name} failed: {e}")
+    try:
+        resp = call_gemini(client, prompt, types.GenerateContentConfig(temperature=1.0))
+        topic = (resp.text or "").strip().strip('"').splitlines()[0].strip()
+        if topic and topic.lower() not in {u.lower() for u in used}:
+            return topic
+    except Exception as e:
+        print(f"Topic generation failed: {e}")
     raise RuntimeError("Could not invent a fresh topic and the topic pool is exhausted")
 
 
@@ -172,13 +192,14 @@ Rules:
 - "imagePrompt" describes ONLY an empty 1930s background location. NO people, NO characters, NO faces, NO text or words inside imagePrompt.
 """
 
+    # Retry the whole call (network/503 errors AND unusable JSON) a few times.
     last_err = None
-    for model_name in MODELS:
+    for attempt in range(1, MAX_RETRIES_PER_MODEL + 1):
         try:
-            resp = client.models.generate_content(
-                model=model_name,
-                contents=prompt,
-                config=types.GenerateContentConfig(
+            resp = call_gemini(
+                client,
+                prompt,
+                types.GenerateContentConfig(
                     temperature=1.0,
                     response_mime_type="application/json",
                 ),
@@ -194,11 +215,14 @@ Rules:
                     best = str(data.get("title", "")).split("|")[0].strip()
                 data["title"] = best
                 return data
-            print(f"Model {model_name} returned {len(beats)} usable beats; trying next model")
-        except Exception as e:
+            last_err = ValueError(f"only {len(beats)} usable beats")
+            print(f"Story attempt {attempt}: {last_err}; retrying")
+        except (RuntimeError, json.JSONDecodeError, ValueError) as e:
             last_err = e
-            print(f"Model {model_name} failed: {e}")
-            time.sleep(3)
+            print(f"Story attempt {attempt} failed: {e}")
+            if isinstance(e, RuntimeError):
+                break  # every model already failed inside call_gemini
+        time.sleep(5)
 
     raise RuntimeError(f"All Gemini models failed: {last_err}")
 
