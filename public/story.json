@@ -1,8 +1,8 @@
 {
-  "topic": "How the US Treasury secretly hid the Declaration of Independence and Constitution inside a fort in Kentucky after Pearl Harbor to protect them from economic panic and wartime invasion.",
-  "title": "When America Secretly Hid Its Soul in Kentucky #Shorts",
-  "title_best": "When America Secretly Hid Its Soul in Kentucky #Shorts",
-  "description": "Discover how the US Treasury secretly shipped the Declaration of Independence and Constitution to a heavily guarded fort in Kentucky after Pearl Harbor. This dramatic wartime mission protected America's most sacred documents from panic and invasion. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How King Edward VIII accidentally crashed the British economy in 1936 by refusing to put his face on new coins during his brief eleven-month reign.",
+  "title": "34 Days That Broke Britain #Shorts",
+  "title_best": "34 Days That Broke Britain #Shorts",
+  "description": "How did a royal vanity project grind the entire British economy to a halt in 1936? King Edward VIII refused traditional coin profiles, creating a massive financial panic. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Nineteen forty one brought sudden panic after Pearl Harbor struck!",
+      "narration": "What king destroyed an entire empire using only a mirror?",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "PEARL HARBOR",
-      "stamp": "SECRET VAULT",
-      "imagePrompt": "empty 1930s harbor at dawn with distant smoke and dark ominous clouds",
+      "on_screen": "11 MONTHS",
+      "stamp": "ROYAL CHAOS",
+      "imagePrompt": "empty 1930s grand palace courtyard with stone pillars and swirling autumn leaves on cold cobblestone",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 121,
+      "durationFrames": 110,
       "startFrame": 0
     },
     {
-      "narration": "Officials feared enemy bombers would destroy our most precious documents.",
-      "expression": "panicking",
+      "narration": "In nineteen thirty six, Edward took the British crown throne.",
+      "expression": "smug",
       "prop": "gold",
-      "on_screen": "RED ALERT",
-      "imagePrompt": "empty government office with rolled up blueprints and scattered papers on a wooden floor",
+      "on_screen": "EDWARD VIII",
+      "imagePrompt": "empty 1930s royal treasury vault with heavy iron doors and dim amber lighting",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 129,
-      "startFrame": 121
+      "durationFrames": 117,
+      "startFrame": 110
     },
     {
-      "narration": "So they packed the Constitution inside a giant oak box!",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "CONSTITUTION",
-      "imagePrompt": "empty dusty warehouse with wooden crates stacked high under a single hanging lightbulb",
+      "narration": "Tradition demanded his face appear facing left on currency.",
+      "expression": "panicking",
+      "prop": "cash",
+      "on_screen": "LEFT PROFILE",
+      "imagePrompt": "empty 1930s mint factory floor with massive silent industrial stamping machinery and gears",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 115,
-      "startFrame": 250
+      "durationFrames": 112,
+      "startFrame": 227
+    },
+    {
+      "narration": "But his hair was parted left, so he refused!",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "BAD HAIR",
+      "imagePrompt": "empty 1930s barber shop interior with leather chair and foggy vintage mirrors",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 102,
+      "startFrame": 339
     },
     {
       "narration": "But the worst part was still coming for the treasury.",
-      "expression": "broke",
-      "prop": "cash",
-      "on_screen": "TOP SECRET",
-      "imagePrompt": "empty midnight highway stretching into the dark wilderness under a crescent moon",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 92,
-      "startFrame": 365
-    },
-    {
-      "narration": "Armed guards loaded the sacred papers onto a secret train.",
-      "expression": "panicking",
-      "prop": "stock",
-      "on_screen": "ARMED TRAIN",
-      "imagePrompt": "empty 1930s railroad tracks winding through a dark misty mountain pass",
+      "expression": "shocked",
+      "prop": "bank",
+      "on_screen": "HALT TRADE",
+      "imagePrompt": "empty 1930s London dockyard at foggy dawn with idle wooden shipping crates",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 110,
-      "startFrame": 457
+      "durationFrames": 92,
+      "startFrame": 441
     },
     {
-      "narration": "They sped straight toward a heavily fortified bunker in Kentucky.",
-      "expression": "shocked",
-      "prop": "gold",
-      "on_screen": "KENTUCKY FORT",
-      "imagePrompt": "empty massive concrete fortress wall with barbed wire under a stormy sky",
+      "narration": "Minting halted completely because no new money could circulate.",
+      "expression": "broke",
+      "prop": "cash",
+      "on_screen": "ZERO COINS",
+      "imagePrompt": "empty 1930s bank counter with polished brass bars and discarded deposit slips",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 115,
-      "startFrame": 567
+      "durationFrames": 113,
+      "startFrame": 533
     },
     {
-      "narration": "The founding texts were locked away underground surrounded by gold bars.",
-      "expression": "smug",
-      "prop": "bank",
-      "on_screen": "GOLD VAULT",
-      "imagePrompt": "empty subterranean vault interior with heavy steel doors and empty concrete shelves",
+      "narration": "Shops ran out of change and national commerce totally froze.",
+      "expression": "panicking",
+      "prop": "gold",
+      "on_screen": "CRASH",
+      "imagePrompt": "empty 1930s marketplace street with closed wooden market stalls and wet cobblestone",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 128,
-      "startFrame": 682
+      "durationFrames": 120,
+      "startFrame": 646
     },
     {
-      "narration": "Because nineteen forty one brought sudden panic after Pearl Harbor struck!",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "HIDDEN AWAY",
-      "stamp": "LOOP START",
-      "imagePrompt": "empty 1930s street intersection with a red traffic light glowing in the dark",
+      "narration": "He abdicated fast, wondering what king destroyed an entire empire.",
+      "expression": "smug",
+      "prop": "law",
+      "on_screen": "GONE",
+      "stamp": "CROWN LOST",
+      "imagePrompt": "empty 1930s train station platform with steam rising into a dark Victorian roof",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 130,
-      "startFrame": 810
+      "durationFrames": 135,
+      "startFrame": 766
     }
   ],
   "fps": 30,
-  "totalFrames": 940
+  "totalFrames": 901
 }
