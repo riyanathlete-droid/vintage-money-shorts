@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1939 New York World's Fair buried a stainless steel time capsule containing a sample of a ten-dollar bill to explain 1930s currency to a civilization living 5,000 years in the future.",
-  "title": "The $10 Time Capsule Secret! #Shorts",
-  "title_best": "The $10 Time Capsule Secret! #Shorts",
-  "description": "Discover how the 1939 New York World's Fair buried a stainless steel time capsule containing a crisp ten-dollar bill to explain 1930s currency to people living 5,000 years in the future. This wild financial time capsule was designed to survive the apocalypse and teach future humans about Depression-era cash. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1938 founding of March of Dimes used tiny ten-cent contributions from millions of impoverished Americans to fund polio research while bypassing traditional banking systems.",
+  "title": "The Illegal Dime Trick of 1938 #Shorts",
+  "title_best": "The Illegal Dime Trick of 1938 #Shorts",
+  "description": "How did ten-cent coins bypass Wall Street banks to cure polio? Discover the 1938 grassroots movement that funded a medical miracle without traditional finance. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "What did 1930s builders hide for five thousand years?",
+      "narration": "Nineteen thirty-eight America had zero dollars for medical research.",
       "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "5,000 YEARS",
-      "stamp": "FUTURE TRAP",
-      "imagePrompt": "empty industrial warehouse interior with dust motes floating in bright sunlight from tall windows",
+      "prop": "bank",
+      "on_screen": "1938 ZERO DOLLARS",
+      "stamp": "EMPTY VAULTS",
+      "imagePrompt": "empty 1930s bank interior with dusty marble counters and closed teller windows",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 115,
+      "durationFrames": 123,
       "startFrame": 0
     },
     {
-      "narration": "They dropped a real ten dollar bill underground to cure curiosity.",
-      "expression": "scheming",
-      "prop": "bank",
-      "on_screen": "TEN BUCKS",
-      "imagePrompt": "empty concrete exhibition hall with curved modernist walls and polished stone floors",
+      "narration": "Traditional banks slammed their heavy doors on sick everyday citizens.",
+      "expression": "panicking",
+      "prop": "cash",
+      "on_screen": "LOCKED DOORS",
+      "imagePrompt": "empty 1930s street with towering concrete bank buildings and swirling dust",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 119,
-      "startFrame": 115
+      "durationFrames": 126,
+      "startFrame": 123
     },
     {
-      "narration": "Scientists sealed the precious cash inside a heavy stainless steel capsule.",
-      "expression": "smug",
+      "narration": "President Roosevelt bypassed Wall Street by asking for tiny dimes.",
+      "expression": "scheming",
       "prop": "gold",
-      "on_screen": "STEEL TUBE",
-      "imagePrompt": "empty subterranean industrial vault with rusted pipes and concrete pillars",
+      "on_screen": "TINY DIMES",
+      "imagePrompt": "empty 1930s neoclassical government office with tall empty mahogany desks",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 135,
-      "startFrame": 234
+      "durationFrames": 125,
+      "startFrame": 249
     },
     {
-      "narration": "But the worst part was still coming for future finders.",
-      "expression": "panicking",
+      "narration": "Millions of broke families mailed ten-cent coins directly straight home.",
+      "expression": "broke",
       "prop": "jar",
-      "on_screen": "BAD TIMING",
-      "imagePrompt": "empty 1930s fairgrounds walkway with abandoned park benches and fallen autumn leaves",
+      "on_screen": "MILLIONS MAILED",
+      "imagePrompt": "empty 1930s wooden postal sorting room with rows of empty mailboxes",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 101,
-      "startFrame": 369
+      "durationFrames": 128,
+      "startFrame": 374
     },
     {
-      "narration": "Inflation might turn that paper currency into totally worthless modern scrap.",
-      "expression": "broke",
+      "narration": "But the worst part was still coming for the bankers.",
+      "expression": "smug",
       "prop": "stock",
-      "on_screen": "ZERO VALUE",
-      "imagePrompt": "empty grassy field at sunset with an overgrown exhibition path and distant trees",
+      "on_screen": "BANKERS FURIOUS",
+      "imagePrompt": "empty 1930s Wall Street exterior looking up at grey towering skyscrapers",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 138,
-      "startFrame": 470
+      "durationFrames": 94,
+      "startFrame": 502
     },
     {
-      "narration": "Future archaeologists will unearth paper money instead of useful food supplies.",
+      "narration": "The White House mailroom flooded with millions of silver coins.",
       "expression": "shocked",
-      "prop": "law",
-      "on_screen": "PAPER TRASH",
-      "imagePrompt": "empty dark underground tunnel with damp brick walls and a single hanging lightbulb",
+      "prop": "cash",
+      "on_screen": "MAILROOM FLOOD",
+      "imagePrompt": "empty 1930s brick alleyway behind a large government post office",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 146,
-      "startFrame": 608
+      "durationFrames": 112,
+      "startFrame": 596
     },
     {
-      "narration": "Imagine digging up ancient cash when you really need actual lunch.",
-      "expression": "scheming",
-      "prop": "cash",
-      "on_screen": "HUNGRY ALIEN",
-      "imagePrompt": "empty excavation site pit in rich dark soil with exposed tree roots",
+      "narration": "Those humble dimes funded the vaccine that saved a generation.",
+      "expression": "smug",
+      "prop": "gold",
+      "on_screen": "VACCINE FUNDED",
+      "imagePrompt": "empty 1930s sterile laboratory room with empty glass specimen jars",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 119,
-      "startFrame": 754
+      "durationFrames": 117,
+      "startFrame": 708
     },
     {
-      "narration": "So what did 1930s builders hide for five thousand years?",
+      "narration": "Proving nineteen thirty-eight America still had zero dollars for banks.",
       "expression": "panicking",
       "prop": "bank",
-      "on_screen": "TIME CAPSULE",
-      "stamp": "LOOP AGAIN",
-      "imagePrompt": "empty 1930s exposition pavilion with grand white columns and an open plaza",
+      "on_screen": "ZERO DOLLARS",
+      "stamp": "BYPASS WALL STREET",
+      "imagePrompt": "empty 1930s city square at twilight with flickering streetlamps and no people",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 121,
-      "startFrame": 873
+      "durationFrames": 126,
+      "startFrame": 825
     }
   ],
   "fps": 30,
-  "totalFrames": 994
+  "totalFrames": 951
 }
