@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1937 Great Depression-era \"Good Neighbor Fleet\" cruise program allowed cash-strapped Americans to use foreign-stamped cruise ship tickets as an informal, unregulated currency to pay for groceries and rent in East Coast ports.",
-  "title": "Illegal Cruise Ticket Money #Shorts",
-  "title_best": "Illegal Cruise Ticket Money #Shorts",
-  "description": "Discover how cash-strapped Americans used foreign cruise ship tickets as secret illegal currency during the Great Depression. When traditional cash vanished, East Coast ports found a bizarre loophole on the high seas. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1934 introduction of slot machines in Nevada saved the state's economy by turning loose nickels into the primary tax base that funded public schools during the Great Depression.",
+  "title": "How 1 Illegal Nickel Saved Nevada #Shorts",
+  "title_best": "How 1 Illegal Nickel Saved Nevada #Shorts",
+  "description": "Discover how a desperate state legalized slot machines in 1934 to turn loose pocket change into a lifeline for public schools. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Nineteen thirty seven brought zero dollars for broke port workers.",
+      "narration": "Are zero dollars enough to fund an entire state's schools?",
       "expression": "broke",
-      "prop": "cash",
+      "prop": "bank",
       "on_screen": "ZERO DOLLARS",
-      "stamp": "ILLEGAL CURRENCY",
-      "imagePrompt": "empty 1930s shipping port dock with weathered wooden crates and a rusted crane against a foggy sky",
+      "stamp": "BROKE STATE",
+      "imagePrompt": "empty 1930s dusty desert highway at midday under a harsh burning sun",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 123,
+      "durationFrames": 107,
       "startFrame": 0
     },
     {
-      "narration": "Uncle Sam launched flashy ocean liners to South American ports.",
-      "expression": "smug",
-      "prop": "gold",
-      "on_screen": "GOOD NEIGHBOR",
-      "imagePrompt": "empty passenger ocean liner pier in 1930s New York harbor with foggy water and wooden bollards",
+      "narration": "Nevada was completely broke during the height of the depression.",
+      "expression": "panicking",
+      "prop": "cash",
+      "on_screen": "EMPTY VAULTS",
+      "imagePrompt": "empty 1930s bank interior with bare wooden teller counters and peeling wallpaper",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 127,
-      "startFrame": 123
+      "durationFrames": 105,
+      "startFrame": 107
     },
     {
-      "narration": "Fancy foreign-stamped cruise tickets became the ultimate hot black-market commodity.",
-      "expression": "scheming",
+      "narration": "Tax revenues vanished overnight leaving public schools with no operating cash.",
+      "expression": "shocked",
       "prop": "law",
-      "on_screen": "FOREIGN STAMP",
-      "imagePrompt": "interior of an empty 1930s harbor master office with dusty ledgers and a solitary wooden desk",
+      "on_screen": "NO FUNDS",
+      "imagePrompt": "empty 1930s schoolhouse exterior with a rusty bell tower and overgrown dirt yard",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
       "durationFrames": 141,
-      "startFrame": 250
+      "startFrame": 212
     },
     {
-      "narration": "Citizens traded colorful paper voyages instead of scarce paper greenbacks.",
-      "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "TICKET TRADE",
-      "imagePrompt": "empty 1930s city alleyway between brick warehouses with scattered trash and damp cobblestones",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 143,
-      "startFrame": 391
-    },
-    {
-      "narration": "Landlords eagerly accepted cabin passes for monthly apartment rent payments.",
-      "expression": "panicking",
-      "prop": "stock",
-      "on_screen": "RENT PAID",
-      "imagePrompt": "empty 1930s tenement hallway with peeling wallpaper, wooden stairs, and single pendant ceiling light",
-      "audioFile": "beat_4.mp3",
-      "imageFile": "scene_4.png",
-      "durationFrames": 140,
-      "startFrame": 534
-    },
-    {
-      "narration": "Grocers traded milk and flour for first class deck vouchers.",
+      "narration": "But the worst part was still coming for local families.",
       "expression": "scheming",
       "prop": "jar",
-      "on_screen": "GROCERY PASS",
-      "imagePrompt": "empty 1930s corner grocery store interior with bare wooden shelves and a closed sliding cash register",
+      "on_screen": "DESPERATE TIMES",
+      "imagePrompt": "empty 1930s barren desert landscape with cracked dry earth and a distant abandoned shack",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 100,
+      "startFrame": 353
+    },
+    {
+      "narration": "Lawmakers legalized slot machines in nineteen thirty four to raise revenue.",
+      "expression": "smug",
+      "prop": "cash",
+      "on_screen": "SLOTS LEGAL",
+      "imagePrompt": "empty 1930s dusty saloon interior with overturned wooden chairs and dusty floorboards",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 141,
+      "startFrame": 453
+    },
+    {
+      "narration": "Tiny nickel bets suddenly became the primary tax base everywhere.",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "LOOSE NICKELS",
+      "imagePrompt": "empty 1930s dusty general store interior with empty wooden shelves and cobwebs",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 119,
-      "startFrame": 674
+      "durationFrames": 120,
+      "startFrame": 594
     },
     {
-      "narration": "Federal agents hunted down every single floating unauthorized financial loophole.",
-      "expression": "panicking",
+      "narration": "Gambling coins paid teacher salaries and kept classroom doors wide open.",
+      "expression": "smug",
       "prop": "law",
-      "on_screen": "FED RAID",
-      "imagePrompt": "empty 1930s federal courthouse steps with massive stone columns and closed heavy oak doors",
+      "on_screen": "SCHOOLS SAVED",
+      "imagePrompt": "empty 1930s rural classroom interior with rows of empty wooden desks and a chalkboard",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 143,
-      "startFrame": 793
+      "durationFrames": 135,
+      "startFrame": 714
     },
     {
-      "narration": "Nineteen thirty seven left sailors trading voyages for breakfast food forever.",
-      "expression": "broke",
-      "prop": "cash",
-      "on_screen": "CRUISE CASH",
+      "narration": "Which begs the question are zero dollars enough for schools?",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "MORE NICKELS",
       "stamp": "LOOP AGAIN",
-      "imagePrompt": "empty 1930s maritime customs house room with rows of empty wooden writing desks and high barred windows",
+      "imagePrompt": "empty 1930s desert night sky with bright stars and a dark horizon line",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 141,
-      "startFrame": 936
+      "durationFrames": 108,
+      "startFrame": 849
     }
   ],
   "fps": 30,
-  "totalFrames": 1077
+  "totalFrames": 957
 }
