@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of Monopoly's \"Atlantic City\" property names accidentally drove real estate speculation in a bankrupt resort town during the depths of the Great Depression.",
-  "title": "How 1 Game Triggered Illegal Land Speculation #Shorts",
-  "title_best": "How 1 Game Triggered Illegal Land Speculation #Shorts",
-  "description": "Did a 1934 board game spark a real-world land rush during the Depression? Discover how Monopoly's Atlantic City board triggered actual real estate speculation. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1935 birth of the quintuplets in Canada generated millions of tourism dollars and sparked a localized cash boom during the worst of the Great Depression.",
+  "title": "5 Babies Saved Canada's Economy?! #Shorts",
+  "title_best": "5 Babies Saved Canada's Economy?! #Shorts",
+  "description": "How did five newborn babies in 1935 magically revive a dying Canadian town during the darkest days of the Great Depression? Five identical sisters sparked a massive tourism and cash frenzy that nobody saw coming. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "In 1934, broke Americans suddenly spent real cash buying fake boardwalks.",
+      "narration": "Could five tiny newborn babies actually save a dying economy?",
       "expression": "shocked",
       "prop": "cash",
-      "on_screen": "FAKE BOARDWALKS",
-      "stamp": "MONOPOLY CRAZE",
-      "imagePrompt": "empty 1930s boardwalk hotel avenue with overgrown grass and weathered wood",
+      "on_screen": "FIVE BABIES",
+      "stamp": "1935 CASH BOOM",
+      "imagePrompt": "empty 1930s rural Canadian roadside with a weathered wooden fence and mist",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 164,
+      "durationFrames": 119,
       "startFrame": 0
     },
     {
-      "narration": "Parker Brothers released Monopoly using actual Atlantic City street names nationwide.",
-      "expression": "smug",
-      "prop": "stock",
-      "on_screen": "ATLANTIC CITY",
-      "imagePrompt": "1930s empty wooden desk with printed paper blueprints and game boards scattered",
+      "narration": "In nineteen thirty five Canada faced total economic ruin everywhere.",
+      "expression": "broke",
+      "prop": "bank",
+      "on_screen": "TOTAL RUIN",
+      "imagePrompt": "empty 1930s dirt road in a small town with closed storefronts",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 151,
-      "startFrame": 164
+      "durationFrames": 132,
+      "startFrame": 119
     },
     {
-      "narration": "Desperate players assumed these cheap places were prime real estate investments.",
-      "expression": "scheming",
-      "prop": "bank",
-      "on_screen": "REAL ESTATE",
-      "imagePrompt": "1930s dark municipal building front door with foreclosure signs and locked chains",
+      "narration": "Then the famous Dionne quintuplets shocked the entire world overnight.",
+      "expression": "smug",
+      "prop": "gold",
+      "on_screen": "QUINTUPLETS BORN",
+      "imagePrompt": "empty 1930s hospital exterior with brick walls and closed windows",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 135,
-      "startFrame": 315
+      "durationFrames": 123,
+      "startFrame": 251
     },
     {
-      "narration": "But the worst part was still coming for frantic game players.",
-      "expression": "panicking",
-      "prop": "law",
-      "on_screen": "WORST PART",
-      "imagePrompt": "foggy 1930s empty street corner with dim streetlamps and brick storefronts",
+      "narration": "Desperate tourists flooded dirty little northern roads looking for miracles.",
+      "expression": "scheming",
+      "prop": "jar",
+      "on_screen": "TOURIST FLOOD",
+      "imagePrompt": "empty 1930s railway station platform with wooden benches and fog",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 108,
-      "startFrame": 450
+      "durationFrames": 128,
+      "startFrame": 374
     },
     {
-      "narration": "Broke investors rushed to buy actual property on Marvin Gardens sight unseen.",
-      "expression": "broke",
-      "prop": "jar",
-      "on_screen": "MARVIN GARDENS",
-      "imagePrompt": "1930s empty overgrown lot with broken wooden fence and distant ocean pier",
-      "audioFile": "beat_4.mp3",
-      "imageFile": "scene_4.png",
-      "durationFrames": 137,
-      "startFrame": 558
-    },
-    {
-      "narration": "Prices skyrocketed for dilapidated resort lots as buyers fought for ownership.",
-      "expression": "scheming",
-      "prop": "cash",
-      "on_screen": "PRICES SKYROCKET",
-      "imagePrompt": "1930s empty real estate office interior with wooden desks and empty chairs",
-      "audioFile": "beat_5.mp3",
-      "imageFile": "scene_5.png",
-      "durationFrames": 143,
-      "startFrame": 695
-    },
-    {
-      "narration": "They realized Marvin Gardens was misspelled and located in another town.",
-      "expression": "shocked",
-      "prop": "gold",
-      "on_screen": "WRONG TOWN",
-      "imagePrompt": "dusty 1930s empty courtroom with wooden judge bench and empty spectator pews",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 130,
-      "startFrame": 838
-    },
-    {
-      "narration": "Yet speculative manias kept spreading because in 1934, broke Americans...",
+      "narration": "But the worst part was still coming for local officials.",
       "expression": "panicking",
       "prop": "stock",
-      "on_screen": "LAND MANIA",
-      "stamp": "REAL LAND RUSH",
-      "imagePrompt": "1930s empty misty beach with abandoned wooden boardwalk and ocean waves",
+      "on_screen": "LOCAL CHAOS",
+      "imagePrompt": "empty 1930s forest path in Canada with tall pine trees and snow",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 101,
+      "startFrame": 502
+    },
+    {
+      "narration": "Souvenir stands made millions selling tiny spoons and fake photos.",
+      "expression": "smug",
+      "prop": "cash",
+      "on_screen": "MILLIONS MADE",
+      "imagePrompt": "empty 1930s rural market square with wooden display tables and dust",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 130,
+      "startFrame": 603
+    },
+    {
+      "narration": "Pockets filled with heavy coins while depression era misery faded.",
+      "expression": "shocked",
+      "prop": "bank",
+      "on_screen": "HEAVY COINS",
+      "imagePrompt": "empty 1930s village street with a single vintage gas pump and gravel",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 120,
+      "startFrame": 733
+    },
+    {
+      "narration": "So exactly how could five tiny newborn babies save an economy?",
+      "expression": "broke",
+      "prop": "gold",
+      "on_screen": "FIVE BABIES",
+      "stamp": "LOOP RESTART",
+      "imagePrompt": "empty 1930s highway stretching into the horizon under a cloudy sky",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 156,
-      "startFrame": 968
+      "durationFrames": 121,
+      "startFrame": 853
     }
   ],
   "fps": 30,
-  "totalFrames": 1124
+  "totalFrames": 974
 }
