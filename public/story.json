@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of slot machines in Nevada saved the state's economy by turning loose nickels into the primary tax base that funded public schools during the Great Depression.",
-  "title": "How 1 Illegal Nickel Saved Nevada #Shorts",
-  "title_best": "How 1 Illegal Nickel Saved Nevada #Shorts",
-  "description": "Discover how a desperate state legalized slot machines in 1934 to turn loose pocket change into a lifeline for public schools. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1934 introduction of Monopoly's \"Atlantic City\" property names accidentally drove real estate speculation in a bankrupt resort town during the depths of the Great Depression.",
+  "title": "How 1 Game Triggered Illegal Land Speculation #Shorts",
+  "title_best": "How 1 Game Triggered Illegal Land Speculation #Shorts",
+  "description": "Did a 1934 board game spark a real-world land rush during the Depression? Discover how Monopoly's Atlantic City board triggered actual real estate speculation. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Are zero dollars enough to fund an entire state's schools?",
-      "expression": "broke",
-      "prop": "bank",
-      "on_screen": "ZERO DOLLARS",
-      "stamp": "BROKE STATE",
-      "imagePrompt": "empty 1930s dusty desert highway at midday under a harsh burning sun",
+      "narration": "In 1934, broke Americans suddenly spent real cash buying fake boardwalks.",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "FAKE BOARDWALKS",
+      "stamp": "MONOPOLY CRAZE",
+      "imagePrompt": "empty 1930s boardwalk hotel avenue with overgrown grass and weathered wood",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 107,
+      "durationFrames": 164,
       "startFrame": 0
     },
     {
-      "narration": "Nevada was completely broke during the height of the depression.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "EMPTY VAULTS",
-      "imagePrompt": "empty 1930s bank interior with bare wooden teller counters and peeling wallpaper",
+      "narration": "Parker Brothers released Monopoly using actual Atlantic City street names nationwide.",
+      "expression": "smug",
+      "prop": "stock",
+      "on_screen": "ATLANTIC CITY",
+      "imagePrompt": "1930s empty wooden desk with printed paper blueprints and game boards scattered",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 105,
-      "startFrame": 107
+      "durationFrames": 151,
+      "startFrame": 164
     },
     {
-      "narration": "Tax revenues vanished overnight leaving public schools with no operating cash.",
-      "expression": "shocked",
-      "prop": "law",
-      "on_screen": "NO FUNDS",
-      "imagePrompt": "empty 1930s schoolhouse exterior with a rusty bell tower and overgrown dirt yard",
+      "narration": "Desperate players assumed these cheap places were prime real estate investments.",
+      "expression": "scheming",
+      "prop": "bank",
+      "on_screen": "REAL ESTATE",
+      "imagePrompt": "1930s dark municipal building front door with foreclosure signs and locked chains",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 141,
-      "startFrame": 212
+      "durationFrames": 135,
+      "startFrame": 315
     },
     {
-      "narration": "But the worst part was still coming for local families.",
-      "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "DESPERATE TIMES",
-      "imagePrompt": "empty 1930s barren desert landscape with cracked dry earth and a distant abandoned shack",
+      "narration": "But the worst part was still coming for frantic game players.",
+      "expression": "panicking",
+      "prop": "law",
+      "on_screen": "WORST PART",
+      "imagePrompt": "foggy 1930s empty street corner with dim streetlamps and brick storefronts",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 100,
-      "startFrame": 353
+      "durationFrames": 108,
+      "startFrame": 450
     },
     {
-      "narration": "Lawmakers legalized slot machines in nineteen thirty four to raise revenue.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "SLOTS LEGAL",
-      "imagePrompt": "empty 1930s dusty saloon interior with overturned wooden chairs and dusty floorboards",
-      "audioFile": "beat_4.mp3",
-      "imageFile": "scene_4.png",
-      "durationFrames": 141,
-      "startFrame": 453
-    },
-    {
-      "narration": "Tiny nickel bets suddenly became the primary tax base everywhere.",
+      "narration": "Broke investors rushed to buy actual property on Marvin Gardens sight unseen.",
       "expression": "broke",
       "prop": "jar",
-      "on_screen": "LOOSE NICKELS",
-      "imagePrompt": "empty 1930s dusty general store interior with empty wooden shelves and cobwebs",
+      "on_screen": "MARVIN GARDENS",
+      "imagePrompt": "1930s empty overgrown lot with broken wooden fence and distant ocean pier",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 137,
+      "startFrame": 558
+    },
+    {
+      "narration": "Prices skyrocketed for dilapidated resort lots as buyers fought for ownership.",
+      "expression": "scheming",
+      "prop": "cash",
+      "on_screen": "PRICES SKYROCKET",
+      "imagePrompt": "1930s empty real estate office interior with wooden desks and empty chairs",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 120,
-      "startFrame": 594
+      "durationFrames": 143,
+      "startFrame": 695
     },
     {
-      "narration": "Gambling coins paid teacher salaries and kept classroom doors wide open.",
-      "expression": "smug",
-      "prop": "law",
-      "on_screen": "SCHOOLS SAVED",
-      "imagePrompt": "empty 1930s rural classroom interior with rows of empty wooden desks and a chalkboard",
+      "narration": "They realized Marvin Gardens was misspelled and located in another town.",
+      "expression": "shocked",
+      "prop": "gold",
+      "on_screen": "WRONG TOWN",
+      "imagePrompt": "dusty 1930s empty courtroom with wooden judge bench and empty spectator pews",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 135,
-      "startFrame": 714
+      "durationFrames": 130,
+      "startFrame": 838
     },
     {
-      "narration": "Which begs the question are zero dollars enough for schools?",
+      "narration": "Yet speculative manias kept spreading because in 1934, broke Americans...",
       "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "MORE NICKELS",
-      "stamp": "LOOP AGAIN",
-      "imagePrompt": "empty 1930s desert night sky with bright stars and a dark horizon line",
+      "prop": "stock",
+      "on_screen": "LAND MANIA",
+      "stamp": "REAL LAND RUSH",
+      "imagePrompt": "1930s empty misty beach with abandoned wooden boardwalk and ocean waves",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 108,
-      "startFrame": 849
+      "durationFrames": 156,
+      "startFrame": 968
     }
   ],
   "fps": 30,
-  "totalFrames": 957
+  "totalFrames": 1124
 }
