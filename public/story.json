@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1935 launch of the board game *Monopoly* turned Parker Brothers into a publishing powerhouse by offering players a simulated fantasy of immense wealth during the darkest depths of the Great Depression.",
-  "title": "Who Made Millions in 1935? #Shorts",
-  "title_best": "Who Made Millions in 1935? #Shorts",
-  "description": "Ever wonder how a board game made everyone feel rich during the Great Depression? Discover how Parker Brothers turned paper money into a massive empire. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1932 U.S. federal tax on checks inadvertently forced millions of cash-strapped Americans to create a massive illegal underground barter system using personal handwritten promissory notes.",
+  "title": "Why Uncle Sam Taxed Your Own Money! #Shorts",
+  "title_best": "Why Uncle Sam Taxed Your Own Money! #Shorts",
+  "description": "In 1932, a desperate government slapped a tax on every single bank check written. This single blunder forced everyday citizens to invent a wild underground economy of secret notes. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Zero dollars left when the economy crashed in thirty-two!",
-      "expression": "broke",
+      "narration": "Did you know writing a check used to be a crime?",
+      "expression": "shocked",
       "prop": "bank",
-      "on_screen": "ZERO DOLLARS",
-      "stamp": "BROKE IN 1932",
-      "imagePrompt": "empty 1930s city street at dusk with closed store shutters",
+      "on_screen": "TWO CENT TAX",
+      "stamp": "OUTLAWED CHECKS",
+      "imagePrompt": "empty 1930s marble bank lobby with dusty teller counters and abandoned ledgers",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 110,
+      "durationFrames": 86,
       "startFrame": 0
     },
     {
-      "narration": "Desperate citizens needed a dream of escaping total poverty immediately.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "PURE DESPAIR",
-      "imagePrompt": "empty dusty 1930s apartment living room with bare wooden floors",
-      "audioFile": "beat_1.mp3",
-      "imageFile": "scene_1.png",
-      "durationFrames": 131,
-      "startFrame": 110
-    },
-    {
-      "narration": "Then Parker Brothers dropped a colorful paper money printing miracle!",
+      "narration": "Washington needed cash so they taxed every single bank check.",
       "expression": "scheming",
       "prop": "law",
-      "on_screen": "1935 LAUNCH",
-      "imagePrompt": "empty 1930s printing warehouse floor with scattered wood crates",
+      "on_screen": "FEDERAL TAX",
+      "imagePrompt": "empty 1930s government office room with rows of wooden desks and green lamps",
+      "audioFile": "beat_1.mp3",
+      "imageFile": "scene_1.png",
+      "durationFrames": 116,
+      "startFrame": 86
+    },
+    {
+      "narration": "People panicked because literally nobody had any spare coins left.",
+      "expression": "panicking",
+      "prop": "cash",
+      "on_screen": "EMPTY POCKETS",
+      "imagePrompt": "empty 1930s alleyway between brick tenements with scattered trash and blown dust",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 121,
-      "startFrame": 241
+      "durationFrames": 119,
+      "startFrame": 202
     },
     {
-      "narration": "But the worst part was still coming for struggling players.",
-      "expression": "shocked",
-      "prop": "stock",
-      "on_screen": "HIGH STAKES",
-      "imagePrompt": "empty 1930s factory floor with tall frosted glass factory windows",
+      "narration": "Citizens completely abandoned traditional banks to dodge the ruthless fees.",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "NO DEPOSITS",
+      "imagePrompt": "empty 1930s grocery store interior with bare wooden shelves and cobwebs",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 102,
-      "startFrame": 362
+      "durationFrames": 134,
+      "startFrame": 321
     },
     {
-      "narration": "Roll the dice and stack up fake stacks of cash!",
-      "expression": "smug",
-      "prop": "jar",
-      "on_screen": "FAKE RICHES",
-      "imagePrompt": "empty 1930s abandoned office room with a single wooden desk",
+      "narration": "But the worst part was still coming for the economy.",
+      "expression": "panicking",
+      "prop": "stock",
+      "on_screen": "SYSTEM COLLAPSE",
+      "imagePrompt": "empty 1930s industrial factory floor with massive idle gears and dim shadows",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 102,
-      "startFrame": 464
+      "durationFrames": 93,
+      "startFrame": 455
     },
     {
-      "narration": "Millions bought the illusion of owning entire boardwalk hotel empires.",
+      "narration": "They started scribbling shady IOUs on scraps of old paper.",
       "expression": "scheming",
-      "prop": "bank",
-      "on_screen": "BOARDWALK DREAMS",
-      "imagePrompt": "empty 1930s boardwalk pier at sunrise with old wooden railings",
+      "prop": "gold",
+      "on_screen": "SECRET NOTES",
+      "imagePrompt": "empty 1930s back room with a simple wooden table and an unlit candle",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 126,
-      "startFrame": 566
+      "durationFrames": 120,
+      "startFrame": 548
     },
     {
-      "narration": "That clever cardboard hustle transformed a tiny firm into giants.",
+      "narration": "This massive underground barter network completely replaced the official currency.",
       "expression": "smug",
-      "prop": "cash",
-      "on_screen": "HUGE EMPIRE",
-      "imagePrompt": "empty 1930s corporate boardroom with heavy oak furniture",
+      "prop": "law",
+      "on_screen": "SHADOW MONEY",
+      "imagePrompt": "empty 1930s railroad station platform at night under a single flickering overhead light",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 125,
-      "startFrame": 692
+      "durationFrames": 136,
+      "startFrame": 668
     },
     {
-      "narration": "Zero dollars left when the economy crashed in thirty-two!",
-      "expression": "broke",
+      "narration": "So tell me, why writing a check used to be a crime?",
+      "expression": "shocked",
       "prop": "bank",
-      "on_screen": "LOOP AGAIN",
-      "stamp": "START OVER",
-      "imagePrompt": "empty 1930s city street at dusk with closed store shutters",
+      "on_screen": "LOOP FOREVER",
+      "stamp": "TAX TRAP",
+      "imagePrompt": "empty 1930s city street at dawn with long shadows stretching across cobblestone pavement",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 110,
-      "startFrame": 817
+      "durationFrames": 103,
+      "startFrame": 804
     }
   ],
   "fps": 30,
-  "totalFrames": 927
+  "totalFrames": 907
 }
