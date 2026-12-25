@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1932 U.S. federal tax on checks inadvertently forced millions of cash-strapped Americans to create a massive illegal underground barter system using personal handwritten promissory notes.",
-  "title": "Why Uncle Sam Taxed Your Own Money! #Shorts",
-  "title_best": "Why Uncle Sam Taxed Your Own Money! #Shorts",
-  "description": "In 1932, a desperate government slapped a tax on every single bank check written. This single blunder forced everyday citizens to invent a wild underground economy of secret notes. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1934 introduction of America's first federal minimum wage for prison labor unexpectedly triggered a nationwide strike by inmates demanding cash paychecks.",
+  "title": "When Prisoners Demanded A Minimum Wage #Shorts",
+  "title_best": "When Prisoners Demanded A Minimum Wage #Shorts",
+  "description": "In 1934, America introduced a federal minimum wage for prison labor, sparking an unexpected inmate revolution. Prisoners across the country put down their tools and demanded real cash paychecks. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did you know writing a check used to be a crime?",
+      "narration": "Did 1934 inmates actually get a federal minimum wage?",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "TWO CENT TAX",
-      "stamp": "OUTLAWED CHECKS",
-      "imagePrompt": "empty 1930s marble bank lobby with dusty teller counters and abandoned ledgers",
+      "prop": "law",
+      "on_screen": "1934 WAGE",
+      "stamp": "FIRST TIME",
+      "imagePrompt": "empty 1930s prison yard with high brick walls under a gray sky",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 86,
+      "durationFrames": 117,
       "startFrame": 0
     },
     {
-      "narration": "Washington needed cash so they taxed every single bank check.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "FEDERAL TAX",
-      "imagePrompt": "empty 1930s government office room with rows of wooden desks and green lamps",
+      "narration": "Uncle Sam finally ordered fair pay for behind bars.",
+      "expression": "smug",
+      "prop": "cash",
+      "on_screen": "FAIR PAY",
+      "imagePrompt": "empty 1930s industrial workshop interior with dormant machinery",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 116,
-      "startFrame": 86
+      "durationFrames": 110,
+      "startFrame": 117
     },
     {
-      "narration": "People panicked because literally nobody had any spare coins left.",
+      "narration": "Inmates instantly dropped their tools and walked right out.",
       "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "EMPTY POCKETS",
-      "imagePrompt": "empty 1930s alleyway between brick tenements with scattered trash and blown dust",
+      "prop": "bank",
+      "on_screen": "STRIKE",
+      "imagePrompt": "empty 1930s jail corridor with heavy iron doors and long shadows",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 119,
-      "startFrame": 202
+      "durationFrames": 105,
+      "startFrame": 227
     },
     {
-      "narration": "Citizens completely abandoned traditional banks to dodge the ruthless fees.",
-      "expression": "broke",
-      "prop": "jar",
-      "on_screen": "NO DEPOSITS",
-      "imagePrompt": "empty 1930s grocery store interior with bare wooden shelves and cobwebs",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 134,
-      "startFrame": 321
-    },
-    {
-      "narration": "But the worst part was still coming for the economy.",
-      "expression": "panicking",
-      "prop": "stock",
-      "on_screen": "SYSTEM COLLAPSE",
-      "imagePrompt": "empty 1930s industrial factory floor with massive idle gears and dim shadows",
-      "audioFile": "beat_4.mp3",
-      "imageFile": "scene_4.png",
-      "durationFrames": 93,
-      "startFrame": 455
-    },
-    {
-      "narration": "They started scribbling shady IOUs on scraps of old paper.",
+      "narration": "They wanted hard dollar bills instead of prison credit.",
       "expression": "scheming",
       "prop": "gold",
-      "on_screen": "SECRET NOTES",
-      "imagePrompt": "empty 1930s back room with a simple wooden table and an unlit candle",
+      "on_screen": "CASH ONLY",
+      "imagePrompt": "empty 1930s warden office with an antique wooden desk and empty chair",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 99,
+      "startFrame": 332
+    },
+    {
+      "narration": "But the worst part was still coming for wardens.",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "CRISIS",
+      "imagePrompt": "empty 1930s government accounting room with rows of empty wooden stools",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 92,
+      "startFrame": 431
+    },
+    {
+      "narration": "Prisons suddenly went entirely broke trying to pay wages.",
+      "expression": "panicking",
+      "prop": "law",
+      "on_screen": "BROKE",
+      "imagePrompt": "empty 1930s prison cafeteria with rows of overturned metal tables",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 120,
-      "startFrame": 548
+      "durationFrames": 110,
+      "startFrame": 523
     },
     {
-      "narration": "This massive underground barter network completely replaced the official currency.",
+      "narration": "Guards watched convicts negotiate salaries like corporate big bosses.",
       "expression": "smug",
-      "prop": "law",
-      "on_screen": "SHADOW MONEY",
-      "imagePrompt": "empty 1930s railroad station platform at night under a single flickering overhead light",
+      "prop": "cash",
+      "on_screen": "BOSSES",
+      "imagePrompt": "empty 1930s executive conference room with dusty leather armchairs",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 136,
-      "startFrame": 668
+      "durationFrames": 130,
+      "startFrame": 633
     },
     {
-      "narration": "So tell me, why writing a check used to be a crime?",
+      "narration": "So did 1934 inmates actually get a federal minimum wage?",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "LOOP FOREVER",
-      "stamp": "TAX TRAP",
-      "imagePrompt": "empty 1930s city street at dawn with long shadows stretching across cobblestone pavement",
+      "on_screen": "PAID",
+      "stamp": "RESTART",
+      "imagePrompt": "empty 1930s iron prison gate swinging wide open to a desolate road",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 103,
-      "startFrame": 804
+      "durationFrames": 123,
+      "startFrame": 763
     }
   ],
   "fps": 30,
-  "totalFrames": 907
+  "totalFrames": 886
 }
