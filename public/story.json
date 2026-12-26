@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of America's first federal minimum wage for prison labor unexpectedly triggered a nationwide strike by inmates demanding cash paychecks.",
-  "title": "When Prisoners Demanded A Minimum Wage #Shorts",
-  "title_best": "When Prisoners Demanded A Minimum Wage #Shorts",
-  "description": "In 1934, America introduced a federal minimum wage for prison labor, sparking an unexpected inmate revolution. Prisoners across the country put down their tools and demanded real cash paychecks. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1934 introduction of the United States' first tax on retail chain stores caused a nationwide coupon-clipping craze that temporarily replaced cash as the primary medium of exchange for grocery shoppers.",
+  "title": "The 1934 Coupon Money Craze #Shorts",
+  "title_best": "The 1934 Coupon Money Craze #Shorts",
+  "description": "Discover how a bizarre 1934 retail chain store tax turned paper coupons into America's favorite grocery currency. Desperate shoppers swapped little slips of paper instead of cash during the height of the Great Depression. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did 1934 inmates actually get a federal minimum wage?",
+      "narration": "1934 tax laws suddenly targeted massive retail chain grocery stores.",
       "expression": "shocked",
       "prop": "law",
-      "on_screen": "1934 WAGE",
-      "stamp": "FIRST TIME",
-      "imagePrompt": "empty 1930s prison yard with high brick walls under a gray sky",
+      "on_screen": "1934 TAX",
+      "stamp": "CHAIN STORE TAX",
+      "imagePrompt": "empty 1930s urban grocery store exterior with brick facade and closed wooden doors",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 117,
+      "durationFrames": 159,
       "startFrame": 0
     },
     {
-      "narration": "Uncle Sam finally ordered fair pay for behind bars.",
-      "expression": "smug",
+      "narration": "Prices soared overnight as giant corporate stores panicked and rebelled.",
+      "expression": "panicking",
       "prop": "cash",
-      "on_screen": "FAIR PAY",
-      "imagePrompt": "empty 1930s industrial workshop interior with dormant machinery",
+      "on_screen": "PRICES UP",
+      "imagePrompt": "interior of an abandoned 1930s dry goods store with empty wooden shelves and dusty floor",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 110,
-      "startFrame": 117
+      "durationFrames": 127,
+      "startFrame": 159
     },
     {
-      "narration": "Inmates instantly dropped their tools and walked right out.",
-      "expression": "panicking",
+      "narration": "Desperate shoppers completely ran out of standard United States currency.",
+      "expression": "broke",
       "prop": "bank",
-      "on_screen": "STRIKE",
-      "imagePrompt": "empty 1930s jail corridor with heavy iron doors and long shadows",
+      "on_screen": "ZERO CASH",
+      "imagePrompt": "empty 1930s bank interior with vacant teller windows and polished marble counters",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 105,
-      "startFrame": 227
+      "durationFrames": 129,
+      "startFrame": 286
     },
     {
-      "narration": "They wanted hard dollar bills instead of prison credit.",
+      "narration": "But the worst part was still coming for everyday families.",
       "expression": "scheming",
-      "prop": "gold",
-      "on_screen": "CASH ONLY",
-      "imagePrompt": "empty 1930s warden office with an antique wooden desk and empty chair",
+      "prop": "jar",
+      "on_screen": "NO MONEY",
+      "imagePrompt": "dusty 1930s kitchen table with an empty glass jar and peeling vintage wallpaper",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 99,
-      "startFrame": 332
+      "durationFrames": 105,
+      "startFrame": 415
     },
     {
-      "narration": "But the worst part was still coming for wardens.",
-      "expression": "broke",
-      "prop": "jar",
-      "on_screen": "CRISIS",
-      "imagePrompt": "empty 1930s government accounting room with rows of empty wooden stools",
+      "narration": "Clever citizens started trading paper grocery coupons instead of actual coins.",
+      "expression": "smug",
+      "prop": "stock",
+      "on_screen": "PAPER SWAP",
+      "imagePrompt": "empty 1930s printing shop floor with heavy iron typesetting machinery and scattered paper scraps",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 92,
-      "startFrame": 431
+      "durationFrames": 146,
+      "startFrame": 520
     },
     {
-      "narration": "Prisons suddenly went entirely broke trying to pay wages.",
-      "expression": "panicking",
-      "prop": "law",
-      "on_screen": "BROKE",
-      "imagePrompt": "empty 1930s prison cafeteria with rows of overturned metal tables",
+      "narration": "Stores happily accepted discount clippings for bread, milk, and eggs.",
+      "expression": "scheming",
+      "prop": "cash",
+      "on_screen": "FOOD TRDE",
+      "imagePrompt": "empty 1930s mercantile loading dock with wooden crates and a rusted iron scale",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 110,
-      "startFrame": 523
+      "durationFrames": 142,
+      "startFrame": 666
     },
     {
-      "narration": "Guards watched convicts negotiate salaries like corporate big bosses.",
+      "narration": "Paper coupons briefly became the most trusted currency in America.",
       "expression": "smug",
-      "prop": "cash",
-      "on_screen": "BOSSES",
-      "imagePrompt": "empty 1930s executive conference room with dusty leather armchairs",
+      "prop": "law",
+      "on_screen": "NEW COIN",
+      "imagePrompt": "empty 1930s street alley with cobblestone pavement and rusted metal trash cans",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 130,
-      "startFrame": 633
+      "durationFrames": 125,
+      "startFrame": 808
     },
     {
-      "narration": "So did 1934 inmates actually get a federal minimum wage?",
+      "narration": "Why did 1934 tax laws suddenly target massive retail chain grocery stores?",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "PAID",
-      "stamp": "RESTART",
-      "imagePrompt": "empty 1930s iron prison gate swinging wide open to a desolate road",
+      "prop": "jar",
+      "on_screen": "LOOP AGAIN",
+      "stamp": "TAX SURPRISE",
+      "imagePrompt": "empty 1930s municipal tax office with closed oak doors and a vintage brass doorknob",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 123,
-      "startFrame": 763
+      "durationFrames": 161,
+      "startFrame": 933
     }
   ],
   "fps": 30,
-  "totalFrames": 886
+  "totalFrames": 1094
 }
