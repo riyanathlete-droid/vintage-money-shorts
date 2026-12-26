@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of the United States' first tax on retail chain stores caused a nationwide coupon-clipping craze that temporarily replaced cash as the primary medium of exchange for grocery shoppers.",
-  "title": "The 1934 Coupon Money Craze #Shorts",
-  "title_best": "The 1934 Coupon Money Craze #Shorts",
-  "description": "Discover how a bizarre 1934 retail chain store tax turned paper coupons into America's favorite grocery currency. Desperate shoppers swapped little slips of paper instead of cash during the height of the Great Depression. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1932 U.S. federal 2-cent tax on bank checks forced desperate Americans to abandon checking accounts entirely and conduct everyday commerce using millions of heavy, rolling bags of loose pennies.",
+  "title": "Why 1932 Americans Stopped Using Banks #Shorts",
+  "title_best": "Why 1932 Americans Stopped Using Banks #Shorts",
+  "description": "In 1932, a tiny federal tax on bank checks triggered a massive financial rebellion. Desperate citizens ditched checking accounts and hauled heavy bags of loose copper coins everywhere they went. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,95 @@
   ],
   "beats": [
     {
-      "narration": "1934 tax laws suddenly targeted massive retail chain grocery stores.",
+      "narration": "Did two cents completely destroy American banking habits forever?",
       "expression": "shocked",
-      "prop": "law",
-      "on_screen": "1934 TAX",
-      "stamp": "CHAIN STORE TAX",
-      "imagePrompt": "empty 1930s urban grocery store exterior with brick facade and closed wooden doors",
+      "prop": "bank",
+      "on_screen": "2 CENT TAX",
+      "stamp": "MIND BLOWN",
+      "imagePrompt": "empty 1930s marble bank lobby with closed teller windows and dusty floors",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 159,
+      "durationFrames": 123,
       "startFrame": 0
     },
     {
-      "narration": "Prices soared overnight as giant corporate stores panicked and rebelled.",
+      "narration": "Congress slapped a brand new tax on every bank check.",
       "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "PRICES UP",
-      "imagePrompt": "interior of an abandoned 1930s dry goods store with empty wooden shelves and dusty floor",
+      "prop": "law",
+      "on_screen": "FEDERAL TAX",
+      "imagePrompt": "empty 1930s congressional chamber with rows of wooden desks and dim lighting",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 127,
-      "startFrame": 159
+      "durationFrames": 107,
+      "startFrame": 123
     },
     {
-      "narration": "Desperate shoppers completely ran out of standard United States currency.",
+      "narration": "Citizens panicked and emptied their accounts to avoid the fee.",
       "expression": "broke",
-      "prop": "bank",
-      "on_screen": "ZERO CASH",
-      "imagePrompt": "empty 1930s bank interior with vacant teller windows and polished marble counters",
+      "prop": "cash",
+      "on_screen": "ZERO BALANCE",
+      "imagePrompt": "empty 1930s vault interior with open steel doors and dusty shelves",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 129,
-      "startFrame": 286
+      "durationFrames": 111,
+      "startFrame": 230
     },
     {
-      "narration": "But the worst part was still coming for everyday families.",
+      "narration": "But the worst part was still coming for everyone.",
       "expression": "scheming",
       "prop": "jar",
-      "on_screen": "NO MONEY",
-      "imagePrompt": "dusty 1930s kitchen table with an empty glass jar and peeling vintage wallpaper",
+      "on_screen": "WORST PART",
+      "imagePrompt": "empty 1930s city alleyway at twilight with scattered trash and cobblestones",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 105,
-      "startFrame": 415
+      "durationFrames": 90,
+      "startFrame": 341
     },
     {
-      "narration": "Clever citizens started trading paper grocery coupons instead of actual coins.",
-      "expression": "smug",
-      "prop": "stock",
-      "on_screen": "PAPER SWAP",
-      "imagePrompt": "empty 1930s printing shop floor with heavy iron typesetting machinery and scattered paper scraps",
+      "narration": "Without checks, paying for groceries required a ridiculous amount of metal.",
+      "expression": "panicking",
+      "prop": "gold",
+      "on_screen": "HEAVY BAGS",
+      "imagePrompt": "empty 1930s grocery store interior with empty wooden shelves and counters",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 146,
-      "startFrame": 520
+      "durationFrames": 135,
+      "startFrame": 431
     },
     {
-      "narration": "Stores happily accepted discount clippings for bread, milk, and eggs.",
-      "expression": "scheming",
+      "narration": "Wagons rolled down streets completely packed with bags of loose pennies.",
+      "expression": "shocked",
       "prop": "cash",
-      "on_screen": "FOOD TRDE",
-      "imagePrompt": "empty 1930s mercantile loading dock with wooden crates and a rusted iron scale",
+      "on_screen": "MILLIONS OF COINS",
+      "imagePrompt": "empty 1930s cobblestone street with brick storefronts and misty fog",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 142,
-      "startFrame": 666
+      "durationFrames": 127,
+      "startFrame": 566
     },
     {
-      "narration": "Paper coupons briefly became the most trusted currency in America.",
-      "expression": "smug",
+      "narration": "Merchants refused checks and demanded heavy copper coins for everything.",
+      "expression": "broke",
       "prop": "law",
-      "on_screen": "NEW COIN",
-      "imagePrompt": "empty 1930s street alley with cobblestone pavement and rusted metal trash cans",
+      "on_screen": "COINS ONLY",
+      "imagePrompt": "empty 1930s market square with wooden stalls and closed awnings",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 125,
-      "startFrame": 808
+      "durationFrames": 124,
+      "startFrame": 693
     },
     {
-      "narration": "Why did 1934 tax laws suddenly target massive retail chain grocery stores?",
+      "narration": "So did two cents really cause the penny coin revolution?",
       "expression": "shocked",
-      "prop": "jar",
-      "on_screen": "LOOP AGAIN",
-      "stamp": "TAX SURPRISE",
-      "imagePrompt": "empty 1930s municipal tax office with closed oak doors and a vintage brass doorknob",
+      "prop": "bank",
+      "on_screen": "TWO CENTS",
+      "stamp": "WATCH AGAIN",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 161,
-      "startFrame": 933
+      "durationFrames": 106,
+      "startFrame": 817
     }
   ],
   "fps": 30,
-  "totalFrames": 1094
+  "totalFrames": 923
 }
