@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1932 U.S. federal tax on checks inadvertently caused a nationwide coin shortage as millions of citizens withdrew their entire bank balances in cash to avoid paying the levy.",
-  "title": "When a 2-Cent Tax Broke America's Banks! #Shorts",
-  "title_best": "When a 2-Cent Tax Broke America's Banks! #Shorts",
-  "description": "Ever wonder how a tiny tax on bank checks triggered a massive nationwide coin shortage? In 1932, millions of panicked citizens emptied their accounts just to dodge a two-cent fee. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1934 introduction of the first federal income tax on slot machine payouts inadvertently created an underground economy where criminal syndicates minted their own brass tokens to bypass federal currency laws in Midwestern speakeasies.",
+  "title": "1934's Illegal Brass Money #Shorts",
+  "title_best": "1934's Illegal Brass Money #Shorts",
+  "description": "How did a 1934 federal slot machine tax accidentally spark a criminal empire built entirely on custom brass tokens? Uncle Sam wanted their cut of the payout, so Midwestern syndicates fought back by minting their own underground currency. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,95 @@
   ],
   "beats": [
     {
-      "narration": "What if a tiny two cent tax destroyed entire banks?",
+      "narration": "Nineteen thirty four brought a massive federal tax on slot machines.",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "2 CENT TAX",
-      "stamp": "MINT CRASH",
-      "imagePrompt": "empty 1930s marble bank lobby with scattered deposit slips on the floor",
+      "prop": "law",
+      "on_screen": "1934 TAX",
+      "stamp": "NEW FEDERAL TAX",
+      "imagePrompt": "empty 1930s courtroom with heavy oak benches and dusty sunlight streaming through tall windows",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 105,
+      "durationFrames": 128,
       "startFrame": 0
     },
     {
-      "narration": "Washington placed a levy on every single paper check issued.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "NEW LEVY",
-      "imagePrompt": "empty 1930s federal office room with stacked wooden desks and rolling swivel chairs",
+      "narration": "Uncle Sam wanted a direct cut of every single cash payout.",
+      "expression": "panicking",
+      "prop": "cash",
+      "on_screen": "CASH CUT",
+      "imagePrompt": "empty 1930s dark wooden counting table with an abandoned ledger and leather inkwell",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
       "durationFrames": 113,
-      "startFrame": 105
+      "startFrame": 128
     },
     {
-      "narration": "Citizens panicked and refused to pay the government extra fees.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "PANIRED MASSES",
-      "imagePrompt": "empty 1930s city sidewalk outside a brick storefront with blowing autumn leaves",
+      "narration": "Mob bosses hated losing profits to the heavy hands of government.",
+      "expression": "scheming",
+      "prop": "jar",
+      "on_screen": "MOB REVOLT",
+      "imagePrompt": "empty brick alleyway behind a 1930s tavern with scattered wooden crates and discarded bottles",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 117,
-      "startFrame": 218
+      "durationFrames": 120,
+      "startFrame": 241
     },
     {
-      "narration": "Millions rushed to empty their bank accounts into physical pockets.",
-      "expression": "broke",
+      "narration": "But the worst part was still coming for the federal agents.",
+      "expression": "smug",
       "prop": "gold",
-      "on_screen": "ACCOUNT ZERO",
-      "imagePrompt": "empty 1930s bank vault interior with heavy steel open doors and empty shelves",
+      "on_screen": "SECRET TOKENS",
+      "imagePrompt": "dimly lit 1930s basement storeroom with empty wooden shelving and stone walls",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 116,
-      "startFrame": 335
+      "durationFrames": 102,
+      "startFrame": 361
     },
     {
-      "narration": "But the worst part was still coming for local merchants.",
-      "expression": "shocked",
-      "prop": "jar",
-      "on_screen": "NO COINS",
-      "imagePrompt": "empty 1930s dark alleyway with cobblestone ground and a flickering street lamp",
+      "narration": "Criminal syndicates started minting their very own shiny brass underground tokens.",
+      "expression": "scheming",
+      "prop": "cash",
+      "on_screen": "BRASS COINS",
+      "imagePrompt": "empty industrial factory floor from the 1930s with massive iron gear machinery and rusted pipes",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 100,
-      "startFrame": 451
+      "durationFrames": 141,
+      "startFrame": 463
     },
     {
-      "narration": "Vaults ran completely dry of actual coins and paper bills.",
-      "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "VAULTS DRY",
-      "imagePrompt": "empty 1930s basement storage room with wooden crates and dusty concrete floor",
+      "narration": "Players used these fake coins instead of real government taxed currency.",
+      "expression": "smug",
+      "prop": "jar",
+      "on_screen": "FAKE CASH",
+      "imagePrompt": "abandoned 1930s speakeasy interior with overturned wooden chairs and a dusty wooden bar counter",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 123,
-      "startFrame": 551
+      "durationFrames": 126,
+      "startFrame": 604
     },
     {
-      "narration": "Stores could not make change for ordinary everyday grocery purchases.",
-      "expression": "broke",
-      "prop": "cash",
-      "on_screen": "ZERO CHANGE",
-      "imagePrompt": "empty 1930s grocery store interior with dusty wooden shelves and a wooden counter",
+      "narration": "Federal laws completely failed against this brilliant homemade metallic workaround system.",
+      "expression": "panicking",
+      "prop": "law",
+      "on_screen": "LOOPHOLE",
+      "imagePrompt": "empty 1930s municipal office hallway with peeling wallpaper and flickering overhead ceiling lights",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 127,
-      "startFrame": 674
+      "durationFrames": 148,
+      "startFrame": 730
     },
     {
-      "narration": "So what if another tiny two cent tax destroyed banks?",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "LOOP AGAIN",
-      "stamp": "TAX TRAP",
-      "imagePrompt": "empty 1930s urban street crossing at night under a cloudy sky",
+      "narration": "Nineteen thirty four proved taxes could never stop clever underground crime networks.",
+      "expression": "shocked",
+      "prop": "gold",
+      "on_screen": "1934 TAX",
+      "stamp": "MINTED BRASS TOKENS",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 107,
-      "startFrame": 801
+      "durationFrames": 151,
+      "startFrame": 878
     }
   ],
   "fps": 30,
-  "totalFrames": 908
+  "totalFrames": 1029
 }
