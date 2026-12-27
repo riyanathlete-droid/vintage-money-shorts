@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of the first federal income tax on slot machine payouts inadvertently created an underground economy where criminal syndicates minted their own brass tokens to bypass federal currency laws in Midwestern speakeasies.",
-  "title": "1934's Illegal Brass Money #Shorts",
-  "title_best": "1934's Illegal Brass Money #Shorts",
-  "description": "How did a 1934 federal slot machine tax accidentally spark a criminal empire built entirely on custom brass tokens? Uncle Sam wanted their cut of the payout, so Midwestern syndicates fought back by minting their own underground currency. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1934 introduction of the first U.S. silver commemorative half-dollars for regional celebrations inadvertently turned state fairs into speculative black-market currency exchanges.",
+  "title": "34 State Fair Coins Became Illegal Black Market Bucks! #Shorts",
+  "title_best": "34 State Fair Coins Became Illegal Black Market Bucks! #Shorts",
+  "description": "Ever wonder how 1934 commemorative half-dollars turned ordinary state fairs into rogue currency trading dens? When the US mint released regional silver coins, speculators bypassed banks to trade them like stocks. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,95 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Nineteen thirty four brought a massive federal tax on slot machines.",
+      "narration": "1934 brought shiny silver half dollars to celebrate local state fairs!",
       "expression": "shocked",
-      "prop": "law",
-      "on_screen": "1934 TAX",
-      "stamp": "NEW FEDERAL TAX",
-      "imagePrompt": "empty 1930s courtroom with heavy oak benches and dusty sunlight streaming through tall windows",
+      "prop": "cash",
+      "on_screen": "1934 COINS",
+      "stamp": "MINT ERROR",
+      "imagePrompt": "empty 1930s fairgrounds entrance with wooden ticket booth and dusty gravel path",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 128,
+      "durationFrames": 154,
       "startFrame": 0
     },
     {
-      "narration": "Uncle Sam wanted a direct cut of every single cash payout.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "CASH CUT",
-      "imagePrompt": "empty 1930s dark wooden counting table with an abandoned ledger and leather inkwell",
+      "narration": "Collectors went wild buying every single limited edition piece they found.",
+      "expression": "scheming",
+      "prop": "jar",
+      "on_screen": "SOLD OUT",
+      "imagePrompt": "empty 1930s agricultural exhibition hall with dusty wooden display tables",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 113,
-      "startFrame": 128
+      "durationFrames": 128,
+      "startFrame": 154
     },
     {
-      "narration": "Mob bosses hated losing profits to the heavy hands of government.",
-      "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "MOB REVOLT",
-      "imagePrompt": "empty brick alleyway behind a 1930s tavern with scattered wooden crates and discarded bottles",
+      "narration": "Suddenly regular cash was totally abandoned for these heavy silver chunks.",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "NO CASH",
+      "imagePrompt": "empty 1930s country store interior with wooden shelves and old counter scales",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 120,
-      "startFrame": 241
+      "durationFrames": 133,
+      "startFrame": 282
     },
     {
-      "narration": "But the worst part was still coming for the federal agents.",
+      "narration": "Ticket booths transformed into secret underground currency trading black markets.",
       "expression": "smug",
-      "prop": "gold",
-      "on_screen": "SECRET TOKENS",
-      "imagePrompt": "dimly lit 1930s basement storeroom with empty wooden shelving and stone walls",
+      "prop": "law",
+      "on_screen": "BLACK MARKET",
+      "imagePrompt": "empty 1930s midway alleyway with closed ticket booths and canvas tents",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 102,
-      "startFrame": 361
+      "durationFrames": 138,
+      "startFrame": 415
     },
     {
-      "narration": "Criminal syndicates started minting their very own shiny brass underground tokens.",
-      "expression": "scheming",
-      "prop": "cash",
-      "on_screen": "BRASS COINS",
-      "imagePrompt": "empty industrial factory floor from the 1930s with massive iron gear machinery and rusted pipes",
+      "narration": "Prices skyrocketed hourly while desperate buyers traded livestock for shiny metal.",
+      "expression": "broke",
+      "prop": "gold",
+      "on_screen": "PRICE SPIKE",
+      "imagePrompt": "empty 1930s livestock auction barn with wooden fences and straw on dirt",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 141,
-      "startFrame": 463
+      "durationFrames": 151,
+      "startFrame": 553
     },
     {
-      "narration": "Players used these fake coins instead of real government taxed currency.",
-      "expression": "smug",
-      "prop": "jar",
-      "on_screen": "FAKE CASH",
-      "imagePrompt": "abandoned 1930s speakeasy interior with overturned wooden chairs and a dusty wooden bar counter",
+      "narration": "Federal agents rushed in to halt the crazy unregulated afternoon trading frenzy.",
+      "expression": "shocked",
+      "prop": "bank",
+      "on_screen": "FED RAID",
+      "imagePrompt": "empty 1930s rural sheriff office interior with wooden desk and iron bars",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 126,
-      "startFrame": 604
+      "durationFrames": 141,
+      "startFrame": 704
     },
     {
-      "narration": "Federal laws completely failed against this brilliant homemade metallic workaround system.",
-      "expression": "panicking",
+      "narration": "Fairgrounds across the nation were officially banned from selling commemorative silver coins.",
+      "expression": "scheming",
       "prop": "law",
-      "on_screen": "LOOPHOLE",
-      "imagePrompt": "empty 1930s municipal office hallway with peeling wallpaper and flickering overhead ceiling lights",
+      "on_screen": "BANNED",
+      "imagePrompt": "empty 1930s courthouse steps with stone pillars and closed wooden doors",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
       "durationFrames": 148,
-      "startFrame": 730
+      "startFrame": 845
     },
     {
-      "narration": "Nineteen thirty four proved taxes could never stop clever underground crime networks.",
-      "expression": "shocked",
-      "prop": "gold",
-      "on_screen": "1934 TAX",
-      "stamp": "MINTED BRASS TOKENS",
+      "narration": "That is how 1934 brought shiny silver half dollars to state fairs!",
+      "expression": "panicking",
+      "prop": "cash",
+      "on_screen": "LOOP START",
+      "stamp": "CONFISCATED",
+      "imagePrompt": "empty 1930s fairground midway at night with unlit ferris wheel silhouette",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 151,
-      "startFrame": 878
+      "durationFrames": 145,
+      "startFrame": 993
     }
   ],
   "fps": 30,
-  "totalFrames": 1029
+  "totalFrames": 1138
 }
