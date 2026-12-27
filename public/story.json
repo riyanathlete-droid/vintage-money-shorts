@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1932 U.S. federal 2-cent tax on bank checks forced desperate Americans to abandon checking accounts entirely and conduct everyday commerce using millions of heavy, rolling bags of loose pennies.",
-  "title": "Why 1932 Americans Stopped Using Banks #Shorts",
-  "title_best": "Why 1932 Americans Stopped Using Banks #Shorts",
-  "description": "In 1932, a tiny federal tax on bank checks triggered a massive financial rebellion. Desperate citizens ditched checking accounts and hauled heavy bags of loose copper coins everywhere they went. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1932 U.S. federal tax on checks inadvertently caused a nationwide coin shortage as millions of citizens withdrew their entire bank balances in cash to avoid paying the levy.",
+  "title": "When a 2-Cent Tax Broke America's Banks! #Shorts",
+  "title_best": "When a 2-Cent Tax Broke America's Banks! #Shorts",
+  "description": "Ever wonder how a tiny tax on bank checks triggered a massive nationwide coin shortage? In 1932, millions of panicked citizens emptied their accounts just to dodge a two-cent fee. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,95 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did two cents completely destroy American banking habits forever?",
+      "narration": "What if a tiny two cent tax destroyed entire banks?",
       "expression": "shocked",
       "prop": "bank",
       "on_screen": "2 CENT TAX",
-      "stamp": "MIND BLOWN",
-      "imagePrompt": "empty 1930s marble bank lobby with closed teller windows and dusty floors",
+      "stamp": "MINT CRASH",
+      "imagePrompt": "empty 1930s marble bank lobby with scattered deposit slips on the floor",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 123,
+      "durationFrames": 105,
       "startFrame": 0
     },
     {
-      "narration": "Congress slapped a brand new tax on every bank check.",
-      "expression": "panicking",
+      "narration": "Washington placed a levy on every single paper check issued.",
+      "expression": "scheming",
       "prop": "law",
-      "on_screen": "FEDERAL TAX",
-      "imagePrompt": "empty 1930s congressional chamber with rows of wooden desks and dim lighting",
+      "on_screen": "NEW LEVY",
+      "imagePrompt": "empty 1930s federal office room with stacked wooden desks and rolling swivel chairs",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 107,
-      "startFrame": 123
+      "durationFrames": 113,
+      "startFrame": 105
     },
     {
-      "narration": "Citizens panicked and emptied their accounts to avoid the fee.",
-      "expression": "broke",
+      "narration": "Citizens panicked and refused to pay the government extra fees.",
+      "expression": "panicking",
       "prop": "cash",
-      "on_screen": "ZERO BALANCE",
-      "imagePrompt": "empty 1930s vault interior with open steel doors and dusty shelves",
+      "on_screen": "PANIRED MASSES",
+      "imagePrompt": "empty 1930s city sidewalk outside a brick storefront with blowing autumn leaves",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 111,
-      "startFrame": 230
+      "durationFrames": 117,
+      "startFrame": 218
     },
     {
-      "narration": "But the worst part was still coming for everyone.",
-      "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "WORST PART",
-      "imagePrompt": "empty 1930s city alleyway at twilight with scattered trash and cobblestones",
+      "narration": "Millions rushed to empty their bank accounts into physical pockets.",
+      "expression": "broke",
+      "prop": "gold",
+      "on_screen": "ACCOUNT ZERO",
+      "imagePrompt": "empty 1930s bank vault interior with heavy steel open doors and empty shelves",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 90,
-      "startFrame": 341
+      "durationFrames": 116,
+      "startFrame": 335
     },
     {
-      "narration": "Without checks, paying for groceries required a ridiculous amount of metal.",
-      "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "HEAVY BAGS",
-      "imagePrompt": "empty 1930s grocery store interior with empty wooden shelves and counters",
+      "narration": "But the worst part was still coming for local merchants.",
+      "expression": "shocked",
+      "prop": "jar",
+      "on_screen": "NO COINS",
+      "imagePrompt": "empty 1930s dark alleyway with cobblestone ground and a flickering street lamp",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 135,
-      "startFrame": 431
+      "durationFrames": 100,
+      "startFrame": 451
     },
     {
-      "narration": "Wagons rolled down streets completely packed with bags of loose pennies.",
-      "expression": "shocked",
-      "prop": "cash",
-      "on_screen": "MILLIONS OF COINS",
-      "imagePrompt": "empty 1930s cobblestone street with brick storefronts and misty fog",
+      "narration": "Vaults ran completely dry of actual coins and paper bills.",
+      "expression": "panicking",
+      "prop": "bank",
+      "on_screen": "VAULTS DRY",
+      "imagePrompt": "empty 1930s basement storage room with wooden crates and dusty concrete floor",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 127,
-      "startFrame": 566
+      "durationFrames": 123,
+      "startFrame": 551
     },
     {
-      "narration": "Merchants refused checks and demanded heavy copper coins for everything.",
+      "narration": "Stores could not make change for ordinary everyday grocery purchases.",
       "expression": "broke",
-      "prop": "law",
-      "on_screen": "COINS ONLY",
-      "imagePrompt": "empty 1930s market square with wooden stalls and closed awnings",
+      "prop": "cash",
+      "on_screen": "ZERO CHANGE",
+      "imagePrompt": "empty 1930s grocery store interior with dusty wooden shelves and a wooden counter",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 124,
-      "startFrame": 693
+      "durationFrames": 127,
+      "startFrame": 674
     },
     {
-      "narration": "So did two cents really cause the penny coin revolution?",
-      "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "TWO CENTS",
-      "stamp": "WATCH AGAIN",
+      "narration": "So what if another tiny two cent tax destroyed banks?",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "LOOP AGAIN",
+      "stamp": "TAX TRAP",
+      "imagePrompt": "empty 1930s urban street crossing at night under a cloudy sky",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 106,
-      "startFrame": 817
+      "durationFrames": 107,
+      "startFrame": 801
     }
   ],
   "fps": 30,
-  "totalFrames": 923
+  "totalFrames": 908
 }
