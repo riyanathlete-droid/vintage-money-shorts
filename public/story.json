@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1935 introduction of cigarette rationing in hobos' jungle camps created a shadow economy where loose tobacco served as the most stable currency in America.",
-  "title": "The Illegal 1935 Tobacco Currency Secret!",
-  "title_best": "The Illegal 1935 Tobacco Currency Secret!",
-  "description": "Discover how 1935 hobo camps turned loose tobacco into America's most trusted currency during the Great Depression. When official money collapsed, these underground jungle economies relied on crafty rationing. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1935 Federal Theater Project production of the play Triple-A Plowed Under used real live-streamed stock market tickers on stage to show audiences the daily value of agricultural commodities during the Great Depression.",
+  "title": "When 1930s Plays Used Real Stock Tickers! #Shorts",
+  "title_best": "When 1930s Plays Used Real Stock Tickers! #Shorts",
+  "description": "Ever seen a Broadway play stream live stock tickers to show crashing farm prices? Discover how a 1935 production brought Wall Street right onto the stage during the darkest days of the Great Depression. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "What if loose tobacco ruled the entire American economy?",
+      "narration": "What if 1930s theater actually broadcasted live stock market tickers?",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "1935 CRISIS",
-      "stamp": "WAIT WHAT?",
-      "imagePrompt": "empty dusty railroad tracks stretching into the horizon during the daytime with tumbleweeds",
+      "prop": "stock",
+      "on_screen": "LIVE TICKER",
+      "stamp": "WILD 1930S",
+      "imagePrompt": "empty 1930s stock exchange trading floor with a dark wooden ticket machine and abandoned chairs",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 105,
+      "durationFrames": 135,
       "startFrame": 0
     },
     {
-      "narration": "In nineteen thirty five, hobo jungle camps ran low.",
-      "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "EMPTY PACKS",
-      "imagePrompt": "empty abandoned campfire site in a wooded ravine with scattered ash and tin cans",
+      "narration": "Farm prices crashed hard while hungry crowds demanded real economic answers.",
+      "expression": "broke",
+      "prop": "cash",
+      "on_screen": "CRASHED",
+      "imagePrompt": "empty dusty 1930s agricultural warehouse with scattered crates and peeling paint on the brick walls",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 119,
-      "startFrame": 105
+      "durationFrames": 145,
+      "startFrame": 135
     },
     {
-      "narration": "To survive, camps started strictly rationing every single cigarette.",
+      "narration": "Federal playwrights built a shocking stage trick to expose the truth.",
       "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "STRICT RATIONS",
-      "imagePrompt": "empty rusted metal bucket sitting on a decaying wooden crate in an overgrown forest clearing",
+      "prop": "law",
+      "on_screen": "SECRET STAGE",
+      "imagePrompt": "empty 1930s theater stage viewed from the dark orchestra pit with worn wooden floorboards",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 128,
-      "startFrame": 224
+      "durationFrames": 126,
+      "startFrame": 280
     },
     {
-      "narration": "But the worst part was still coming for everyone.",
-      "expression": "broke",
-      "prop": "stock",
-      "on_screen": "VALUE CRASH",
-      "imagePrompt": "empty wooden warehouse interior with cracked concrete floor and shafts of dusty sunlight",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 90,
-      "startFrame": 352
-    },
-    {
-      "narration": "Loose tobacco flakes quickly became a trusted shadow currency.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "NEW MONEY",
-      "imagePrompt": "empty rural dirt road winding past a dilapidated wooden barn under a heavy gray sky",
-      "audioFile": "beat_4.mp3",
-      "imageFile": "scene_4.png",
-      "durationFrames": 120,
-      "startFrame": 442
-    },
-    {
-      "narration": "People traded pinches of tobacco for beans and socks.",
-      "expression": "scheming",
-      "prop": "gold",
-      "on_screen": "TRADE FLAKES",
-      "imagePrompt": "empty railroad siding with rusted iron rails and overgrown weeds under a pale sunset",
-      "audioFile": "beat_5.mp3",
-      "imageFile": "scene_5.png",
-      "durationFrames": 108,
-      "startFrame": 562
-    },
-    {
-      "narration": "Paper dollars failed, but tobacco wealth kept growing strong.",
+      "narration": "Real telegraph wires fed live commodity data straight into the auditorium.",
       "expression": "smug",
       "prop": "bank",
-      "on_screen": "STABLE CURRENCY",
-      "imagePrompt": "empty vintage freight car interior with splintered wooden walls and dust motes in the air",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 119,
-      "startFrame": 670
+      "on_screen": "LIVE FEED",
+      "imagePrompt": "empty 1930s telegraph office interior with a silent brass telegraph key on a wooden desk",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 138,
+      "startFrame": 406
     },
     {
-      "narration": "That is why loose tobacco ruled the entire economy.",
+      "narration": "But the worst part was still coming for struggling daily investors.",
+      "expression": "panicking",
+      "prop": "gold",
+      "on_screen": "FALLING PRICES",
+      "imagePrompt": "empty 1930s financial district alleyway with blowing dust and closed storefront shutters",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 115,
+      "startFrame": 544
+    },
+    {
+      "narration": "Audiences gasped watching grain values plummet right before their very eyes.",
       "expression": "shocked",
+      "prop": "stock",
+      "on_screen": "GRAIN PLUNGE",
+      "imagePrompt": "empty 1930s grain silo interior with dusty wooden beams and shafts of morning light",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 138,
+      "startFrame": 659
+    },
+    {
+      "narration": "The curtain dropped on real-time capitalism playing out on theatrical boards.",
+      "expression": "broke",
       "prop": "cash",
-      "on_screen": "TOBACCO GOLD",
-      "stamp": "LOOP AGAIN",
-      "imagePrompt": "empty gravel freight yard at twilight with dark silhouette shadows of idle train cars",
+      "on_screen": "FINAL ACT",
+      "imagePrompt": "empty 1930s backstage dressing room with a bare lightbulb hanging from a frayed cord",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 134,
+      "startFrame": 797
+    },
+    {
+      "narration": "Who knew 1930s theater would broadcast live stock market tickers?",
+      "expression": "smug",
+      "prop": "stock",
+      "on_screen": "WALL STREET",
+      "stamp": "LOOP NOW",
+      "imagePrompt": "empty 1930s urban street corner with a vintage cast iron mailbox and no pedestrians",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 105,
-      "startFrame": 789
+      "durationFrames": 131,
+      "startFrame": 931
     }
   ],
   "fps": 30,
-  "totalFrames": 894
+  "totalFrames": 1062
 }
