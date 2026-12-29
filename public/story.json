@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of the first U.S. federal tax on marijuana, via the Marihuana Tax Act, created an unexpected underground paper-scrip economy among hemp farmers who used unprocessed crop receipts as cash.",
-  "title": "1934's Banned Weed Tax Created Illegal Paper Cash #Shorts",
-  "title_best": "1934's Banned Weed Tax Created Illegal Paper Cash #Shorts",
-  "description": "Did you know a 1934 federal tax on cannabis accidentally launched a secret paper currency? Hemp farmers bypassed the ban by turning raw crop receipts into illegal cash. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1935 nationwide craze for playing the board game *Monopoly* triggered an unprecedented global shortage of hotel green houses and wooden toy dice during the depths of the Great Depression.",
+  "title": "35 Million Roll Dice!",
+  "title_best": "35 Million Roll Dice!",
+  "description": "Did you know a 1935 board game craze completely wiped out global supplies of toy wood? When America fell in love with a real estate game, factories couldn't build houses fast enough. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,95 @@
   ],
   "beats": [
     {
-      "narration": "Did one 1934 tax instantly criminalize America's favorite cash crop?",
+      "narration": "Thirty five million green houses vanished in nineteen thirty five!",
       "expression": "shocked",
-      "prop": "law",
-      "on_screen": "1934 TAX",
-      "stamp": "SECRET CURRENCY",
-      "imagePrompt": "empty 1930s government office interior with a heavy oak desk and falling tax forms",
+      "prop": "bank",
+      "on_screen": "35,000,000 HOUSES",
+      "stamp": "TOTAL MADNESS",
+      "imagePrompt": "empty 1930s toy factory interior with abandoned assembly lines and scattered wooden blocks",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 150,
+      "durationFrames": 123,
       "startFrame": 0
     },
     {
-      "narration": "Uncle Sam slapped a brutal federal levy on all hemp farmers.",
-      "expression": "panicking",
+      "narration": "Broke Americans suddenly obsessed over buying fake property instead of food.",
+      "expression": "broke",
       "prop": "gold",
-      "on_screen": "HEMP BAN",
-      "imagePrompt": "empty 1930s agricultural field under a heavy grey sky with rusted antique farm machinery",
+      "on_screen": "ZERO CASH",
+      "imagePrompt": "empty 1930s living room with a bare wooden table and a drafty window",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 118,
-      "startFrame": 150
+      "durationFrames": 135,
+      "startFrame": 123
     },
     {
-      "narration": "Desperate growers suddenly found themselves entirely out of usable paper money.",
-      "expression": "broke",
-      "prop": "cash",
-      "on_screen": "ZERO CASH",
-      "imagePrompt": "empty 1930s rural barn interior with shafts of dusty sunlight hitting wooden floorboards",
+      "narration": "Every single town across the nation demanded wooden toy dice.",
+      "expression": "scheming",
+      "prop": "jar",
+      "on_screen": "DICE CRAZE",
+      "imagePrompt": "empty 1930s department store aisle with barren wooden shelves and no customers",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 135,
-      "startFrame": 268
+      "durationFrames": 118,
+      "startFrame": 258
     },
     {
-      "narration": "So they printed raw crop receipts to spend in local stores.",
-      "expression": "scheming",
+      "narration": "But the worst part was still coming for toy factories.",
+      "expression": "panicking",
       "prop": "stock",
-      "on_screen": "CROP SLIPS",
-      "imagePrompt": "empty 1930s general store interior with wooden shelves and flour sacks on the floor",
+      "on_screen": "SUPPLY CRASH",
+      "imagePrompt": "empty 1930s warehouse interior stacked with empty wooden shipping crates under dusty light",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 112,
-      "startFrame": 403
+      "durationFrames": 101,
+      "startFrame": 376
     },
     {
-      "narration": "But the worst part was still coming for the federal treasury.",
+      "narration": "Sawmills stopped cutting lumber to carve tiny plastic and wooden hotels.",
       "expression": "smug",
-      "prop": "jar",
-      "on_screen": "BLACK MARKET",
-      "imagePrompt": "empty 1930s dark alleyway between brick buildings with cobblestone pavement and scattered hay",
+      "prop": "law",
+      "on_screen": "LUMBER SHORTAGE",
+      "imagePrompt": "empty 1930s industrial lumberyard with piles of sawdust and no workers",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 101,
-      "startFrame": 515
+      "durationFrames": 134,
+      "startFrame": 477
     },
     {
-      "narration": "Soon whole towns traded unprocessed plant slips instead of actual dollars.",
-      "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "PLANT MONEY",
-      "imagePrompt": "empty 1930s small town main street with wooden storefronts and blowing tumbleweeds",
+      "narration": "Global toy suppliers ran completely out of green paint overnight.",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "NO GREEN PAINT",
+      "imagePrompt": "empty 1930s paint factory floor with spilled buckets and peeling brick walls",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 141,
-      "startFrame": 616
+      "durationFrames": 124,
+      "startFrame": 611
     },
     {
-      "narration": "Federal agents chased phantom notes hiding inside every rural grocery store.",
-      "expression": "shocked",
-      "prop": "law",
-      "on_screen": "FED AGENTS",
-      "imagePrompt": "empty 1930s railway platform at dawn with wooden benches and steam rising from the tracks",
+      "narration": "Families began carving homemade pieces out of broken furniture pieces.",
+      "expression": "broke",
+      "prop": "bank",
+      "on_screen": "HOMEMADE TOYS",
+      "imagePrompt": "empty 1930s carpentry workshop with a lonely workbench and scattered wood shavings",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 141,
-      "startFrame": 757
+      "durationFrames": 129,
+      "startFrame": 735
     },
     {
-      "narration": "Did one 1934 tax instantly criminalize America's favorite cash crop?",
-      "expression": "scheming",
-      "prop": "cash",
-      "on_screen": "LOOP START",
-      "stamp": "SECRET CURRENCY",
-      "imagePrompt": "empty 1930s telegraph office interior with an abandoned wooden desk and rotary telephone",
+      "narration": "That is how thirty five million green houses triggered total panic.",
+      "expression": "panicking",
+      "prop": "gold",
+      "on_screen": "AGAIN",
+      "stamp": "LOOP IT",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 150,
-      "startFrame": 898
+      "durationFrames": 122,
+      "startFrame": 864
     }
   ],
   "fps": 30,
-  "totalFrames": 1048
+  "totalFrames": 986
 }
