@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1932 Revenue Act's two-cent tax on bank checks accidentally triggered a nationwide stamp-collecting craze because citizens used unused postage stamps as a makeshift currency to avoid the levy.",
-  "title": "The Secret 1932 Stamp Currency Scheme #Shorts",
-  "title_best": "The Secret 1932 Stamp Currency Scheme #Shorts",
-  "description": "Ever traded a postage stamp for a loaf of bread? In 1932, a tiny two-cent tax on bank checks forced desperate Americans to turn unused mail stamps into an underground makeshift currency. Discover how a federal levy launched a bizarre nationwide stamp-trading craze. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1937 introduction of the pocket-sized cardboard parking meter token accidentally created a widespread, unregulated municipal currency that cities used to pay their own public workers during severe cash droughts.",
+  "title": "When Cities Paid Workers With Parking Tokens #Shorts",
+  "title_best": "When Cities Paid Workers With Parking Tokens #Shorts",
+  "description": "Ever get paid in parking meter cardboard? During the 1937 cash drought, broke cities accidentally turned parking tokens into a rogue municipal currency for public workers. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did a two cent check tax break the entire economy?",
+      "narration": "What if parking tokens were your actual hard paycheck?",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "2 CENT TAX",
-      "stamp": "STAMP CURRENCY",
-      "imagePrompt": "empty 1930s bank interior with a closed counter and scattered paperwork on the floor",
+      "on_screen": "ZERO CASH",
+      "stamp": "MUNICIPAL FRAUD",
+      "imagePrompt": "empty 1930s municipal office interior with dusty desks and blank ledgers",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 102,
+      "durationFrames": 98,
       "startFrame": 0
     },
     {
-      "narration": "Uncle Sam added a fee every time you withdrew money.",
-      "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "BANK FEE",
-      "imagePrompt": "empty 1930s street with a brick building and a faded financial district sign",
+      "narration": "In nineteen thirty-seven, cities completely ran out of real dollars.",
+      "expression": "broke",
+      "prop": "cash",
+      "on_screen": "1937 DROUGHT",
+      "imagePrompt": "empty 1930s city street with blown trash and closed storefronts",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 102,
-      "startFrame": 102
+      "durationFrames": 130,
+      "startFrame": 98
     },
     {
-      "narration": "Furious citizens refused to pay the government a single penny.",
+      "narration": "So mayors printed millions of tiny cardboard parking meter tokens.",
       "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "NO TAX",
-      "imagePrompt": "empty 1930s grocery store interior with dusty wooden shelves and barrels",
+      "prop": "gold",
+      "on_screen": "CARDBOARD COIN",
+      "imagePrompt": "empty 1930s printing press workshop with heavy iron machinery and dust",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 112,
-      "startFrame": 204
+      "durationFrames": 128,
+      "startFrame": 228
+    },
+    {
+      "narration": "Public workers were suddenly forced to accept them as wages.",
+      "expression": "panicking",
+      "prop": "jar",
+      "on_screen": "FAKE PAY",
+      "imagePrompt": "empty 1930s alleyway behind a municipal building with rusted trash cans",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 110,
+      "startFrame": 356
     },
     {
       "narration": "But the worst part was still coming for local merchants.",
-      "expression": "broke",
+      "expression": "scheming",
       "prop": "law",
-      "on_screen": "MERCHANTS",
-      "imagePrompt": "empty 1930s alleyway with weathered brick walls and old wooden crates",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 100,
-      "startFrame": 316
-    },
-    {
-      "narration": "People ripped unused postage stamps off their desks for trade.",
-      "expression": "smug",
-      "prop": "stock",
-      "on_screen": "MAIL STAMPS",
-      "imagePrompt": "empty 1930s post office lobby with deserted service windows and wooden writing desks",
+      "on_screen": "ROGUE CURRENCY",
+      "imagePrompt": "empty 1930s grocery store interior with bare wooden shelves and cobwebs",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 114,
-      "startFrame": 416
+      "durationFrames": 100,
+      "startFrame": 466
     },
     {
-      "narration": "Glued postal stamps officially became the newest illegal paper currency.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "NEW MONEY",
-      "imagePrompt": "empty 1930s printing shop interior with an old iron printing press and scattered paper",
+      "narration": "Grocers started accepting the cardboard circles for actual food items.",
+      "expression": "smug",
+      "prop": "stock",
+      "on_screen": "SUBSTITUTE CASH",
+      "imagePrompt": "empty 1930s marketplace stall with wooden crates and old weighing scales",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
       "durationFrames": 127,
-      "startFrame": 530
+      "startFrame": 566
     },
     {
-      "narration": "Post offices completely ran out of glue while trading peaked.",
-      "expression": "shocked",
+      "narration": "A completely unregulated shadow money system took over entire towns.",
+      "expression": "panicking",
       "prop": "bank",
-      "on_screen": "NO GLUE",
-      "imagePrompt": "empty 1930s warehouse interior with towering stacks of wooden crates and dusty floors",
+      "on_screen": "WILD WEST",
+      "imagePrompt": "empty 1930s town square with a lone lamppost and overcast sky",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 115,
-      "startFrame": 657
+      "durationFrames": 138,
+      "startFrame": 693
     },
     {
-      "narration": "So did a two cent check tax break the entire economy?",
-      "expression": "smug",
-      "prop": "gold",
-      "on_screen": "LOOP START",
-      "stamp": "POSTAGE FIX",
-      "imagePrompt": "empty 1930s city square at sunrise with cobblestone streets and antique lampposts",
+      "narration": "Would you take your weekly salary in cheap parking cardboard?",
+      "expression": "shocked",
+      "prop": "cash",
+      "on_screen": "PAPER MONEY",
+      "stamp": "LOOP AGAIN",
+      "imagePrompt": "empty 1930s municipal treasury vault with heavy steel open doors",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 108,
-      "startFrame": 772
+      "durationFrames": 101,
+      "startFrame": 831
     }
   ],
   "fps": 30,
-  "totalFrames": 880
+  "totalFrames": 932
 }
