@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1937 introduction of the pocket-sized cardboard parking meter token accidentally created a widespread, unregulated municipal currency that cities used to pay their own public workers during severe cash droughts.",
-  "title": "When Cities Paid Workers With Parking Tokens #Shorts",
-  "title_best": "When Cities Paid Workers With Parking Tokens #Shorts",
-  "description": "Ever get paid in parking meter cardboard? During the 1937 cash drought, broke cities accidentally turned parking tokens into a rogue municipal currency for public workers. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1934 introduction of the first U.S. federal tax on marijuana, via the Marihuana Tax Act, created an unexpected underground paper-scrip economy among hemp farmers who used unprocessed crop receipts as cash.",
+  "title": "1934's Banned Weed Tax Created Illegal Paper Cash #Shorts",
+  "title_best": "1934's Banned Weed Tax Created Illegal Paper Cash #Shorts",
+  "description": "Did you know a 1934 federal tax on cannabis accidentally launched a secret paper currency? Hemp farmers bypassed the ban by turning raw crop receipts into illegal cash. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "What if parking tokens were your actual hard paycheck?",
+      "narration": "Did one 1934 tax instantly criminalize America's favorite cash crop?",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "ZERO CASH",
-      "stamp": "MUNICIPAL FRAUD",
-      "imagePrompt": "empty 1930s municipal office interior with dusty desks and blank ledgers",
+      "prop": "law",
+      "on_screen": "1934 TAX",
+      "stamp": "SECRET CURRENCY",
+      "imagePrompt": "empty 1930s government office interior with a heavy oak desk and falling tax forms",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 98,
+      "durationFrames": 150,
       "startFrame": 0
     },
     {
-      "narration": "In nineteen thirty-seven, cities completely ran out of real dollars.",
-      "expression": "broke",
-      "prop": "cash",
-      "on_screen": "1937 DROUGHT",
-      "imagePrompt": "empty 1930s city street with blown trash and closed storefronts",
+      "narration": "Uncle Sam slapped a brutal federal levy on all hemp farmers.",
+      "expression": "panicking",
+      "prop": "gold",
+      "on_screen": "HEMP BAN",
+      "imagePrompt": "empty 1930s agricultural field under a heavy grey sky with rusted antique farm machinery",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 130,
-      "startFrame": 98
+      "durationFrames": 118,
+      "startFrame": 150
     },
     {
-      "narration": "So mayors printed millions of tiny cardboard parking meter tokens.",
-      "expression": "scheming",
-      "prop": "gold",
-      "on_screen": "CARDBOARD COIN",
-      "imagePrompt": "empty 1930s printing press workshop with heavy iron machinery and dust",
+      "narration": "Desperate growers suddenly found themselves entirely out of usable paper money.",
+      "expression": "broke",
+      "prop": "cash",
+      "on_screen": "ZERO CASH",
+      "imagePrompt": "empty 1930s rural barn interior with shafts of dusty sunlight hitting wooden floorboards",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 128,
-      "startFrame": 228
+      "durationFrames": 135,
+      "startFrame": 268
     },
     {
-      "narration": "Public workers were suddenly forced to accept them as wages.",
-      "expression": "panicking",
-      "prop": "jar",
-      "on_screen": "FAKE PAY",
-      "imagePrompt": "empty 1930s alleyway behind a municipal building with rusted trash cans",
+      "narration": "So they printed raw crop receipts to spend in local stores.",
+      "expression": "scheming",
+      "prop": "stock",
+      "on_screen": "CROP SLIPS",
+      "imagePrompt": "empty 1930s general store interior with wooden shelves and flour sacks on the floor",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 110,
-      "startFrame": 356
+      "durationFrames": 112,
+      "startFrame": 403
     },
     {
-      "narration": "But the worst part was still coming for local merchants.",
-      "expression": "scheming",
-      "prop": "law",
-      "on_screen": "ROGUE CURRENCY",
-      "imagePrompt": "empty 1930s grocery store interior with bare wooden shelves and cobwebs",
+      "narration": "But the worst part was still coming for the federal treasury.",
+      "expression": "smug",
+      "prop": "jar",
+      "on_screen": "BLACK MARKET",
+      "imagePrompt": "empty 1930s dark alleyway between brick buildings with cobblestone pavement and scattered hay",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 100,
-      "startFrame": 466
+      "durationFrames": 101,
+      "startFrame": 515
     },
     {
-      "narration": "Grocers started accepting the cardboard circles for actual food items.",
-      "expression": "smug",
-      "prop": "stock",
-      "on_screen": "SUBSTITUTE CASH",
-      "imagePrompt": "empty 1930s marketplace stall with wooden crates and old weighing scales",
-      "audioFile": "beat_5.mp3",
-      "imageFile": "scene_5.png",
-      "durationFrames": 127,
-      "startFrame": 566
-    },
-    {
-      "narration": "A completely unregulated shadow money system took over entire towns.",
+      "narration": "Soon whole towns traded unprocessed plant slips instead of actual dollars.",
       "expression": "panicking",
       "prop": "bank",
-      "on_screen": "WILD WEST",
-      "imagePrompt": "empty 1930s town square with a lone lamppost and overcast sky",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 138,
-      "startFrame": 693
+      "on_screen": "PLANT MONEY",
+      "imagePrompt": "empty 1930s small town main street with wooden storefronts and blowing tumbleweeds",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 141,
+      "startFrame": 616
     },
     {
-      "narration": "Would you take your weekly salary in cheap parking cardboard?",
+      "narration": "Federal agents chased phantom notes hiding inside every rural grocery store.",
       "expression": "shocked",
+      "prop": "law",
+      "on_screen": "FED AGENTS",
+      "imagePrompt": "empty 1930s railway platform at dawn with wooden benches and steam rising from the tracks",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 141,
+      "startFrame": 757
+    },
+    {
+      "narration": "Did one 1934 tax instantly criminalize America's favorite cash crop?",
+      "expression": "scheming",
       "prop": "cash",
-      "on_screen": "PAPER MONEY",
-      "stamp": "LOOP AGAIN",
-      "imagePrompt": "empty 1930s municipal treasury vault with heavy steel open doors",
+      "on_screen": "LOOP START",
+      "stamp": "SECRET CURRENCY",
+      "imagePrompt": "empty 1930s telegraph office interior with an abandoned wooden desk and rotary telephone",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 101,
-      "startFrame": 831
+      "durationFrames": 150,
+      "startFrame": 898
     }
   ],
   "fps": 30,
-  "totalFrames": 932
+  "totalFrames": 1048
 }
