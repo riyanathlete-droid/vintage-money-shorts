@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of the first U.S. federal tax on bowling alley lanes inadvertently forced working-class leagues to substitute loose buttons and coat check stubs for cash during league championship games.",
-  "title": "349% Tax on Bowling?! #Shorts",
-  "title_best": "349% Tax on Bowling?! #Shorts",
-  "description": "Did the government really tax bowling alleys so hard that players had to use coat checks as cash? In 1934, Uncle Sam's new lane tax threw working-class leagues into total financial chaos during the championship finals. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1932 U.S. federal tax on bank checks inadvertently triggered a massive black-market currency boom where small-town merchants began issuing custom leather tokens instead of paper bills to stay afloat.",
+  "title": "When 1930s Stores Banned Cash! #Shorts",
+  "title_best": "When 1930s Stores Banned Cash! #Shorts",
+  "description": "Discover how a steep 1932 bank tax forced clever merchants to invent an underground leather currency. When Uncle Sam taxed every check, small towns ditched paper money for cowhide tokens. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "1934 Uncle Sam slapped a heavy tax on every bowling lane!",
+      "narration": "Two cents extra just to write a simple banking check?",
       "expression": "shocked",
-      "prop": "law",
-      "on_screen": "1934 TAX",
-      "stamp": "NEW FEDERAL TAX",
-      "imagePrompt": "empty 1930s government office interior with a wooden desk and an inkwell",
+      "prop": "bank",
+      "on_screen": "2 CENT TAX",
+      "stamp": "TAXED CHECK",
+      "imagePrompt": "empty 1930s bank lobby with abandoned wooden service desks and dust motes in sunlight",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 136,
+      "durationFrames": 99,
       "startFrame": 0
     },
     {
-      "narration": "Working class leagues suddenly had zero cash left for tournament prizes.",
+      "narration": "Uncle Sam slapped a brutal fee on every single transaction.",
+      "expression": "panicking",
+      "prop": "law",
+      "on_screen": "NEW LAW",
+      "imagePrompt": "empty dark vintage courtroom with a massive American flag hanging behind a judge's bench",
+      "audioFile": "beat_1.mp3",
+      "imageFile": "scene_1.png",
+      "durationFrames": 118,
+      "startFrame": 99
+    },
+    {
+      "narration": "Depression merchants watched their paper cash vanish into thin air.",
       "expression": "broke",
       "prop": "cash",
       "on_screen": "ZERO CASH",
-      "imagePrompt": "empty 1930s alley concourse with wooden benches and hardwood flooring",
-      "audioFile": "beat_1.mp3",
-      "imageFile": "scene_1.png",
-      "durationFrames": 131,
-      "startFrame": 136
-    },
-    {
-      "narration": "Stakes were high for the grand league championship game tonight.",
-      "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "BIG FINALS",
-      "imagePrompt": "empty 1930s bowling alley interior with wooden pins standing on a lane",
+      "imagePrompt": "empty 1930s dry goods store interior with bare wooden shelves and rolled up awnings",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 107,
-      "startFrame": 267
+      "durationFrames": 119,
+      "startFrame": 217
     },
     {
-      "narration": "But the worst part was still coming for the desperate players.",
-      "expression": "panicking",
-      "prop": "bank",
-      "on_screen": "PANIC TIME",
-      "imagePrompt": "empty 1930s street with brick storefronts and a cloudy daytime sky",
+      "narration": "But the worst part was still coming for small towns.",
+      "expression": "scheming",
+      "prop": "jar",
+      "on_screen": "NO MONEY",
+      "imagePrompt": "empty dusty workshop with an abandoned leather working workbench and old metal tools",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 103,
-      "startFrame": 374
+      "durationFrames": 102,
+      "startFrame": 336
     },
     {
-      "narration": "Without greenbacks, bowlers improvised by ripping buttons off their winter coats.",
+      "narration": "Desperate shopkeepers grabbed old cowhide and started stamping custom tokens.",
       "expression": "smug",
       "prop": "gold",
-      "on_screen": "LOOSE BUTTONS",
-      "imagePrompt": "empty 1930s tailor shop interior with wooden shelves and fabric bolts",
+      "on_screen": "LEATHER COIN",
+      "imagePrompt": "empty 1930s alleyway behind a butcher shop with stacked wooden crates and barrels",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 146,
-      "startFrame": 477
+      "durationFrames": 141,
+      "startFrame": 438
     },
     {
-      "narration": "Coat check stubs quickly became the official currency of the alley.",
-      "expression": "scheming",
-      "prop": "stock",
-      "on_screen": "COAT STUBS",
-      "imagePrompt": "empty 1930s coatroom with wooden hangers and brass wall hooks",
+      "narration": "Soon whole neighborhoods traded durable leather scraps instead of paper bills.",
+      "expression": "panicking",
+      "prop": "cash",
+      "on_screen": "BLACK MARKET",
+      "imagePrompt": "empty vintage main street during the great depression with brick storefronts and rolling tumbleweeds",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 120,
-      "startFrame": 623
+      "durationFrames": 132,
+      "startFrame": 579
     },
     {
-      "narration": "Strikes and spares were literally bought with old paper claim tickets.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "TICKET WIN",
-      "imagePrompt": "empty 1930s ticket booth interior with a small sliding glass window",
+      "narration": "The underground currency boomed while federal regulators desperately hunted clues.",
+      "expression": "scheming",
+      "prop": "law",
+      "on_screen": "FED RAID",
+      "imagePrompt": "empty narrow vintage alleyway between two brick buildings with a single flickering street lamp",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 121,
-      "startFrame": 743
+      "durationFrames": 139,
+      "startFrame": 711
     },
     {
-      "narration": "That is why 1934 Uncle Sam taxed bowling right off alleys!",
+      "narration": "Making you pay two cents extra just to write a check...",
       "expression": "shocked",
-      "prop": "law",
-      "on_screen": "BOWLING TAX",
-      "stamp": "TAXED OUT",
-      "imagePrompt": "empty 1930s bowling alley pin deck with wooden pinsetters hanging above",
+      "prop": "bank",
+      "on_screen": "2 CENT TAX",
+      "stamp": "TAXED CHECK",
+      "imagePrompt": "empty 1930s train station platform with weathered wooden benches and railway tracks fading away",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 136,
-      "startFrame": 864
+      "durationFrames": 100,
+      "startFrame": 850
     }
   ],
   "fps": 30,
-  "totalFrames": 1000
+  "totalFrames": 950
 }
