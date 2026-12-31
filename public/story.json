@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of the first U.S. federal excise tax on playing cards forced bridge clubs across the country to adopt matchsticks and poker chips as a tax-exempt secondary currency.",
-  "title": "The Illegal Card Game Tax of 1934 #Shorts",
-  "title_best": "The Illegal Card Game Tax of 1934 #Shorts",
-  "description": "In 1934, a heavy federal tax on playing cards threw bridge clubs into total chaos. Desperate players quickly invented a brilliant loophole using matches and chips instead of cash. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1935 Great Depression-era \"Good Neighbor Fleet\" cruise program allowed cash-strapped Americans to use foreign-stamped cruise ship tickets as an informal, unregulated currency to pay for groceries and rent in East Coast ports.",
+  "title": "When Cruise Tickets Became Cash #Shorts",
+  "title_best": "When Cruise Tickets Became Cash #Shorts",
+  "description": "How did broke Americans use foreign cruise tickets to buy groceries during the Great Depression? In 1935, East Coast port cities turned steamship passes into wild, unregulated cash. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Nineteen thirty four brought a brutal federal tax on playing cards!",
-      "expression": "shocked",
+      "narration": "Nineteen thirty-five brought absolute zero cash to East Coast ports.",
+      "expression": "broke",
       "prop": "bank",
-      "on_screen": "1934 TAX",
-      "stamp": "CARD TAX",
-      "imagePrompt": "empty vintage government tax office with dusty ledgers and a closed wooden window",
+      "on_screen": "ZERO CASH",
+      "stamp": "DEPRESSION ERA",
+      "imagePrompt": "empty 1930s cobblestone harbor street with rusted shipping crates and fog rolling in",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 123,
+      "durationFrames": 135,
       "startFrame": 0
     },
     {
-      "narration": "Every single deck of cards suddenly cost a ridiculous fortune!",
-      "expression": "broke",
+      "narration": "Banks vanished completely leaving starving citizens with absolutely nothing left.",
+      "expression": "panicking",
       "prop": "gold",
-      "on_screen": "PRICES UP",
-      "imagePrompt": "empty 1930s parlor room with a lonely card table and discarded chairs",
+      "on_screen": "NO BANKS",
+      "imagePrompt": "empty 1930s brick alleyway with a rusted iron fire escape and blowing trash",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 117,
-      "startFrame": 123
+      "durationFrames": 141,
+      "startFrame": 135
     },
     {
-      "narration": "Wealthy bridge clubs refused to pay the absurd government fee.",
+      "narration": "Enter the Good Neighbor Fleet offering glamorous foreign cruise tickets.",
       "expression": "scheming",
       "prop": "jar",
-      "on_screen": "NO TAX",
-      "imagePrompt": "empty 1930s social club room with dark wood paneling and drawn velvet curtains",
+      "on_screen": "CRUISE FLEET",
+      "imagePrompt": "empty 1930s steamship dock with wooden pylons and calm harbor water",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 114,
-      "startFrame": 240
+      "durationFrames": 117,
+      "startFrame": 276
     },
     {
-      "narration": "But the worst part was still coming for frantic players.",
-      "expression": "panicking",
-      "prop": "law",
-      "on_screen": "THE CRACKDOWN",
-      "imagePrompt": "empty 1930s courtroom with heavy oak benches and a raised judge's podium",
+      "narration": "Desperate locals traded stamped paper tickets instead of real dollar bills.",
+      "expression": "smug",
+      "prop": "stock",
+      "on_screen": "TICKET MONEY",
+      "imagePrompt": "empty 1930s grocery storefront with weathered wooden boards and a dusty window",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 101,
-      "startFrame": 354
+      "durationFrames": 132,
+      "startFrame": 393
     },
     {
-      "narration": "So they swapped real currency for household matchsticks and poker chips.",
-      "expression": "smug",
-      "prop": "cash",
-      "on_screen": "MATCHSTICKS",
-      "imagePrompt": "empty 1930s kitchen table with a checkered tablecloth and morning light",
+      "narration": "But the worst part was still coming for local merchants.",
+      "expression": "shocked",
+      "prop": "law",
+      "on_screen": "ILLEGAL CURRENCY",
+      "imagePrompt": "empty 1930s municipal courtroom with wooden benches and dusty shafts of sunlight",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 128,
-      "startFrame": 455
+      "durationFrames": 100,
+      "startFrame": 525
     },
     {
-      "narration": "Tiny wooden sticks became the hottest tax exempt secondary currency.",
+      "narration": "Grocery stores accepted luxury voyage vouchers to buy actual bread.",
       "expression": "scheming",
-      "prop": "bank",
-      "on_screen": "NEW MONEY",
-      "imagePrompt": "empty 1930s general store interior with empty wooden shelves and dusty floorboards",
+      "prop": "cash",
+      "on_screen": "BREAD PASS",
+      "imagePrompt": "empty 1930s warehouse interior with towering stacks of empty wooden crates",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
       "durationFrames": 127,
-      "startFrame": 583
+      "startFrame": 625
     },
     {
-      "narration": "Entire neighborhoods traded poker chips to bypass the federal levies.",
+      "narration": "Landlords eagerly collected stamped cruise passes for monthly rent payments.",
       "expression": "smug",
-      "prop": "gold",
-      "on_screen": "LOOPHOLE",
-      "imagePrompt": "empty 1930s neighborhood street with parked vintage automobiles and glowing streetlamps",
+      "prop": "bank",
+      "on_screen": "RENT VOUCHER",
+      "imagePrompt": "empty 1930s apartment stairwell with peeling wallpaper and worn wooden steps",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 127,
-      "startFrame": 710
+      "durationFrames": 138,
+      "startFrame": 752
     },
     {
-      "narration": "That is how a playing card tax birthed matchstick economies.",
-      "expression": "shocked",
-      "prop": "jar",
-      "on_screen": "MATCH MONEY",
-      "stamp": "LOOPHOLE",
-      "imagePrompt": "empty 1930s alleyway at twilight with brick walls and flickering gas lamps",
+      "narration": "That is how nineteen thirty-five cruise tickets beat the banking crash.",
+      "expression": "broke",
+      "prop": "gold",
+      "on_screen": "1935 FLEET",
+      "stamp": "LOOP RESTART",
+      "imagePrompt": "empty 1930s ocean liner pier at sunrise with thick fog and calm waves",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 115,
-      "startFrame": 837
+      "durationFrames": 123,
+      "startFrame": 890
     }
   ],
   "fps": 30,
-  "totalFrames": 952
+  "totalFrames": 1013
 }
