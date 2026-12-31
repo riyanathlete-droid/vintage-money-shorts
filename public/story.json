@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1932 Revenue Act's two-cent tax on bank checks inadvertently forced millions of Americans to carry out daily commerce using physical salt and sugar sacks as portable, tradable commodity currency.",
-  "title": "When America Used Salt Sacks As Cash! #Shorts",
-  "title_best": "When America Used Salt Sacks As Cash! #Shorts",
-  "description": "Discover how a tiny two-cent tax in 1932 forced everyday citizens to abandon checks and trade massive sacks of salt and sugar for groceries. This bizarre historical loophole created a totally unexpected grocery-store commodity currency during the depths of the Great Depression. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1934 introduction of the first federal tax on bowling alley lanes inadvertently forced working-class leagues to substitute loose buttons and coat check stubs for cash during league championship games.",
+  "title": "When 1934 Bowling Alleys Banned Cash #Shorts",
+  "title_best": "When 1934 Bowling Alleys Banned Cash #Shorts",
+  "description": "Discover how a bizarre 1934 federal lane tax forced desperate bowlers to use coat checks as currency. This wild 1930s financial loophole changed league championships forever! #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Did a tiny two-cent tax destroy American banking forever?",
+      "narration": "Could a federal bowling tax destroy America's favorite pastime?",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "2 CENT TAX",
-      "stamp": "WAIT WHAT",
-      "imagePrompt": "empty 1930s Wall Street exterior with closed bank doors and rolling dust",
+      "prop": "law",
+      "on_screen": "1934 TAX",
+      "stamp": "LANE TAX",
+      "imagePrompt": "empty 1930s bowling alley interior with wooden floors and dark seating",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 112,
+      "durationFrames": 116,
       "startFrame": 0
     },
     {
-      "narration": "Congress slapped a fee on every single paper check issued.",
+      "narration": "Uncle Sam slapped a heavy tax on every rolling lane.",
       "expression": "panicking",
-      "prop": "law",
-      "on_screen": "CHECK TAX",
-      "imagePrompt": "empty 1930s congressional office with scattered papers and a desk lamp",
+      "prop": "gold",
+      "on_screen": "NEW FEES",
+      "imagePrompt": "empty vintage bowling alley pins standing silently at the end of a dark lane",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 110,
-      "startFrame": 112
+      "durationFrames": 108,
+      "startFrame": 116
     },
     {
-      "narration": "Smart citizens refused to pay the absurd government bank tribute.",
-      "expression": "scheming",
+      "narration": "Workers suddenly had zero cash left for league championship bets.",
+      "expression": "broke",
       "prop": "cash",
-      "on_screen": "NO CHECKS",
-      "imagePrompt": "empty 1930s general store interior with dusty wooden shelves and barrels",
+      "on_screen": "ZERO CASH",
+      "imagePrompt": "empty wooden shoe rental rack inside an old-fashioned bowling establishment",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 119,
-      "startFrame": 222
+      "durationFrames": 123,
+      "startFrame": 224
     },
     {
-      "narration": "But the worst part was still coming for local merchants.",
-      "expression": "broke",
-      "prop": "gold",
-      "on_screen": "ZERO CASH",
-      "imagePrompt": "empty 1930s downtown alleyway with discarded wooden crates and brick walls",
+      "narration": "But the worst part was still coming for every bowler.",
+      "expression": "scheming",
+      "prop": "jar",
+      "on_screen": "PANIC",
+      "imagePrompt": "empty counter inside a retro bowling alley with an old cash register",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 100,
-      "startFrame": 341
+      "durationFrames": 95,
+      "startFrame": 347
     },
     {
-      "narration": "Grocers needed payment so they started accepting heavy food sacks.",
+      "narration": "Players began ripping buttons off their shirts for currency.",
       "expression": "smug",
-      "prop": "jar",
-      "on_screen": "SALT SACKS",
-      "imagePrompt": "empty 1930s industrial warehouse interior with towering stacks of empty wooden pallets",
+      "prop": "stock",
+      "on_screen": "BUTTONS",
+      "imagePrompt": "empty dark bowling alley concourse lit by a single overhead pendant light",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 121,
-      "startFrame": 441
+      "durationFrames": 105,
+      "startFrame": 442
     },
     {
-      "narration": "Sodium and sugar became the newest portable tradable commodity currency.",
-      "expression": "scheming",
-      "prop": "gold",
-      "on_screen": "SUGAR CASH",
-      "imagePrompt": "empty 1930s loading dock with a single abandoned hand truck",
+      "narration": "Coat check stubs quickly became the hottest new legal tender.",
+      "expression": "shocked",
+      "prop": "bank",
+      "on_screen": "STUBS",
+      "imagePrompt": "empty coat check room with rows of wooden hangers and pegs",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 129,
-      "startFrame": 562
+      "durationFrames": 114,
+      "startFrame": 547
     },
     {
-      "narration": "People traded dinner ingredients instead of using normal paper money.",
+      "narration": "Millions gambled coat receipts to dodge the dreaded lane tax.",
       "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "FOOD TRADE",
-      "imagePrompt": "empty 1930s marketplace square with closed merchant stalls and cobblestones",
+      "prop": "law",
+      "on_screen": "LOOPHOLE",
+      "imagePrompt": "empty retro bowling alley exterior storefront at night with weathered brick",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
       "durationFrames": 118,
-      "startFrame": 691
+      "startFrame": 661
     },
     {
-      "narration": "So did that tiny two-cent tax destroy American banking forever?",
-      "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "LOOP START",
-      "stamp": "AGAIN NOW",
-      "imagePrompt": "empty 1930s bank lobby with polished marble floors and vacant teller windows",
+      "narration": "That is why bowlers traded buttons before the federal tax.",
+      "expression": "broke",
+      "prop": "cash",
+      "on_screen": "TAXED AGAIN",
+      "stamp": "BUTTON BETS",
+      "imagePrompt": "empty vintage bowling lanes stretching into darkness under dim industrial lights",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 123,
-      "startFrame": 809
+      "durationFrames": 111,
+      "startFrame": 779
     }
   ],
   "fps": 30,
-  "totalFrames": 932
+  "totalFrames": 890
 }
