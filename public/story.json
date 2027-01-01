@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of the first federal tax on bowling alley lanes inadvertently forced working-class leagues to substitute loose buttons and coat check stubs for cash during league championship games.",
-  "title": "When 1934 Bowling Alleys Banned Cash #Shorts",
-  "title_best": "When 1934 Bowling Alleys Banned Cash #Shorts",
-  "description": "Discover how a bizarre 1934 federal lane tax forced desperate bowlers to use coat checks as currency. This wild 1930s financial loophole changed league championships forever! #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1932 U.S. federal tax on electrical power inadvertently forced cash-strapped factory towns to abandon standard utility billing and trade surplus factory steam directly to local merchants as a form of municipal currency.",
+  "title": "When Factory Steam Was Illegal Cash #Shorts",
+  "title_best": "When Factory Steam Was Illegal Cash #Shorts",
+  "description": "How a 1932 power tax accidentally turned hot factory steam into a booming underground currency for broke towns. Discover the bizarre ways citizens traded hot pipes for groceries during the Great Depression. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,95 @@
   ],
   "beats": [
     {
-      "narration": "Could a federal bowling tax destroy America's favorite pastime?",
+      "narration": "What if factory steam became your town's only legal tender?",
       "expression": "shocked",
       "prop": "law",
-      "on_screen": "1934 TAX",
-      "stamp": "LANE TAX",
-      "imagePrompt": "empty 1930s bowling alley interior with wooden floors and dark seating",
+      "on_screen": "1932 TAX",
+      "stamp": "STEAM CURRENCY",
+      "imagePrompt": "empty 1930s industrial factory interior with massive rusty boilers and leaking pipes",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 116,
+      "durationFrames": 110,
       "startFrame": 0
     },
     {
-      "narration": "Uncle Sam slapped a heavy tax on every rolling lane.",
+      "narration": "Washington slapped a heavy tax on every single watt generated.",
       "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "NEW FEES",
-      "imagePrompt": "empty vintage bowling alley pins standing silently at the end of a dark lane",
+      "prop": "bank",
+      "on_screen": "POWER TAX",
+      "imagePrompt": "empty 1930s city street with abandoned brick warehouses and fog rolling in",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 108,
-      "startFrame": 116
+      "durationFrames": 117,
+      "startFrame": 110
     },
     {
-      "narration": "Workers suddenly had zero cash left for league championship bets.",
+      "narration": "Factory towns went completely broke trying to pay the crushing bills.",
       "expression": "broke",
       "prop": "cash",
       "on_screen": "ZERO CASH",
-      "imagePrompt": "empty wooden shoe rental rack inside an old-fashioned bowling establishment",
+      "imagePrompt": "empty 1930s town square with dusty storefronts and rolled down metal security shutters",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 123,
-      "startFrame": 224
+      "durationFrames": 122,
+      "startFrame": 227
     },
     {
-      "narration": "But the worst part was still coming for every bowler.",
+      "narration": "So local mills cut off standard utility billing to outsmart Washington.",
       "expression": "scheming",
-      "prop": "jar",
-      "on_screen": "PANIC",
-      "imagePrompt": "empty counter inside a retro bowling alley with an old cash register",
+      "prop": "stock",
+      "on_screen": "BYPASS LAW",
+      "imagePrompt": "empty 1930s utility office interior with empty wooden desks and unplugged switchboards",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
-      "durationFrames": 95,
-      "startFrame": 347
+      "durationFrames": 132,
+      "startFrame": 349
     },
     {
-      "narration": "Players began ripping buttons off their shirts for currency.",
+      "narration": "But the worst part was still coming for downtown merchants.",
       "expression": "smug",
-      "prop": "stock",
-      "on_screen": "BUTTONS",
-      "imagePrompt": "empty dark bowling alley concourse lit by a single overhead pendant light",
+      "prop": "jar",
+      "on_screen": "STEAM PIPES",
+      "imagePrompt": "empty 1930s alleyway featuring exposed brick walls and intricate networks of old iron pipes",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 105,
-      "startFrame": 442
+      "durationFrames": 106,
+      "startFrame": 481
     },
     {
-      "narration": "Coat check stubs quickly became the hottest new legal tender.",
+      "narration": "They started trading surplus factory steam directly for daily groceries.",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "STUBS",
-      "imagePrompt": "empty coat check room with rows of wooden hangers and pegs",
+      "prop": "gold",
+      "on_screen": "HOT STEAM",
+      "imagePrompt": "empty 1930s grocery store interior with empty wooden shelving and dusty hardwood floors",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 114,
-      "startFrame": 547
+      "durationFrames": 130,
+      "startFrame": 587
     },
     {
-      "narration": "Millions gambled coat receipts to dodge the dreaded lane tax.",
+      "narration": "Hot piping pipes became the newest municipal currency in America.",
       "expression": "panicking",
-      "prop": "law",
-      "on_screen": "LOOPHOLE",
-      "imagePrompt": "empty retro bowling alley exterior storefront at night with weathered brick",
+      "prop": "stock",
+      "on_screen": "NEW MONEY",
+      "imagePrompt": "empty 1930s municipal train station platform at dawn with old wooden benches",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 118,
-      "startFrame": 661
+      "durationFrames": 122,
+      "startFrame": 717
     },
     {
-      "narration": "That is why bowlers traded buttons before the federal tax.",
+      "narration": "Who knew factory steam could be your town's legal tender?",
       "expression": "broke",
-      "prop": "cash",
-      "on_screen": "TAXED AGAIN",
-      "stamp": "BUTTON BETS",
-      "imagePrompt": "empty vintage bowling lanes stretching into darkness under dim industrial lights",
+      "prop": "law",
+      "on_screen": "STEAM CASH",
+      "stamp": "LOOPHOLE OPEN",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 111,
-      "startFrame": 779
+      "durationFrames": 105,
+      "startFrame": 839
     }
   ],
   "fps": 30,
-  "totalFrames": 890
+  "totalFrames": 944
 }
