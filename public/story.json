@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1935 introduction of the federal \"Soak the Rich\" surtax on high-end inheritances inadvertently triggered a nationwide black market in priceless European art used by millionaires as portable tax-free currency.",
-  "title": "The 1935 Millionaire Art Loophole #Shorts",
-  "title_best": "The 1935 Millionaire Art Loophole #Shorts",
-  "description": "Ever wonder how millionaires dodged the 1935 'Soak the Rich' tax using stolen masterpieces? Discover the wild underground art currency of the Great Depression. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1932 federal tax on telephone calls forced cash-strapped Americans to create a shadow economy of prepaid telegram codes to send money across states without paying the levy.",
+  "title": "1932's Illegal Phone Tax Hack #Shorts",
+  "title_best": "1932's Illegal Phone Tax Hack #Shorts",
+  "description": "Ever heard of the 1932 phone tax that launched a secret telegram economy? Broke citizens used creative prepaid codes to dodge the levy completely. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Seventy five percent taxes made wealthy elites panic instantly in nineteen thirty five.",
+      "narration": "Want to pay a heavy tax just to make phone calls?",
       "expression": "shocked",
-      "prop": "law",
-      "on_screen": "75% TAX",
-      "stamp": "SOAK THE RICH",
-      "imagePrompt": "empty 1930s government tax office with dusty mahogany desks and scattered ledgers",
+      "prop": "bank",
+      "on_screen": "1932 TAX",
+      "stamp": "CALL TAX",
+      "imagePrompt": "empty 1930s telephone switchboard room with tangled wires and vintage wooden wall panels",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 156,
+      "durationFrames": 94,
       "startFrame": 0
     },
     {
-      "narration": "Federal inheritance laws forced moguls to hide their massive fortunes overnight.",
-      "expression": "panicking",
-      "prop": "gold",
-      "on_screen": "NO CASH",
-      "imagePrompt": "empty 1930s federal treasury vault with heavy open steel doors and shadows",
+      "narration": "Uncle Sam slapped a brutal cash levy on long distance wires.",
+      "expression": "broke",
+      "prop": "law",
+      "on_screen": "EXTRA LEVY",
+      "imagePrompt": "empty 1930s government tax office with dusty wooden desks and towering stacks of paper files",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 138,
-      "startFrame": 156
+      "durationFrames": 125,
+      "startFrame": 94
     },
     {
-      "narration": "Cash and gold were too heavily tracked by Uncle Sam's agents.",
-      "expression": "scheming",
+      "narration": "Citizens had zero dollars left to cover the expensive phone bills.",
+      "expression": "panicking",
       "prop": "cash",
-      "on_screen": "TRACKED",
-      "imagePrompt": "empty 1930s telegraph office desk with vintage equipment and hanging overhead lamps",
+      "on_screen": "ZERO CASH",
+      "imagePrompt": "empty 1930s urban alleyway with rusted brick walls and discarded cardboard boxes blowing in the wind",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 118,
-      "startFrame": 294
+      "durationFrames": 124,
+      "startFrame": 219
     },
     {
-      "narration": "So smart elites invented a brilliant secret currency using European paintings.",
-      "expression": "smug",
-      "prop": "stock",
-      "on_screen": "ART CURRENCY",
-      "imagePrompt": "empty 1930s grand art gallery hall with velvet ropes and blank ornate wall frames",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 143,
-      "startFrame": 412
-    },
-    {
-      "narration": "But the worst part was still coming for the federal tax collectors.",
-      "expression": "broke",
-      "prop": "bank",
-      "on_screen": "LOOPHOLE",
-      "imagePrompt": "empty 1930s dark alleyway behind a museum with brick walls and cobblestone ground",
-      "audioFile": "beat_4.mp3",
-      "imageFile": "scene_4.png",
-      "durationFrames": 113,
-      "startFrame": 555
-    },
-    {
-      "narration": "Picassos and Monets traded hands quietly as multi million dollar tax free banknotes.",
-      "expression": "smug",
-      "prop": "gold",
-      "on_screen": "TAX FREE",
-      "imagePrompt": "empty 1930s luxury penthouse living room with tall draped windows and hardwood floors",
-      "audioFile": "beat_5.mp3",
-      "imageFile": "scene_5.png",
-      "durationFrames": 160,
-      "startFrame": 668
-    },
-    {
-      "narration": "Millionaires bought mansions and yachts just by handing over old canvas masterpieces.",
+      "narration": "But the worst part was still coming for everyday working families.",
       "expression": "scheming",
       "prop": "stock",
-      "on_screen": "MASTERPIECES",
-      "imagePrompt": "empty 1930s upscale auction room with tiered wooden seating and an empty podium",
-      "audioFile": "beat_6.mp3",
-      "imageFile": "scene_6.png",
-      "durationFrames": 146,
-      "startFrame": 828
+      "on_screen": "NO ESCAPE",
+      "imagePrompt": "empty 1930s telegraph office interior with an abandoned wooden counter and empty wire trays",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 114,
+      "startFrame": 343
     },
     {
-      "narration": "That is how seventy five percent taxes made elite wealth completely untraceable.",
+      "narration": "So they invented a sneaky shadow economy using prepaid telegram codes.",
+      "expression": "smug",
+      "prop": "gold",
+      "on_screen": "SECRET CODES",
+      "imagePrompt": "empty 1930s post office lobby with rows of brass P.O. boxes and polished marble floors",
+      "audioFile": "beat_4.mp3",
+      "imageFile": "scene_4.png",
+      "durationFrames": 141,
+      "startFrame": 457
+    },
+    {
+      "narration": "Short messages instantly transferred cross state funds without breaking any laws.",
+      "expression": "scheming",
+      "prop": "cash",
+      "on_screen": "ZERO TAX",
+      "imagePrompt": "empty 1930s railroad station platform at night with vintage iron lampposts and foggy tracks",
+      "audioFile": "beat_5.mp3",
+      "imageFile": "scene_5.png",
+      "durationFrames": 145,
+      "startFrame": 598
+    },
+    {
+      "narration": "Government agents watched their entire revenue plan completely vanish into thin air.",
       "expression": "shocked",
       "prop": "law",
-      "on_screen": "UNTRACEABLE",
-      "stamp": "HIDDEN FORTUNES",
-      "imagePrompt": "empty 1930s custom shipping crate warehouse with wooden pallets and dim corner lighting",
+      "on_screen": "REVENUE LOST",
+      "imagePrompt": "empty 1930s courtroom interior with a large wooden judge bench and empty leather chairs",
+      "audioFile": "beat_6.mp3",
+      "imageFile": "scene_6.png",
+      "durationFrames": 145,
+      "startFrame": 743
+    },
+    {
+      "narration": "Who wants to pay a heavy tax just to make phone calls?",
+      "expression": "broke",
+      "prop": "bank",
+      "on_screen": "LOOP AGAIN",
+      "stamp": "DIAL TRICK",
+      "imagePrompt": "empty 1930s telephone pole lined dusty roadside with vintage wires stretching toward the horizon",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 141,
-      "startFrame": 974
+      "durationFrames": 103,
+      "startFrame": 888
     }
   ],
   "fps": 30,
-  "totalFrames": 1115
+  "totalFrames": 991
 }
