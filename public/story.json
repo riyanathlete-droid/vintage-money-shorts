@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1934 introduction of the first U.S. federal excise tax on firearms inadvertently forced cash-strapped hunting clubs to use shotgun shells as a standardized, tradable currency for local bartering.",
-  "title": "How Shotgun Shells Became Cash #Shorts",
-  "title_best": "How Shotgun Shells Became Cash #Shorts",
-  "description": "Ever used shotgun shells to buy groceries? Discover how a 1934 federal tax accidentally turned hunting ammo into local cash. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1933 Chicago World's Fair issued millions of aluminum transit tokens that visitors accidentally adopted as a universal local currency due to a severe coin shortage in the city.",
+  "title": "39 Million Fake Coins? #Shorts",
+  "title_best": "39 Million Fake Coins? #Shorts",
+  "description": "How did a World's Fair transit token become the most trusted cash in Chicago? During a brutal coin shortage in 1933, visitors accidentally turned aluminum fair tokens into a citywide universal currency. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Could 1934 firearm taxes accidentally create a brand new currency?",
+      "narration": "Thirty nine million shiny tokens flooded Chicago in nineteen thirty-three!",
       "expression": "shocked",
-      "prop": "bank",
-      "on_screen": "1934 TAX",
-      "stamp": "SECRET CURRENCY",
-      "imagePrompt": "empty dusty 1930s rural crossroads with a closed wooden general store under an overcast gray sky",
+      "prop": "cash",
+      "on_screen": "39,000,000 TOKENS",
+      "stamp": "COIN SHORTAGE",
+      "imagePrompt": "empty 1930s train station terminal with dusty wooden ticket booths and dark shadows",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 143,
+      "durationFrames": 135,
       "startFrame": 0
     },
     {
-      "narration": "Hunting clubs suddenly found themselves entirely out of paper cash.",
+      "narration": "Real coins vanished because the entire city ran completely out of money.",
       "expression": "broke",
-      "prop": "gold",
-      "on_screen": "ZERO CASH",
-      "imagePrompt": "abandoned rural hunting lodge interior with empty wooden walls and dusty floorboards",
+      "prop": "bank",
+      "on_screen": "ZERO COINS",
+      "imagePrompt": "empty 1930s city bank lobby with closed brass teller windows and marble floors",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 127,
-      "startFrame": 143
+      "durationFrames": 133,
+      "startFrame": 135
     },
     {
-      "narration": "Every single shotgun shell transformed into a valuable tradable asset.",
-      "expression": "scheming",
+      "narration": "Fairgoers panicked when they realized they could not buy any streetcar rides.",
+      "expression": "panicking",
       "prop": "jar",
-      "on_screen": "AMMO COMMODITY",
-      "imagePrompt": "empty wooden workbench inside a rustic shed with scattered iron tools and cobwebs",
+      "on_screen": "NO RIDES",
+      "imagePrompt": "empty 1930s Chicago street corner with vintage streetcar tracks and fog",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 131,
-      "startFrame": 270
+      "durationFrames": 130,
+      "startFrame": 268
     },
     {
-      "narration": "Locals traded red plastic loads directly for fresh milk and eggs.",
-      "expression": "smug",
+      "narration": "So organizers printed lightweight aluminum slugs for the transit gates.",
+      "expression": "scheming",
       "prop": "stock",
-      "on_screen": "BARTER TRADE",
-      "imagePrompt": "interior of an empty wooden barn with slanting sunbeams cutting through dusty air",
+      "on_screen": "ALUMINUM SLUGS",
+      "imagePrompt": "empty 1930s industrial metal stamping factory floor with overhead cranes",
       "audioFile": "beat_3.mp3",
       "imageFile": "scene_3.png",
       "durationFrames": 130,
-      "startFrame": 401
+      "startFrame": 398
     },
     {
-      "narration": "But the worst part was still coming for local merchants.",
-      "expression": "panicking",
+      "narration": "But the worst part was still coming for local merchants everywhere.",
+      "expression": "smug",
       "prop": "law",
-      "on_screen": "TAX CRACKDOWN",
-      "imagePrompt": "empty rural dirt road leading toward a distant hazy horizon with weathered fence posts",
+      "on_screen": "LOCAL CHAOS",
+      "imagePrompt": "empty 1930s grocery store interior with dusty wooden shelves and barrels",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 100,
-      "startFrame": 531
+      "durationFrames": 110,
+      "startFrame": 528
     },
     {
-      "narration": "Standardized gauges instantly became the new fixed denominations of wealth.",
-      "expression": "scheming",
+      "narration": "People started trading the transit slugs instead of actual paper dollars.",
+      "expression": "shocked",
       "prop": "cash",
-      "on_screen": "12 GAUGE",
-      "imagePrompt": "interior of an abandoned country post office with empty mail pigeonholes on the wall",
+      "on_screen": "SWAP TOKENS",
+      "imagePrompt": "empty 1930s urban alleyway between brick storefronts with scattered debris",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 139,
-      "startFrame": 631
+      "durationFrames": 126,
+      "startFrame": 638
     },
     {
-      "narration": "Twelve gauge bought dinner while twenty gauge handled small daily debts.",
-      "expression": "smug",
-      "prop": "bank",
-      "on_screen": "STORES CLOSED",
-      "imagePrompt": "empty decaying rural train station platform with weathered wooden floorboards and peeling paint",
+      "narration": "Grocers and barbers accepted the fake currency for daily bread and shaves.",
+      "expression": "broke",
+      "prop": "jar",
+      "on_screen": "SPEND SLUGS",
+      "imagePrompt": "empty 1930s barbershop interior with vintage leather chairs and cracked tile",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 124,
-      "startFrame": 770
+      "durationFrames": 136,
+      "startFrame": 764
     },
     {
-      "narration": "So tell me, could your firearm taxes start a new currency?",
-      "expression": "shocked",
+      "narration": "That is how thirty nine million transit tokens accidentally became real money!",
+      "expression": "smug",
       "prop": "gold",
-      "on_screen": "RELOAD",
-      "stamp": "LOOP AGAIN",
-      "imagePrompt": "empty 1930s rural crossroads with a closed wooden general store under an overcast gray sky",
+      "on_screen": "FAIR MONEY",
+      "stamp": "SECRET CURRENCY",
+      "imagePrompt": "empty 1930s exhibition hall with grand arched ceilings and checkered floors",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 117,
-      "startFrame": 894
+      "durationFrames": 137,
+      "startFrame": 900
     }
   ],
   "fps": 30,
-  "totalFrames": 1011
+  "totalFrames": 1037
 }
