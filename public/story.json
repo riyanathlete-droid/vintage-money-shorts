@@ -1,8 +1,8 @@
 {
-  "topic": "How the 1932 federal tax on telephone calls forced cash-strapped Americans to create a shadow economy of prepaid telegram codes to send money across states without paying the levy.",
-  "title": "1932's Illegal Phone Tax Hack #Shorts",
-  "title_best": "1932's Illegal Phone Tax Hack #Shorts",
-  "description": "Ever heard of the 1932 phone tax that launched a secret telegram economy? Broke citizens used creative prepaid codes to dodge the levy completely. #1930sHistory #HistoryOfMoney #Shorts",
+  "topic": "How the 1934 introduction of the first federal tax on duck hunting stamps inadvertently created a nationwide black market where collectible migratory bird permits served as high-value currency among rural laborers.",
+  "title": "1934's Banned Duck Stamp Currency #Shorts",
+  "title_best": "1934's Banned Duck Stamp Currency #Shorts",
+  "description": "Did you know a tiny hunting permit became the ultimate illegal currency in rural America? When Uncle Sam taxed duck stamps in 1934, broke laborers accidentally launched a thriving black market. #1930sHistory #HistoryOfMoney #Shorts",
   "tags": [
     "1930s history",
     "history of money",
@@ -12,96 +12,96 @@
   ],
   "beats": [
     {
-      "narration": "Want to pay a heavy tax just to make phone calls?",
+      "narration": "Did a hunting stamp buy groceries in nineteen thirty four?",
       "expression": "shocked",
       "prop": "bank",
-      "on_screen": "1932 TAX",
-      "stamp": "CALL TAX",
-      "imagePrompt": "empty 1930s telephone switchboard room with tangled wires and vintage wooden wall panels",
+      "on_screen": "ONE DOLLAR",
+      "stamp": "MINT CONDITION",
+      "imagePrompt": "empty dusty post office counter in the nineteen thirties with scattered paperwork and abandoned mail slots",
       "audioFile": "beat_0.mp3",
       "imageFile": "scene_0.png",
-      "durationFrames": 94,
+      "durationFrames": 104,
       "startFrame": 0
     },
     {
-      "narration": "Uncle Sam slapped a brutal cash levy on long distance wires.",
-      "expression": "broke",
+      "narration": "The federal government slapped a brand new tax on hunters.",
+      "expression": "panicking",
       "prop": "law",
-      "on_screen": "EXTRA LEVY",
-      "imagePrompt": "empty 1930s government tax office with dusty wooden desks and towering stacks of paper files",
+      "on_screen": "NEW TAX",
+      "imagePrompt": "lonely rural dirt road stretching into the distant foggy horizon with barren trees and wooden fence posts",
       "audioFile": "beat_1.mp3",
       "imageFile": "scene_1.png",
-      "durationFrames": 125,
-      "startFrame": 94
+      "durationFrames": 106,
+      "startFrame": 104
     },
     {
-      "narration": "Citizens had zero dollars left to cover the expensive phone bills.",
-      "expression": "panicking",
-      "prop": "cash",
-      "on_screen": "ZERO CASH",
-      "imagePrompt": "empty 1930s urban alleyway with rusted brick walls and discarded cardboard boxes blowing in the wind",
+      "narration": "Rural workers refused paper cash and hoarded rare adhesive permits.",
+      "expression": "scheming",
+      "prop": "jar",
+      "on_screen": "HOARDED",
+      "imagePrompt": "abandoned wooden barn interior with dusty floorboards and slanting rays of sunlight piercing through gaps",
       "audioFile": "beat_2.mp3",
       "imageFile": "scene_2.png",
-      "durationFrames": 124,
-      "startFrame": 219
+      "durationFrames": 130,
+      "startFrame": 210
     },
     {
-      "narration": "But the worst part was still coming for everyday working families.",
-      "expression": "scheming",
-      "prop": "stock",
-      "on_screen": "NO ESCAPE",
-      "imagePrompt": "empty 1930s telegraph office interior with an abandoned wooden counter and empty wire trays",
-      "audioFile": "beat_3.mp3",
-      "imageFile": "scene_3.png",
-      "durationFrames": 114,
-      "startFrame": 343
-    },
-    {
-      "narration": "So they invented a sneaky shadow economy using prepaid telegram codes.",
+      "narration": "Shiny migratory bird stamps quickly replaced missing dollars for wages.",
       "expression": "smug",
       "prop": "gold",
-      "on_screen": "SECRET CODES",
-      "imagePrompt": "empty 1930s post office lobby with rows of brass P.O. boxes and polished marble floors",
+      "on_screen": "HIGH VALUE",
+      "imagePrompt": "empty marshland landscape under a heavy grey sky with weathered cattails swaying in the wind",
+      "audioFile": "beat_3.mp3",
+      "imageFile": "scene_3.png",
+      "durationFrames": 134,
+      "startFrame": 340
+    },
+    {
+      "narration": "But the worst part was still coming for the Treasury.",
+      "expression": "broke",
+      "prop": "cash",
+      "on_screen": "BLACK MARKET",
+      "imagePrompt": "dark empty alleyway between two rustic brick buildings with cracked pavement and scattered debris",
       "audioFile": "beat_4.mp3",
       "imageFile": "scene_4.png",
-      "durationFrames": 141,
-      "startFrame": 457
+      "durationFrames": 92,
+      "startFrame": 474
     },
     {
-      "narration": "Short messages instantly transferred cross state funds without breaking any laws.",
-      "expression": "scheming",
-      "prop": "cash",
-      "on_screen": "ZERO TAX",
-      "imagePrompt": "empty 1930s railroad station platform at night with vintage iron lampposts and foggy tracks",
+      "narration": "Millions of sticky waterfowl permits circulated in underground shadow deals.",
+      "expression": "panicking",
+      "prop": "stock",
+      "on_screen": "ILLEGAL TRDE",
+      "imagePrompt": "empty railway station platform with a rusted metal bench and iron tracks disappearing into the fog",
       "audioFile": "beat_5.mp3",
       "imageFile": "scene_5.png",
-      "durationFrames": 145,
-      "startFrame": 598
+      "durationFrames": 141,
+      "startFrame": 566
     },
     {
-      "narration": "Government agents watched their entire revenue plan completely vanish into thin air.",
-      "expression": "shocked",
+      "narration": "Fed up agents chased secret hunters trading collectible stamps everywhere.",
+      "expression": "scheming",
       "prop": "law",
-      "on_screen": "REVENUE LOST",
-      "imagePrompt": "empty 1930s courtroom interior with a large wooden judge bench and empty leather chairs",
+      "on_screen": "FEDS ARRIVE",
+      "imagePrompt": "abandoned general store interior with empty wooden shelves and a dusty counter illuminated by morning light",
       "audioFile": "beat_6.mp3",
       "imageFile": "scene_6.png",
-      "durationFrames": 145,
-      "startFrame": 743
+      "durationFrames": 128,
+      "startFrame": 707
     },
     {
-      "narration": "Who wants to pay a heavy tax just to make phone calls?",
-      "expression": "broke",
+      "narration": "Was that hunting stamp actually better than real cash then?",
+      "expression": "shocked",
       "prop": "bank",
-      "on_screen": "LOOP AGAIN",
-      "stamp": "DIAL TRICK",
-      "imagePrompt": "empty 1930s telephone pole lined dusty roadside with vintage wires stretching toward the horizon",
+      "on_screen": "REAL CASH",
+      "stamp": "MINT CONDITION",
+      "imagePrompt": "empty rural post office counter in the nineteen thirties with scattered paperwork and abandoned mail slots",
       "audioFile": "beat_7.mp3",
       "imageFile": "scene_7.png",
-      "durationFrames": 103,
-      "startFrame": 888
+      "durationFrames": 104,
+      "startFrame": 835
     }
   ],
   "fps": 30,
-  "totalFrames": 991
+  "totalFrames": 939
 }
